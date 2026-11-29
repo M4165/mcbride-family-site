@@ -74,76 +74,89 @@
       {
         "generation": 0,
         "label": "I",
-        "title": "Earliest parents on this tree",
+        "title": "William Mead and William Fiske, the immigrants",
         "range": null
       },
       {
         "generation": 1,
         "label": "II",
-        "title": "Andrew McBride and his generation",
+        "title": "John Mead Sr and Thomas Duncan",
         "range": null
       },
       {
         "generation": 2,
         "label": "III",
-        "title": "Samuel McBride and his generation",
+        "title": "David Mead, Samuel Fiske, and James Duncan",
         "range": null
       },
       {
         "generation": 3,
         "label": "IV",
-        "title": "Daniel McBride and Abigail Mead",
+        "title": "Enos Mead, Jonathan Fiske, and Andrew McBride",
         "range": null
       },
       {
         "generation": 4,
         "label": "V",
-        "title": "James McBride and Betsy Mead",
+        "title": "Samuel McBride and Gideon Mead",
         "range": null
       },
       {
         "generation": 5,
         "label": "VI",
-        "title": "George McBride and Abiah Ann Smith",
+        "title": "Daniel McBride and Abigail Mead",
         "range": null
       },
       {
         "generation": 6,
         "label": "VII",
-        "title": "George Wells McBride",
+        "title": "James McBride and Betsy Mead",
         "range": null
       },
       {
         "generation": 7,
         "label": "VIII",
-        "title": "Warren McBride and Beatrice Smith",
+        "title": "George McBride and Abiah Ann Smith",
         "range": null
       },
       {
         "generation": 8,
         "label": "IX",
-        "title": "Clyde, Renae, Marion, and Joyce",
+        "title": "George Wells McBride",
         "range": null
       },
       {
         "generation": 9,
         "label": "X",
-        "title": "Their children",
+        "title": "Warren McBride and Beatrice Smith",
         "range": null
       },
       {
         "generation": 10,
         "label": "XI",
+        "title": "Clyde, Renae, Marion, and Joyce",
+        "range": null
+      },
+      {
+        "generation": 11,
+        "label": "XII",
+        "title": "Their children",
+        "range": null
+      },
+      {
+        "generation": 12,
+        "label": "XIII",
         "title": "The home person",
         "range": null
       }
     ],
     "rootOrder": [
-      "james-duncan",
+      "william-mead",
+      "william-fiske-1618",
+      "thomas-duncan",
+      "jonathan-mead-cooper",
       "william-brown",
-      "enos-mead",
-      "jonathan-fiske",
-      "nehemiah-mead-sr",
+      "millicent-meleanson",
       "orville-sutherland-cox",
       "gilbert-belnap",
       "levi-hammon"
@@ -161,13 +174,13 @@
         "diane-cox",
         "mike-mcbride"
       ],
-      "fromGen": 8,
-      "toGen": 10
+      "fromGen": 10,
+      "toGen": 12
     },
     "showConfidence": true,
     "cardPhotos": "set",
     "coupleBlocks": "auto",
-    "legendNote": "The paternal line is drawn from the FamilySearch tree through Andrew McBride, born in 1706 in Antrim, Ireland. See <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>.",
+    "legendNote": "The paternal line is drawn from the FamilySearch tree through Andrew McBride, born in 1706 in Antrim, Ireland, and through William Mead of Watford and William Fiske of South Elmham. Jonathan Mead, called the Cooper, has no father linked, because the tree note and the 1915 correction disagree. See <a href=\"coming-to-america.html\">Coming to America</a> and <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>.",
     "noscript": "The same people are introduced on the <a href=\"index.html\">home page</a>."
   },
   "map": {
@@ -233,7 +246,20 @@
           "sarah-barton",
           "reuben-mcbride",
           "levi-mead",
-          "esther-bryant"
+          "esther-bryant",
+          "thomas-duncan",
+          "margaret-thomson",
+          "jonathan-mead-cooper",
+          "esther-butler",
+          "david-mead",
+          "john-mead-sr",
+          "hannah-browne",
+          "william-mead",
+          "philippa-mead",
+          "samuel-fiske",
+          "william-fiske-1642",
+          "william-fiske-1618",
+          "bridget-matchet"
         ]
       },
       {

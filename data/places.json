@@ -1607,6 +1607,136 @@
           "sourceIds": [
             "fs-martha-fiske"
           ]
+        },
+        {
+          "id": "pe-greenwich-enos-born",
+          "type": "born",
+          "personIds": [
+            "enos-mead"
+          ],
+          "sourceIds": [
+            "fs-enos-mead"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 17 November 1721, twin of Nehemiah.",
+          "date": "1721-11-17",
+          "dateStart": "1721-11-17",
+          "dateEnd": "1721-11-17",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-greenwich-nehemiah-born",
+          "type": "born",
+          "personIds": [
+            "nehemiah-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-nehemiah-mead-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 17 November 1721, twin of Enos.",
+          "date": "1721-11-17",
+          "dateStart": "1721-11-17",
+          "dateEnd": "1721-11-17",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-greenwich-cooper-born",
+          "type": "born",
+          "personIds": [
+            "jonathan-mead-cooper"
+          ],
+          "sourceIds": [
+            "fs-jonathan-mead-cooper"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1684.",
+          "date": "1684",
+          "dateStart": "1684",
+          "dateEnd": "1684",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-greenwich-david-born",
+          "type": "born",
+          "personIds": [
+            "david-mead"
+          ],
+          "sourceIds": [
+            "fs-david-mead"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1670.",
+          "date": "1670",
+          "dateStart": "1670",
+          "dateEnd": "1670",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-greenwich-john-died",
+          "type": "died",
+          "personIds": [
+            "john-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 5 February 1699.",
+          "date": "1699-02-05",
+          "dateStart": "1699-02-05",
+          "dateEnd": "1699-02-05",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-greenwich-john-lived",
+          "type": "lived",
+          "personIds": [
+            "john-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-john-mead-sr",
+            "spencer-mead-1901"
+          ],
+          "confidence": "confirmed",
+          "summary": "At Elizabeth Neck, later Old Greenwich, from 1660. One of the 27 proprietors of Horseneck in 1672.",
+          "date": "1660",
+          "dateStart": "1660",
+          "dateEnd": "1660",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-greenwich-jonathan-fiske-died",
+          "type": "died",
+          "personIds": [
+            "jonathan-fiske"
+          ],
+          "sourceIds": [
+            "fs-jonathan-fiske"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1756.",
+          "date": "1756",
+          "dateStart": "1756",
+          "dateEnd": "1756",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-greenwich-fiske-married",
+          "type": "married",
+          "personIds": [
+            "jonathan-fiske",
+            "abigail-charity-mead"
+          ],
+          "sourceIds": [
+            "fs-jonathan-fiske"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1738.",
+          "date": "1738",
+          "dateStart": "1738",
+          "dateEnd": "1738",
+          "datePrecision": "year"
         }
       ],
       "blurb": "Martha Fiske's FamilySearch page gives her birth here in 1745, year only."
@@ -1677,6 +1807,22 @@
           "sourceIds": [
             "fs-michael-mead"
           ]
+        },
+        {
+          "id": "pe-washington-cooper-died",
+          "type": "died",
+          "personIds": [
+            "jonathan-mead-cooper"
+          ],
+          "sourceIds": [
+            "fs-jonathan-mead-cooper"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1754.",
+          "date": "1754",
+          "dateStart": "1754",
+          "dateEnd": "1754",
+          "datePrecision": "year"
         }
       ],
       "blurb": "Michael Mead's page gives his death in 1844 in the town of Washington, Dutchess County. His identity may be uncertain."
@@ -1967,6 +2113,780 @@
         }
       ],
       "blurb": "County farm maps place the McBride lease, about 97 acres, on the northern edge of Stillwater, next to Freeman's Farm. Benedict Arnold was not wounded on this farm."
+    },
+    {
+      "id": "watford-england",
+      "name": "Watford, Hertfordshire, England",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.6565,
+      "lng": -0.3903,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-watford-william-mead",
+          "type": "baptised",
+          "personIds": [
+            "william-mead"
+          ],
+          "sourceIds": [
+            "fs-william-mead",
+            "remington-tag-1998"
+          ],
+          "confidence": "confirmed",
+          "summary": "Christened 27 December 1592.",
+          "date": "1592-12-27",
+          "dateStart": "1592-12-27",
+          "dateEnd": "1592-12-27",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-watford-john-mead",
+          "type": "baptised",
+          "personIds": [
+            "john-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "The tree gives a christening on 9 March 1627/28. Remington did not find it.",
+          "date": "1628-03-09",
+          "dateStart": "1628-03-09",
+          "dateEnd": "1628-03-09",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "William Mead was christened here in 1592. The tree also christens John Mead Sr here in 1627/28."
+    },
+    {
+      "id": "south-elmham-england",
+      "name": "South Elmham, Suffolk, England",
+      "kind": "town",
+      "precision": "parish",
+      "lat": 52.391,
+      "lng": 1.409,
+      "uncertaintyMetres": 6000,
+      "coordinateMethod": "Parish center for St James, South Elmham, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-south-elmham-fiske",
+          "type": "baptised",
+          "personIds": [
+            "william-fiske-1618"
+          ],
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ],
+          "confidence": "confirmed",
+          "summary": "Christened in 1618. Independent accounts give 18 March 1618/19.",
+          "date": "1618",
+          "dateStart": "1618",
+          "dateEnd": "1618",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "William Fiske the immigrant was christened at St James, South Elmham, in 1618."
+    },
+    {
+      "id": "salem-massachusetts",
+      "name": "Salem, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.5195,
+      "lng": -70.8967,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-salem-fiske",
+          "type": "lived",
+          "personIds": [
+            "william-fiske-1618"
+          ],
+          "sourceIds": [
+            "fs-william-fiske-1618",
+            "moriarty-fiske-1934"
+          ],
+          "confidence": "confirmed",
+          "summary": "At Salem in 1637. A town grant of 25 December 1637 is to Will. ffisk.",
+          "date": "1637",
+          "dateStart": "1637",
+          "dateEnd": "1637",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "William Fiske was here in 1637, the year he emigrated. His mother died on the voyage."
+    },
+    {
+      "id": "wenham-massachusetts",
+      "name": "Wenham, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.604,
+      "lng": -70.89,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-wenham-fiske-died",
+          "type": "died",
+          "personIds": [
+            "william-fiske-1618"
+          ],
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1654.",
+          "date": "1654",
+          "dateStart": "1654",
+          "dateEnd": "1654",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-wenham-fiske-1642-born",
+          "type": "born",
+          "personIds": [
+            "william-fiske-1642"
+          ],
+          "sourceIds": [
+            "fs-william-fiske-1642"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1642.",
+          "date": "1642",
+          "dateStart": "1642",
+          "dateEnd": "1642",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-wenham-fiske-1642-died",
+          "type": "died",
+          "personIds": [
+            "william-fiske-1642"
+          ],
+          "sourceIds": [
+            "fs-william-fiske-1642"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1728.",
+          "date": "1728",
+          "dateStart": "1728",
+          "dateEnd": "1728",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-wenham-samuel-born",
+          "type": "born",
+          "personIds": [
+            "samuel-fiske"
+          ],
+          "sourceIds": [
+            "fs-samuel-fiske"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1670.",
+          "date": "1670",
+          "dateStart": "1670",
+          "dateEnd": "1670",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-wenham-jonathan-born",
+          "type": "born",
+          "personIds": [
+            "jonathan-fiske"
+          ],
+          "sourceIds": [
+            "fs-jonathan-fiske"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1706.",
+          "date": "1706",
+          "dateStart": "1706",
+          "dateEnd": "1706",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "William Fiske was an early town clerk here and died here in 1654. His son and grandson were born here."
+    },
+    {
+      "id": "stamford-connecticut",
+      "name": "Stamford, Connecticut",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.0534,
+      "lng": -73.5387,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-stamford-william-lived",
+          "type": "lived",
+          "personIds": [
+            "william-mead"
+          ],
+          "sourceIds": [
+            "remington-tag-1998",
+            "fs-william-mead"
+          ],
+          "confidence": "confirmed",
+          "summary": "Town grant of a homelot and five acres, 7 December 1641.",
+          "date": "1641-12-07",
+          "dateStart": "1641-12-07",
+          "dateEnd": "1641-12-07",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-stamford-william-died",
+          "type": "died",
+          "personIds": [
+            "william-mead"
+          ],
+          "sourceIds": [
+            "fs-william-mead"
+          ],
+          "confidence": "confirmed",
+          "summary": "The tree gives 19 September 1663. The day may mix his death with Philip's death on 19 September 1657.",
+          "date": "1663-09-19",
+          "dateStart": "1663-09-19",
+          "dateEnd": "1663-09-19",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-stamford-john-lived",
+          "type": "lived",
+          "personIds": [
+            "john-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "The tree records him at Stamford in 1641.",
+          "date": "1641",
+          "dateStart": "1641",
+          "dateEnd": "1641",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "William Mead received a homelot here on 7 December 1641. The tree gives his death here in 1663."
+    },
+    {
+      "id": "hempstead-new-york",
+      "name": "Hempstead, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.7062,
+      "lng": -73.6187,
+      "uncertaintyMetres": 5000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-hempstead-john",
+          "type": "lived",
+          "personIds": [
+            "john-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "The tree records him at Hempstead, Long Island, in 1657.",
+          "date": "1657",
+          "dateStart": "1657",
+          "dateEnd": "1657",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "The tree records John Mead Sr here in 1657. Independent accounts put him on a 1658 tax list."
+    },
+    {
+      "id": "broughshane-antrim",
+      "name": "Broughshane, County Antrim, Ireland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 54.891,
+      "lng": -6.209,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-broughshane-william-born",
+          "type": "born",
+          "personIds": [
+            "william-brown"
+          ],
+          "sourceIds": [
+            "fs-william-brown"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1715.",
+          "date": "1715",
+          "dateStart": "1715",
+          "dateEnd": "1715",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-broughshane-william-died",
+          "type": "died",
+          "personIds": [
+            "william-brown"
+          ],
+          "sourceIds": [
+            "fs-william-brown"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1778.",
+          "date": "1778",
+          "dateStart": "1778",
+          "dateEnd": "1778",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-broughshane-margaret-died",
+          "type": "died",
+          "personIds": [
+            "margaret-davison"
+          ],
+          "sourceIds": [
+            "fs-margaret-davison"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1805.",
+          "date": "1805",
+          "dateStart": "1805",
+          "dateEnd": "1805",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "William Brown was born and died here. Margaret Davison died here. Their daughter Margaret married Samuel McBride."
+    },
+    {
+      "id": "knockboy-antrim",
+      "name": "Knockboy, County Antrim, Ireland",
+      "kind": "town",
+      "precision": "parish",
+      "lat": 54.9,
+      "lng": -6.15,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Approximate center of the townland near Broughshane. The halo is wide because a townland is not a village street.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-knockboy-margaret",
+          "type": "born",
+          "personIds": [
+            "margaret-davison"
+          ],
+          "sourceIds": [
+            "fs-margaret-davison"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born about 1717.",
+          "date": "1717",
+          "dateStart": "1717",
+          "dateEnd": "1717",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Margaret Davison was born about 1717 at Knockboy."
+    },
+    {
+      "id": "lancaster-pennsylvania",
+      "name": "Lancaster, Pennsylvania",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.0379,
+      "lng": -76.3055,
+      "uncertaintyMetres": 5000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-lancaster-james",
+          "type": "died",
+          "personIds": [
+            "james-duncan"
+          ],
+          "sourceIds": [
+            "fs-james-duncan"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1750.",
+          "date": "1750",
+          "dateStart": "1750",
+          "dateEnd": "1750",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "James Duncan, Janet's father, died here in 1750, on the FamilySearch tree."
+    },
+    {
+      "id": "st-andrews-scotland",
+      "name": "St Andrews, Fife, Scotland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 56.3398,
+      "lng": -2.7967,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-standrews-thomas-born",
+          "type": "born",
+          "personIds": [
+            "thomas-duncan"
+          ],
+          "sourceIds": [
+            "fs-thomas-duncan"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1658.",
+          "date": "1658",
+          "dateStart": "1658",
+          "dateEnd": "1658",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-standrews-thomas-died",
+          "type": "died",
+          "personIds": [
+            "thomas-duncan"
+          ],
+          "sourceIds": [
+            "fs-thomas-duncan"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1737.",
+          "date": "1737",
+          "dateStart": "1737",
+          "dateEnd": "1737",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-standrews-james",
+          "type": "baptised",
+          "personIds": [
+            "james-duncan"
+          ],
+          "sourceIds": [
+            "fs-james-duncan"
+          ],
+          "confidence": "confirmed",
+          "summary": "Christened 22 August 1680.",
+          "date": "1680-08-22",
+          "dateStart": "1680-08-22",
+          "dateEnd": "1680-08-22",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Thomas Duncan lived here. His son James Duncan was christened here in 1680."
+    },
+    {
+      "id": "lasswade-scotland",
+      "name": "Lasswade, Midlothian, Scotland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 55.882,
+      "lng": -3.117,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-lasswade-elizabeth",
+          "type": "born",
+          "personIds": [
+            "elizabeth-brown"
+          ],
+          "sourceIds": [
+            "fs-elizabeth-brown"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born in 1680.",
+          "date": "1680",
+          "dateStart": "1680",
+          "dateEnd": "1680",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Elizabeth Brown, Janet Duncan's mother, was born here in 1680."
+    },
+    {
+      "id": "elgin-scotland",
+      "name": "Elgin, Moray, Scotland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 57.649,
+      "lng": -3.319,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-elgin-duncan",
+          "type": "married",
+          "personIds": [
+            "james-duncan",
+            "elizabeth-brown"
+          ],
+          "sourceIds": [
+            "fs-james-duncan"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1703.",
+          "date": "1703",
+          "dateStart": "1703",
+          "dateEnd": "1703",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "James Duncan and Elizabeth Brown married here in 1703."
+    },
+    {
+      "id": "doagh-antrim",
+      "name": "Doagh Cemetery, County Antrim, Ireland",
+      "kind": "cemetery",
+      "precision": "town",
+      "lat": 54.733,
+      "lng": -6.016,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center of Doagh, not a grave plot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-doagh-andrew",
+          "type": "buried",
+          "personIds": [
+            "andrew-mcbride"
+          ],
+          "sourceIds": [
+            "fs-andrew-mcbride"
+          ],
+          "confidence": "confirmed",
+          "summary": "Buried at Doagh Cemetery. The tree gives no burial date."
+        }
+      ],
+      "blurb": "Andrew McBride is buried at Doagh Cemetery, on the FamilySearch tree."
+    },
+    {
+      "id": "bedford-new-york",
+      "name": "Bedford, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.204,
+      "lng": -73.643,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-bedford-david",
+          "type": "died",
+          "personIds": [
+            "david-mead"
+          ],
+          "sourceIds": [
+            "fs-david-mead"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1727.",
+          "date": "1727",
+          "dateStart": "1727",
+          "dateEnd": "1727",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "David Mead died here in 1727, on the FamilySearch tree."
+    },
+    {
+      "id": "rehoboth-massachusetts",
+      "name": "Rehoboth, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.84,
+      "lng": -71.25,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-rehoboth-samuel",
+          "type": "died",
+          "personIds": [
+            "samuel-fiske"
+          ],
+          "sourceIds": [
+            "fs-samuel-fiske"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1716.",
+          "date": "1716",
+          "dateStart": "1716",
+          "dateEnd": "1716",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Samuel Fiske died here in 1716."
+    },
+    {
+      "id": "crum-elbow-new-york",
+      "name": "Crum Elbow, New York",
+      "kind": "town",
+      "precision": "county",
+      "lat": 41.784,
+      "lng": -73.933,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Approximate center of the old Crum Elbow Precinct, near later Hyde Park. The halo is wide because the precinct was not a single village.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-crum-elbow-nehemiah",
+          "type": "died",
+          "personIds": [
+            "nehemiah-mead-sr"
+          ],
+          "sourceIds": [
+            "fs-nehemiah-mead-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died in 1764.",
+          "date": "1764",
+          "dateStart": "1764",
+          "dateEnd": "1764",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "The older Nehemiah Mead, twin of Enos, died here in 1764.",
+      "historicName": "Crum Elbow Precinct"
+    },
+    {
+      "id": "kilbride-bute",
+      "name": "Kilbride, Buteshire, Scotland",
+      "kind": "town",
+      "precision": "parish",
+      "lat": 55.84,
+      "lng": -5.06,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Approximate parish center on the Isle of Bute. The halo is wide.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United Kingdom",
+      "events": [
+        {
+          "id": "pe-kilbride-marriage",
+          "type": "married",
+          "personIds": [
+            "andrew-mcbride",
+            "janet-sinclair-duncan"
+          ],
+          "sourceIds": [
+            "fs-andrew-mcbride",
+            "fs-janet-sinclair-duncan"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1725.",
+          "date": "1725",
+          "dateStart": "1725",
+          "dateEnd": "1725",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Andrew McBride and Janet Sinclair Duncan married here in 1725."
     }
   ]
 }

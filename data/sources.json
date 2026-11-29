@@ -553,6 +553,141 @@
       "title": "Belnap Family Organization, James McBride, 1793 to 1839",
       "type": "published history",
       "url": "https://wp.belnapfamily.org/histories-and-documents/james-mcbride-1793-1839/"
+    },
+    {
+      "id": "fs-thomas-duncan",
+      "title": "FamilySearch person page for Thomas Duncan (LV6K-498)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LV6K-498",
+      "note": "The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-jonathan-mead-cooper",
+      "title": "FamilySearch person page for Jonathan Mead, called the Cooper (LKKM-N5Z)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-N5Z",
+      "note": "The owner treats this tree as confirmed. His father is not linked on this site."
+    },
+    {
+      "id": "fs-david-mead",
+      "title": "FamilySearch person page for David Mead (LKKM-NPC)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NPC",
+      "note": "The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-john-mead-sr",
+      "title": "FamilySearch person page for John Mead Sr (9CWB-P8L)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/9CWB-P8L",
+      "note": "The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-william-mead",
+      "title": "FamilySearch person page for William Mead (MMR3-5TM)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/MMR3-5TM",
+      "note": "The owner treats this tree as confirmed. The tree cites Remington, The American Genealogist, January 1998, for Watford rather than Lydd."
+    },
+    {
+      "id": "fs-samuel-fiske",
+      "title": "FamilySearch person page for Samuel Fiske (M7JB-387)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/M7JB-387",
+      "note": "The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-william-fiske-1642",
+      "title": "FamilySearch person page for William Fiske of Wenham (MM7W-CPT)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/MM7W-CPT",
+      "note": "The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-william-fiske-1618",
+      "title": "FamilySearch person page for William Fiske the immigrant (M1NB-27P)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/M1NB-27P",
+      "note": "The owner treats this tree as confirmed."
+    },
+    {
+      "id": "remington-tag-1998",
+      "title": "Remington, The English Origin of William Mead of Stamford, The American Genealogist 73 (1998)",
+      "type": "journal article",
+      "repository": "The American Genealogist",
+      "date": "1998-01",
+      "url": "https://www.wikitree.com/wiki/Mead-96",
+      "note": "Gordon L. Remington, volume 73, pages 1 to 10. The URL is a WikiTree summary of the article. It identifies the Watford baptism and rejects the 1635 Elizabeth story."
+    },
+    {
+      "id": "spencer-mead-1901",
+      "title": "Spencer P. Mead, History and Genealogy of the Mead Family (1901)",
+      "type": "book",
+      "url": "https://www.meadmemorialchapel.com/documents/History-and-Genealogy-of-the-Mead-Family.pdf",
+      "note": "Includes the 27 proprietors and the Quaker tradition. The pedigree back to 1180 and the pelican arms are not used. His 1915 correction of the Cooper's father is cited through Weaver."
+    },
+    {
+      "id": "weaver-mead-1917",
+      "title": "Weaver, Genealogy of a Branch of the Mead Family (1917)",
+      "type": "book",
+      "url": "https://archive.org/details/genealogyofbranc1917weav",
+      "note": "Publishes Spencer P. Mead's 1915 correction: Jonathan the Cooper married Esther Butler and was the son of John Mead Jr, not the man who died in 1712."
+    },
+    {
+      "id": "moriarty-fiske-1934",
+      "title": "Moriarty, The Fiske Family, New England Historical and Genealogical Register 88 (1934)",
+      "type": "journal article",
+      "url": "https://www.wikitree.com/wiki/Fiske-110",
+      "note": "G. Andrews Moriarty, volume 88, pages 272 to 273. The URL is a WikiTree summary. It gives the 18 March 1618/19 baptism and the death of Anne Lawter at sea."
+    },
+    {
+      "id": "fiske-1896",
+      "title": "Fiske and Pierce, Fiske and Fisk Family (1896)",
+      "type": "book",
+      "url": "https://belnapfamily.org/Fiske_and_Fisk_Family_(1896).pdf",
+      "note": "Earlier compiled account of the South Elmham Fiskes."
+    },
+    {
+      "id": "immigration-research-2026",
+      "title": "Coming to America research notes, 29 November 2026",
+      "type": "compiled genealogy",
+      "date": "2026-11-29",
+      "note": "Outside research used for the story page. Its own labels are kept: confirmed record, probable, possible, family tradition, or unverified. Tree facts stay confirmed."
+    },
+    {
+      "id": "fitzgerald-scotch-irish",
+      "title": "Fitzgerald, The Scotch-Irish and the Eighteenth-Century Irish Diaspora, History Ireland",
+      "type": "journal article",
+      "url": "https://historyireland.com/the-scotch-irish-the-eighteenth-century-irish-diaspora/",
+      "note": "Why Ulster families left in the eighteenth century."
+    },
+    {
+      "id": "dickson-ulster-1966",
+      "title": "Dickson, Ulster Emigration to Colonial America, 1718 to 1775 (1966)",
+      "type": "book",
+      "note": "R. J. Dickson, Belfast, 1966. The standard account of the Ulster sailings. No ship was found for this family."
+    },
+    {
+      "id": "sylvester-stillwater",
+      "title": "Sylvester, History of Saratoga County (1878), Stillwater chapter",
+      "type": "book",
+      "url": "http://www.saratoganygenweb.com/Sylvester/chap33.html",
+      "note": "Local history of Stillwater, including the patent and early settlers."
+    },
+    {
+      "id": "ford-scotch-irish",
+      "title": "Ford, The Scotch-Irish in America, chapter 8",
+      "type": "book",
+      "url": "https://www.libraryireland.com/ScotchIrishAmerica/VIII.php",
+      "note": "Henry Jones Ford. Used for the broader Ulster migration, not for a McBride passenger list."
     }
   ]
 }
