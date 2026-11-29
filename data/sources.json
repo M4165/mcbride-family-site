@@ -1,0 +1,72 @@
+{
+  "sources": [
+    {
+      "id": "family-brief",
+      "title": "McBride family brief, from the family's FamilySearch tree",
+      "type": "compiled genealogy",
+      "repository": "The family",
+      "date": "2026-11-29",
+      "note": "The owner treats this tree as confirmed. Person page URLs are cited only where the brief gives a FamilySearch id. People with no id in the brief are cited here, not with a guessed id."
+    },
+    {
+      "id": "family-tradition-george",
+      "title": "Family tradition: a George killed by Indians",
+      "type": "family testimony",
+      "repository": "The family",
+      "note": "Told on the paternal line, with little detail. The family tree identifies the person as George McBride, killed at Fort Lemhi on 25 February 1858. The tradition itself is not a contemporary record."
+    },
+    {
+      "id": "belnap-genealogies",
+      "title": "Belnap genealogies, on James McBride and Martha McBride Knight",
+      "type": "compiled genealogy",
+      "note": "The family brief says Belnap genealogies treat James McBride and Martha McBride Knight as siblings, which would make the home person's parents fourth cousins. No volume or URL is given in the brief, so this source has no link yet. The claim is probable, not confirmed."
+    },
+    {
+      "id": "place-coordinates",
+      "title": "Town and site coordinates for the family map",
+      "type": "gazetteer",
+      "repository": "USGS Geographic Names Information System; city center for Amsterdam",
+      "note": "Pins are the named town or the historic site, not a street address. Fort Lemhi is USGS GNIS locale 399109. Velp is not pinned, because the brief does not say which Velp in the Netherlands."
+    },
+    {
+      "id": "fs-clyde-russell-mcbride",
+      "title": "FamilySearch person page for Clyde Russell McBride (KWC3-1D5)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWC3-1D5",
+      "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-renae-fuhriman",
+      "title": "FamilySearch person page for Renae Fuhriman (LFT9-1NG)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LFT9-1NG",
+      "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-george-mcbride-1826",
+      "title": "FamilySearch person page for George McBride (KWJH-D2R)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJH-D2R",
+      "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-marion-b-cox",
+      "title": "FamilySearch person page for Marion B \"Marty\" Cox (KWCF-DCQ)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWCF-DCQ",
+      "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    },
+    {
+      "id": "fs-joyce-shirley-unck",
+      "title": "FamilySearch person page for Joyce Shirley Unck (LJMF-N2K)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LJMF-N2K",
+      "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    }
+  ]
+}

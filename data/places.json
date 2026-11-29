@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "note": "Places named in the family brief. Living people are not on the map. Velp is not pinned."
+  },
+  "places": [
+    {
+      "id": "hyrum-utah",
+      "name": "Hyrum, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.6341,
+      "lng": -111.853,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-hyrum-utah-born-clyde-russell-mcbride",
+          "type": "born",
+          "personIds": [
+            "clyde-russell-mcbride"
+          ],
+          "factRef": "clyde-russell-mcbride.birth",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "family-brief"
+          ],
+          "date": "1930",
+          "dateStart": "1930",
+          "dateEnd": "1930",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "boise-idaho",
+      "name": "Boise, Idaho",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.615,
+      "lng": -116.2023,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-boise-idaho-died-clyde-russell-mcbride",
+          "type": "died",
+          "personIds": [
+            "clyde-russell-mcbride"
+          ],
+          "factRef": "clyde-russell-mcbride.death",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "family-brief"
+          ],
+          "date": "2004",
+          "dateStart": "2004",
+          "dateEnd": "2004",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "logan-utah",
+      "name": "Logan, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.7355,
+      "lng": -111.8344,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-logan-utah-born-renae-fuhriman",
+          "type": "born",
+          "personIds": [
+            "renae-fuhriman"
+          ],
+          "factRef": "renae-fuhriman.birth",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-renae-fuhriman",
+            "family-brief"
+          ],
+          "date": "1930",
+          "dateStart": "1930",
+          "dateEnd": "1930",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "bountiful-utah",
+      "name": "Bountiful, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.8894,
+      "lng": -111.8805,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-bountiful-utah-died-renae-fuhriman",
+          "type": "died",
+          "personIds": [
+            "renae-fuhriman"
+          ],
+          "factRef": "renae-fuhriman.death",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-renae-fuhriman",
+            "family-brief"
+          ],
+          "date": "2017",
+          "dateStart": "2017",
+          "dateEnd": "2017",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "blackfoot-idaho",
+      "name": "Blackfoot, Idaho",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.1905,
+      "lng": -112.3448,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-blackfoot-idaho-born-marion-b-cox",
+          "type": "born",
+          "personIds": [
+            "marion-b-cox"
+          ],
+          "factRef": "marion-b-cox.birth",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-marion-b-cox",
+            "family-brief"
+          ],
+          "date": "1921",
+          "dateStart": "1921",
+          "dateEnd": "1921",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "ogden-utah",
+      "name": "Ogden, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.223,
+      "lng": -111.9738,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-ogden-utah-died-marion-b-cox",
+          "type": "died",
+          "personIds": [
+            "marion-b-cox"
+          ],
+          "factRef": "marion-b-cox.death",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-marion-b-cox",
+            "family-brief"
+          ],
+          "date": "2011",
+          "dateStart": "2011",
+          "dateEnd": "2011",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-ogden-utah-born-joyce-shirley-unck",
+          "type": "born",
+          "personIds": [
+            "joyce-shirley-unck"
+          ],
+          "factRef": "joyce-shirley-unck.birth",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-joyce-shirley-unck",
+            "family-brief"
+          ],
+          "date": "1929",
+          "dateStart": "1929",
+          "dateEnd": "1929",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "clearfield-utah",
+      "name": "Clearfield, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.1108,
+      "lng": -112.026,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town center, not a street address. The halo is about three kilometres across.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-clearfield-utah-died-joyce-shirley-unck",
+          "type": "died",
+          "personIds": [
+            "joyce-shirley-unck"
+          ],
+          "factRef": "joyce-shirley-unck.death",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-joyce-shirley-unck",
+            "family-brief"
+          ],
+          "date": "2020",
+          "dateStart": "2020",
+          "dateEnd": "2020",
+          "datePrecision": "year"
+        }
+      ]
+    },
+    {
+      "id": "fort-lemhi",
+      "name": "Fort Lemhi, Idaho",
+      "kind": "historic site",
+      "precision": "building",
+      "lat": 44.983259,
+      "lng": -113.640056,
+      "uncertaintyMetres": 400,
+      "coordinateMethod": "USGS Geographic Names Information System, locale Fort Lemhi (historical), feature 399109. The pin is the historic site, not a modern street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "pin",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-fort-lemhi-died-george-mcbride-1826",
+          "type": "died",
+          "personIds": [
+            "george-mcbride-1826"
+          ],
+          "factRef": "george-mcbride-1826.death",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826",
+            "family-brief"
+          ],
+          "date": "1858-02-25",
+          "dateStart": "1858-02-25",
+          "dateEnd": "1858-02-25",
+          "datePrecision": "day"
+        }
+      ],
+      "historicName": "Fort Limhi, Salmon River mission",
+      "variants": [
+        "Fort Limhi",
+        "Salmon River mission"
+      ],
+      "blurb": "George McBride was killed here on 25 February 1858, during a raid on the Salmon River mission.",
+      "blurbSourceIds": [
+        "fs-george-mcbride-1826",
+        "family-brief"
+      ]
+    },
+    {
+      "id": "velp-netherlands",
+      "name": "Velp, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": null,
+      "lng": null,
+      "uncertaintyMetres": null,
+      "coordinateMethod": "Not pinned. The brief says Velp, Netherlands, and does not say which town of that name.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-velp-netherlands-from-wander-unck-sr",
+          "type": "lived",
+          "personIds": [
+            "wander-unck-sr"
+          ],
+          "factRef": "wander-unck-sr.residences[0]",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ],
+          "summary": "The family tree says he was from Velp, Netherlands. It does not give a year, and it does not say this was a birthplace. It also does not say which Velp, so the map does not pin a point."
+        }
+      ],
+      "blurb": "Wander Unck Sr is described as from Velp, Netherlands. The brief does not say which Velp, so there is no pin."
+    },
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.3676,
+      "lng": 4.9041,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "City center of Amsterdam, not a street. The brief says Jannetje Schouten was from Amsterdam and does not give a birthplace.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-amsterdam-from-jannetje-schouten",
+          "type": "lived",
+          "personIds": [
+            "jannetje-schouten"
+          ],
+          "factRef": "jannetje-schouten.residences[0]",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ],
+          "summary": "The family tree says she was from Amsterdam. It does not give a year or a street, and it does not say this was a birthplace."
+        }
+      ],
+      "blurb": "Jannetje Schouten is described as from Amsterdam. The brief does not give a street or call this a birthplace."
+    }
+  ]
+}

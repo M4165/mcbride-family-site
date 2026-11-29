@@ -1,0 +1,1411 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "title": "McBride family",
+    "updated": "2026-11-29",
+    "confidenceScale": [
+      "confirmed",
+      "probable",
+      "family tradition",
+      "unverified"
+    ],
+    "note": "Facts are from the family brief. The family's FamilySearch tree is treated as confirmed. Living people are name and relationship only. The parent link from George Wells McBride to Warren McBride is left out on purpose."
+  },
+  "people": [
+    {
+      "id": "james-mcbride",
+      "displayName": "James McBride",
+      "givenNames": "James",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 0,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "george-mcbride-1826"
+      ],
+      "spouses": [
+        {
+          "id": "betsy-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of George McBride",
+      "region": "earlier-mcbride",
+      "summary": "Father of George McBride (1826 to 1858). His own dates and places are not in the family brief.",
+      "openQuestions": [
+        {
+          "question": "TODO: Martha McBride Knight is not on this tree. Belnap genealogies call her a sister of James, which is probable here, not confirmed.",
+          "record": "Martha McBride Knight's own facts, and the chain of links between the two sides."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Sibling named in Belnap genealogies",
+          "value": "Said to be a brother of Martha McBride Knight. The same genealogies say this would make the home person's parents fourth cousins. Martha's own facts and the linking chain are not in the brief, so she is not on this tree.",
+          "confidence": "probable",
+          "sourceIds": [
+            "belnap-genealogies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "betsy-mead",
+      "displayName": "Betsy Mead",
+      "givenNames": "Betsy",
+      "surname": "Mead",
+      "sex": "F",
+      "generation": 0,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "george-mcbride-1826"
+      ],
+      "spouses": [
+        {
+          "id": "james-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of George McBride",
+      "region": "earlier-mcbride",
+      "summary": "Mother of George McBride (1826 to 1858). Her own dates and places are not in the family brief."
+    },
+    {
+      "id": "orville-sutherland-cox",
+      "displayName": "Orville Sutherland Cox",
+      "givenNames": "Orville Sutherland",
+      "surname": "Cox",
+      "sex": "M",
+      "generation": 0,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "delaun-mills-cox"
+      ],
+      "spouses": [],
+      "disambiguator": "father of Delaun Mills Cox",
+      "summary": "Father of Delaun Mills Cox. No dates or places are in the family brief."
+    },
+    {
+      "id": "gilbert-belnap",
+      "displayName": "Gilbert Belnap",
+      "givenNames": "Gilbert",
+      "surname": "Belnap",
+      "sex": "M",
+      "generation": 0,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "reuben-belnap"
+      ],
+      "spouses": [
+        {
+          "id": "adaline-knight",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Reuben Belnap",
+      "summary": "Father of Reuben Belnap. No dates or places are in the family brief."
+    },
+    {
+      "id": "adaline-knight",
+      "displayName": "Adaline Knight",
+      "givenNames": "Adaline",
+      "surname": "Knight",
+      "sex": "F",
+      "generation": 0,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "reuben-belnap"
+      ],
+      "spouses": [
+        {
+          "id": "gilbert-belnap",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Reuben Belnap",
+      "summary": "Mother of Reuben Belnap. No dates or places are in the family brief."
+    },
+    {
+      "id": "levi-hammon",
+      "displayName": "Levi Hammon",
+      "givenNames": "Levi",
+      "surname": "Hammon",
+      "sex": "M",
+      "generation": 0,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "lucien-vilate-hammon"
+      ],
+      "spouses": [],
+      "disambiguator": "father of Lucien Vilate Hammon",
+      "summary": "Father of Lucien Vilate Hammon. No dates or places are in the family brief."
+    },
+    {
+      "id": "george-mcbride-1826",
+      "displayName": "George McBride",
+      "givenNames": "George",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "james-mcbride",
+        "betsy-mead"
+      ],
+      "children": [
+        "george-wells-mcbride"
+      ],
+      "spouses": [],
+      "disambiguator": "killed at Fort Lemhi in 1858",
+      "region": "earlier-mcbride",
+      "cardPlace": "Fort Lemhi, Idaho",
+      "summary": "Father of George Wells McBride. Killed at Fort Lemhi on 25 February 1858.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1826",
+        "display": "1826",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-george-mcbride-1826",
+          "family-brief"
+        ]
+      },
+      "death": {
+        "date": "1858-02-25",
+        "display": "25 February 1858",
+        "dateQualifier": "exact",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-george-mcbride-1826",
+          "family-brief"
+        ],
+        "place": "Fort Lemhi, Salmon River mission, Idaho",
+        "placeId": "fort-lemhi",
+        "note": "Killed in an Indian raid."
+      },
+      "story": "George McBride was killed at Fort Lemhi, the Salmon River mission in Idaho, on 25 February 1858, in an Indian raid.[^fs-george-mcbride-1826] The family had remembered a George on the paternal line who was killed by Indians.[^family-tradition-george] The longer account, with each part labelled by how sure it is, is on the Fort Lemhi page.",
+      "relatedPages": [
+        {
+          "url": "george-mcbride-fort-lemhi.html",
+          "title": "George McBride, killed at Fort Lemhi, 1858"
+        }
+      ],
+      "openQuestions": [
+        {
+          "question": "TODO: compiled accounts often cite FamilySearch id KWJD-JGD for this George. The family brief uses KWJH-D2R. The two ids are not reconciled here.",
+          "record": "The two FamilySearch person pages, opened side by side."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "James McBride and Betsy Mead",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826",
+            "family-brief"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWJH-D2R",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826",
+            "family-brief"
+          ]
+        },
+        {
+          "label": "Family tradition",
+          "value": "Remembered on the paternal line as a George who was killed by Indians. The family tree identifies that person as this George.",
+          "confidence": "family tradition",
+          "sourceIds": [
+            "family-tradition-george"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delaun-mills-cox",
+      "displayName": "Delaun Mills Cox",
+      "givenNames": "Delaun Mills",
+      "surname": "Cox",
+      "sex": "M",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "orville-sutherland-cox"
+      ],
+      "children": [
+        "edward-cox"
+      ],
+      "spouses": [
+        {
+          "id": "susan-brown",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Edward Cox",
+      "summary": "Son of Orville Sutherland Cox and father of Edward Cox. His mother is not in the family brief.",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Father",
+          "value": "Orville Sutherland Cox",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "susan-brown",
+      "displayName": "Susan Brown",
+      "givenNames": "Susan",
+      "surname": "Brown",
+      "sex": "F",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "edward-cox"
+      ],
+      "spouses": [
+        {
+          "id": "delaun-mills-cox",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Edward Cox",
+      "summary": "Mother of Edward Cox. Her parents are not in the family brief."
+    },
+    {
+      "id": "reuben-belnap",
+      "displayName": "Reuben Belnap",
+      "givenNames": "Reuben",
+      "surname": "Belnap",
+      "sex": "M",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "gilbert-belnap",
+        "adaline-knight"
+      ],
+      "children": [
+        "polly-estella-belnap"
+      ],
+      "spouses": [
+        {
+          "id": "lucien-vilate-hammon",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Polly Estella Belnap",
+      "summary": "Father of Polly Estella Belnap. No dates or places are in the family brief.",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Gilbert Belnap and Adaline Knight",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lucien-vilate-hammon",
+      "displayName": "Lucien Vilate Hammon",
+      "givenNames": "Lucien Vilate",
+      "surname": "Hammon",
+      "sex": "F",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "levi-hammon"
+      ],
+      "children": [
+        "polly-estella-belnap"
+      ],
+      "spouses": [
+        {
+          "id": "reuben-belnap",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Polly Estella Belnap",
+      "summary": "Daughter of Levi Hammon and mother of Polly Estella Belnap. Her mother is not in the family brief.",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Father",
+          "value": "Levi Hammon",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berend-unck",
+      "displayName": "Berend Unck",
+      "givenNames": "Berend",
+      "surname": "Unck",
+      "sex": "M",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "wander-unck-sr"
+      ],
+      "spouses": [
+        {
+          "id": "geertruida-bod",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Wander Unck Sr",
+      "summary": "Father of Wander Unck Sr. No dates or places are in the family brief."
+    },
+    {
+      "id": "geertruida-bod",
+      "displayName": "Geertruida Bod",
+      "givenNames": "Geertruida",
+      "surname": "Bod",
+      "sex": "F",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "wander-unck-sr"
+      ],
+      "spouses": [
+        {
+          "id": "berend-unck",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Wander Unck Sr",
+      "summary": "Mother of Wander Unck Sr. No dates or places are in the family brief."
+    },
+    {
+      "id": "jan-schouten",
+      "displayName": "Jan Schouten",
+      "givenNames": "Jan",
+      "surname": "Schouten",
+      "sex": "M",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "jannetje-schouten"
+      ],
+      "spouses": [
+        {
+          "id": "mietje-knuijver",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Jannetje Schouten",
+      "summary": "Father of Jannetje Schouten. No dates or places are in the family brief."
+    },
+    {
+      "id": "mietje-knuijver",
+      "displayName": "Mietje Knuijver",
+      "givenNames": "Mietje",
+      "surname": "Knuijver",
+      "sex": "F",
+      "generation": 1,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "jannetje-schouten"
+      ],
+      "spouses": [
+        {
+          "id": "jan-schouten",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Jannetje Schouten",
+      "summary": "Mother of Jannetje Schouten. No dates or places are in the family brief."
+    },
+    {
+      "id": "george-wells-mcbride",
+      "displayName": "George Wells McBride",
+      "givenNames": "George Wells",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "george-mcbride-1826"
+      ],
+      "children": [],
+      "spouses": [],
+      "disambiguator": "son of George McBride",
+      "region": "earlier-mcbride",
+      "summary": "Son of George McBride. Born in 1850 and died in 1913. His link to Warren McBride is not on this tree.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1850",
+        "display": "1850",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "family-brief"
+        ]
+      },
+      "death": {
+        "date": "1913",
+        "display": "1913",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "family-brief"
+        ]
+      },
+      "openQuestions": [
+        {
+          "question": "TODO: how is George Wells McBride connected to Warren McBride? The brief does not say whether he was Warren's father or grandfather, so no parent link is drawn.",
+          "record": "A record that names Warren McBride's parents."
+        },
+        {
+          "question": "The brief names his father, George McBride, and does not name his mother.",
+          "record": "A record that names the mother of George Wells McBride."
+        }
+      ],
+      "facts": [
+        {
+          "label": "Father",
+          "value": "George McBride",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826",
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "warren-mcbride",
+      "displayName": "Warren McBride",
+      "givenNames": "Warren",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "max-s-mcbride",
+        "clyde-russell-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "beatrice-josephine-smith",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Clyde Russell McBride",
+      "summary": "Father of Clyde Russell McBride and Max S McBride. His parents are not in the family brief.",
+      "openQuestions": [
+        {
+          "question": "TODO: who were Warren McBride's parents? George Wells McBride is an earlier ancestor in the direct line, but that parent link is not drawn.",
+          "record": "A record that names Warren McBride's parents."
+        }
+      ]
+    },
+    {
+      "id": "beatrice-josephine-smith",
+      "displayName": "Beatrice Josephine Smith",
+      "givenNames": "Beatrice Josephine",
+      "surname": "Smith",
+      "sex": "F",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "max-s-mcbride",
+        "clyde-russell-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "warren-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Clyde Russell McBride",
+      "summary": "Mother of Clyde Russell McBride and Max S McBride. Her parents are not in the family brief."
+    },
+    {
+      "id": "norman-wesley-fuhriman",
+      "displayName": "Norman Wesley Fuhriman",
+      "givenNames": "Norman Wesley",
+      "surname": "Fuhriman",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "renae-fuhriman"
+      ],
+      "spouses": [
+        {
+          "id": "elva-tibbitts",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Renae Fuhriman",
+      "summary": "Father of Renae Fuhriman. No dates or places are in the family brief."
+    },
+    {
+      "id": "elva-tibbitts",
+      "displayName": "Elva Tibbitts",
+      "givenNames": "Elva",
+      "surname": "Tibbitts",
+      "sex": "F",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "renae-fuhriman"
+      ],
+      "spouses": [
+        {
+          "id": "norman-wesley-fuhriman",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Renae Fuhriman",
+      "summary": "Mother of Renae Fuhriman. No dates or places are in the family brief."
+    },
+    {
+      "id": "edward-cox",
+      "displayName": "Edward Cox",
+      "givenNames": "Edward",
+      "surname": "Cox",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "delaun-mills-cox",
+        "susan-brown"
+      ],
+      "children": [
+        "marion-b-cox"
+      ],
+      "spouses": [
+        {
+          "id": "polly-estella-belnap",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Marion B Cox",
+      "summary": "Father of Marion B Cox. No dates or places are in the family brief.",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Delaun Mills Cox and Susan Brown",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polly-estella-belnap",
+      "displayName": "Polly Estella Belnap",
+      "givenNames": "Polly Estella",
+      "surname": "Belnap",
+      "sex": "F",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "reuben-belnap",
+        "lucien-vilate-hammon"
+      ],
+      "children": [
+        "marion-b-cox"
+      ],
+      "spouses": [
+        {
+          "id": "edward-cox",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Marion B Cox",
+      "summary": "Mother of Marion B Cox. No dates or places are in the family brief.",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Reuben Belnap and Lucien Vilate Hammon",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wander-unck-sr",
+      "displayName": "Wander Unck Sr",
+      "givenNames": "Wander",
+      "surname": "Unck",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "berend-unck",
+        "geertruida-bod"
+      ],
+      "children": [
+        "joyce-shirley-unck"
+      ],
+      "spouses": [
+        {
+          "id": "jannetje-schouten",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Joyce Shirley Unck",
+      "cardPlace": "from Velp, Netherlands",
+      "summary": "Father of Joyce Shirley Unck. The brief says he was from Velp, Netherlands, and does not give dates.",
+      "parentLinkConfidence": "confirmed",
+      "residences": [
+        {
+          "place": "Velp, Netherlands",
+          "placeId": "velp-netherlands",
+          "note": "The family tree says he was from Velp, Netherlands. It does not give a year, and it does not say this was a birthplace. It also does not say which Velp, so the map does not pin a point.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Berend Unck and Geertruida Bod",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jannetje-schouten",
+      "displayName": "Jannetje Schouten",
+      "givenNames": "Jannetje",
+      "surname": "Schouten",
+      "sex": "F",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "jan-schouten",
+        "mietje-knuijver"
+      ],
+      "children": [
+        "joyce-shirley-unck"
+      ],
+      "spouses": [
+        {
+          "id": "wander-unck-sr",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Joyce Shirley Unck",
+      "cardPlace": "from Amsterdam",
+      "summary": "Mother of Joyce Shirley Unck. The brief says she was from Amsterdam, and does not give dates.",
+      "parentLinkConfidence": "confirmed",
+      "residences": [
+        {
+          "place": "Amsterdam, Netherlands",
+          "placeId": "amsterdam",
+          "note": "The family tree says she was from Amsterdam. It does not give a year or a street, and it does not say this was a birthplace.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Jan Schouten and Mietje Knuijver",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clyde-russell-mcbride",
+      "displayName": "Clyde Russell McBride",
+      "givenNames": "Clyde Russell",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 3,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "warren-mcbride",
+        "beatrice-josephine-smith"
+      ],
+      "children": [
+        "mary-ann-mcbride",
+        "wesley-clyde-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "renae-fuhriman",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "fs-renae-fuhriman",
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "father of Wesley Clyde McBride",
+      "order": 2,
+      "cardPlace": "Hyrum, Utah",
+      "summary": "Born in 1930 in Hyrum, Utah. Died in 2004 in Boise, Idaho.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1930",
+        "display": "1930",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-clyde-russell-mcbride",
+          "family-brief"
+        ],
+        "place": "Hyrum, Utah",
+        "placeId": "hyrum-utah"
+      },
+      "death": {
+        "date": "2004",
+        "display": "2004",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-clyde-russell-mcbride",
+          "family-brief"
+        ],
+        "place": "Boise, Idaho",
+        "placeId": "boise-idaho"
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Warren McBride and Beatrice Josephine Smith",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "family-brief"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWC3-1D5",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renae-fuhriman",
+      "displayName": "Renae Fuhriman",
+      "givenNames": "Renae",
+      "surname": "Fuhriman",
+      "sex": "F",
+      "generation": 3,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "norman-wesley-fuhriman",
+        "elva-tibbitts"
+      ],
+      "children": [
+        "mary-ann-mcbride",
+        "wesley-clyde-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "clyde-russell-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "fs-renae-fuhriman",
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Wesley Clyde McBride",
+      "cardPlace": "Logan, Utah",
+      "summary": "Born in 1930 in Logan, Utah. Died in 2017 in Bountiful, Utah. Wife of Clyde Russell McBride.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1930",
+        "display": "1930",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-renae-fuhriman",
+          "family-brief"
+        ],
+        "place": "Logan, Utah",
+        "placeId": "logan-utah"
+      },
+      "death": {
+        "date": "2017",
+        "display": "2017",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-renae-fuhriman",
+          "family-brief"
+        ],
+        "place": "Bountiful, Utah",
+        "placeId": "bountiful-utah"
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Norman Wesley Fuhriman and Elva Tibbitts",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-renae-fuhriman",
+            "family-brief"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LFT9-1NG",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-renae-fuhriman",
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "max-s-mcbride",
+      "displayName": "Max S McBride",
+      "givenNames": "Max S",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 3,
+      "isLiving": false,
+      "isDirectLine": false,
+      "confidence": "confirmed",
+      "parents": [
+        "warren-mcbride",
+        "beatrice-josephine-smith"
+      ],
+      "children": [],
+      "spouses": [],
+      "disambiguator": "son of Warren and Beatrice",
+      "order": 1,
+      "summary": "Son of Warren McBride and Beatrice Josephine Smith. Died on 13 August 1941, aged 18.",
+      "parentLinkConfidence": "confirmed",
+      "death": {
+        "date": "1941-08-13",
+        "display": "13 August 1941",
+        "dateQualifier": "exact",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "family-brief"
+        ],
+        "note": "The brief gives the day and the age, and no place.",
+        "age": 18
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Warren McBride and Beatrice Josephine Smith",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        },
+        {
+          "label": "Older brother of Clyde",
+          "value": "He died on 13 August 1941 at age 18, and Clyde Russell McBride was born in 1930, so Max was the older son.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marion-b-cox",
+      "displayName": "Marion B \"Marty\" Cox",
+      "givenNames": "Marion B",
+      "surname": "Cox",
+      "sex": "M",
+      "generation": 3,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "edward-cox",
+        "polly-estella-belnap"
+      ],
+      "children": [
+        "diane-cox"
+      ],
+      "spouses": [
+        {
+          "id": "joyce-shirley-unck",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-marion-b-cox",
+            "fs-joyce-shirley-unck",
+            "family-brief"
+          ]
+        }
+      ],
+      "knownAs": "Marty",
+      "disambiguator": "father of Diane Cox",
+      "cardPlace": "Blackfoot, Idaho",
+      "summary": "Born in 1921 in Blackfoot, Idaho. Died in 2011 in Ogden, Utah.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1921",
+        "display": "1921",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-marion-b-cox",
+          "family-brief"
+        ],
+        "place": "Blackfoot, Idaho",
+        "placeId": "blackfoot-idaho"
+      },
+      "death": {
+        "date": "2011",
+        "display": "2011",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-marion-b-cox",
+          "family-brief"
+        ],
+        "place": "Ogden, Utah",
+        "placeId": "ogden-utah"
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Edward Cox and Polly Estella Belnap",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-marion-b-cox",
+            "family-brief"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWCF-DCQ",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-marion-b-cox",
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joyce-shirley-unck",
+      "displayName": "Joyce Shirley Unck",
+      "givenNames": "Joyce Shirley",
+      "surname": "Unck",
+      "sex": "F",
+      "generation": 3,
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "wander-unck-sr",
+        "jannetje-schouten"
+      ],
+      "children": [
+        "diane-cox"
+      ],
+      "spouses": [
+        {
+          "id": "marion-b-cox",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-marion-b-cox",
+            "fs-joyce-shirley-unck",
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Diane Cox",
+      "cardPlace": "Ogden, Utah",
+      "summary": "Born in 1929 in Ogden, Utah. Died in 2020 in Clearfield, Utah.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1929",
+        "display": "1929",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-joyce-shirley-unck",
+          "family-brief"
+        ],
+        "place": "Ogden, Utah",
+        "placeId": "ogden-utah"
+      },
+      "death": {
+        "date": "2020",
+        "display": "2020",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-joyce-shirley-unck",
+          "family-brief"
+        ],
+        "place": "Clearfield, Utah",
+        "placeId": "clearfield-utah"
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Wander Unck Sr and Jannetje Schouten",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-joyce-shirley-unck",
+            "family-brief"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LJMF-N2K",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-joyce-shirley-unck",
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wesley-clyde-mcbride",
+      "displayName": "Wesley Clyde McBride",
+      "givenNames": "Wesley Clyde",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 4,
+      "isLiving": true,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "clyde-russell-mcbride",
+        "renae-fuhriman"
+      ],
+      "children": [
+        "mike-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "diane-cox",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "Mike's father",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Clyde Russell McBride and Renae Fuhriman",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diane-cox",
+      "displayName": "Diane Cox",
+      "givenNames": "Diane",
+      "surname": "Cox",
+      "sex": "F",
+      "generation": 4,
+      "isLiving": true,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "marion-b-cox",
+        "joyce-shirley-unck"
+      ],
+      "children": [
+        "mike-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "wesley-clyde-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ],
+      "disambiguator": "Mike's mother",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Marion B \"Marty\" Cox and Joyce Shirley Unck",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mary-ann-mcbride",
+      "displayName": "Mary Ann McBride",
+      "givenNames": "Mary Ann",
+      "surname": "McBride",
+      "sex": "F",
+      "generation": 4,
+      "isLiving": false,
+      "isDirectLine": false,
+      "confidence": "confirmed",
+      "parents": [
+        "clyde-russell-mcbride",
+        "renae-fuhriman"
+      ],
+      "children": [],
+      "spouses": [],
+      "disambiguator": "daughter of Clyde and Renae",
+      "summary": "Daughter of Clyde Russell McBride and Renae Fuhriman. Lived from 1956 to 1987. No places are in the family brief.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1956",
+        "display": "1956",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "family-brief"
+        ]
+      },
+      "death": {
+        "date": "1987",
+        "display": "1987",
+        "dateQualifier": "year",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "family-brief"
+        ]
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Clyde Russell McBride and Renae Fuhriman",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride",
+            "fs-renae-fuhriman",
+            "family-brief"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mike-mcbride",
+      "displayName": "Michael \"Mike\" McBride",
+      "givenNames": "Michael",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 5,
+      "isLiving": true,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "wesley-clyde-mcbride",
+        "diane-cox"
+      ],
+      "children": [],
+      "spouses": [],
+      "knownAs": "Mike",
+      "disambiguator": "home person",
+      "parentLinkConfidence": "confirmed",
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Wesley Clyde McBride and Diane Cox",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "family-brief"
+          ]
+        }
+      ]
+    }
+  ]
+}
