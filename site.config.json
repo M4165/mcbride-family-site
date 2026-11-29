@@ -29,6 +29,7 @@
     {"href": "index.html", "label": "Home"},
     {"href": "family-tree.html", "label": "Family Tree"},
     {"href": "map.html", "label": "Family Map"},
+    {"href": "family-stories.html", "label": "Stories"},
     {"href": "george-mcbride-fort-lemhi.html", "label": "Fort Lemhi"},
     {"href": "discoveries.html", "label": "Discoveries"}
   ],

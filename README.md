@@ -11,6 +11,7 @@ A family history site for the McBride family, built with the [Stuart Genealogy R
 - `data/discoveries.json`: notes for the Discovery Timeline.
 - `index.html`: the home page.
 - `george-mcbride-fort-lemhi.html`: the Fort Lemhi story.
+- `family-stories.html` and the other story pages: later research, each claim labelled.
 - `.github/workflows/deploy.yml`: publishes with `build-site.yml` at `v1.2.0`.
 
 The built site is written to `_site/` and is not committed.

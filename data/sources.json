@@ -67,6 +67,162 @@
       "repository": "FamilySearch",
       "url": "https://www.familysearch.org/tree/person/details/LJMF-N2K",
       "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    },
+    {
+      "id": "belnap-holograph-1856",
+      "title": "Gilbert Belnap, Private Journal, holograph, Fort Limhi, 15 December 1856, Church History Library MS 1633 folder 1",
+      "type": "manuscript",
+      "repository": "Church History Library",
+      "date": "1856-12-15",
+      "url": "https://belnapfamily.org/MS_1633_f0001.pdf",
+      "note": "Color scans of the holograph. Carthage passages are images 78 to 81 and 85 to 86."
+    },
+    {
+      "id": "jsp-canfield-belnap-1844",
+      "title": "Affidavit of Cyrus Canfield and Gilbert Belnap, 18 June 1844",
+      "type": "affidavit",
+      "repository": "Joseph Smith Papers",
+      "date": "1844-06-18",
+      "url": "https://www.josephsmithpapers.org/paper-summary/affidavit-from-cyrus-canfield-and-gilbert-belnap-18-june-1844/1"
+    },
+    {
+      "id": "belnap-1996",
+      "title": "Brent J. Belnap, Life Story of Gilbert Belnap, 1996",
+      "type": "published history",
+      "date": "1996",
+      "url": "https://belnapfamily.org/Gilbert_Belnap_SUP_Biography_(1996).htm"
+    },
+    {
+      "id": "heritage-with-honor",
+      "title": "W. Dean Belnap, Heritage With Honor, 1974",
+      "type": "published history",
+      "date": "1974",
+      "url": "https://www.belnapfamily.org/Heritage_With_Honor.pdf",
+      "note": "The sleeping-on-the-floor claim is an editorial parenthesis on page 157, not Gilbert's holograph."
+    },
+    {
+      "id": "historylink-henry",
+      "title": "HistoryLink, Henry McBride",
+      "type": "published history",
+      "url": "https://www.historylink.org/file/23018"
+    },
+    {
+      "id": "nga-henry",
+      "title": "National Governors Association, Henry McBride",
+      "type": "official biography",
+      "url": "https://www.nga.org/governor/henry-mcbride/"
+    },
+    {
+      "id": "sidwell-orville-1913",
+      "title": "Adelia B. Cox Sidwell, life sketch of Orville Sutherland Cox, 1913, reprinted 2020",
+      "type": "published history",
+      "date": "1913",
+      "url": "https://utahpioneers.org/2020/11/life-sketch-of-orville-sutherland-cox/"
+    },
+    {
+      "id": "nps-cox-house",
+      "title": "National Register nomination, Cox-Shoemaker-Parry house, Manti",
+      "type": "published history",
+      "url": "https://npgallery.nps.gov/GetAsset/c77923d4-f088-42c3-9976-9dc2595e0a34"
+    },
+    {
+      "id": "greenwell-levi",
+      "title": "Betsy Robena Hammon Greenwell, Early Utah pioneers: Levi Hammon and Polly Chapman Bybee",
+      "type": "published history",
+      "repository": "Internet Archive",
+      "url": "https://archive.org/details/earlyutahpioneer00gree"
+    },
+    {
+      "id": "betsy-dup-1995",
+      "title": "Brent J. Belnap, Betsy Mead McBride, DUP biography, 1995",
+      "type": "published history",
+      "date": "1995",
+      "url": "https://www.belnapfamily.org/Betsy_Mead_McBride_DUP_Biography_(1995).htm"
+    },
+    {
+      "id": "battalion-harlum",
+      "title": "BYU Mormon Battalion database, Harlum McBride",
+      "type": "roster",
+      "url": "https://mormonbattalion.byu.edu/person/110533"
+    },
+    {
+      "id": "martha-sealing",
+      "title": "Martha McBride, sealing affidavit discussed at Joseph Smith's Polygamy",
+      "type": "published history",
+      "url": "https://josephsmithspolygamy.org/plural-wives-overview/martha-mcbride/",
+      "note": "The 8 July 1869 affidavit is reported here. The affidavit itself was not re-transcribed for this site."
+    },
+    {
+      "id": "martha-belnap",
+      "title": "Belnap Family Organization, Martha McBride, 1805 to 1901",
+      "type": "published history",
+      "url": "https://wp.belnapfamily.org/histories-and-documents/martha-mcbride-1805-1901/"
+    },
+    {
+      "id": "robert-memoir",
+      "title": "Family memoir of Robert H. Brown and Eunice Pectol, quoted on a descendant blog",
+      "type": "family memoir",
+      "url": "https://photoforyouebaystore.blogspot.com/2010/11/eunice-pectol-brown.html",
+      "note": "The cemetery donation is unverified until a town record is checked."
+    },
+    {
+      "id": "chdb-robert-brown",
+      "title": "Church History Biographical Database, Robert Brown (1832)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/robert-brown-1832?lang=eng"
+    },
+    {
+      "id": "chdb-jacob",
+      "title": "Church History Biographical Database, Jacob Fuhriman (1831)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/jacob-fuhriman-1831?lang=eng"
+    },
+    {
+      "id": "marion-obituary",
+      "title": "Deseret News obituary of Marion B. Cox, 23 November 2011",
+      "type": "newspaper",
+      "date": "2011-11-23",
+      "url": "https://www.deseret.com/2011/11/23/20717631/obituary-cox-marion-b/"
+    },
+    {
+      "id": "saints-by-sea-unck",
+      "title": "Saints by Sea passenger record, Barend Unck, 1903",
+      "type": "passenger list",
+      "date": "1903",
+      "url": "https://saintsbysea.byu.edu/europe/passenger/3890",
+      "note": "May be a later voyage rather than the original immigration."
+    },
+    {
+      "id": "max-memorial",
+      "title": "Compiled memorial, Max S. McBride, Hyrum City Cemetery",
+      "type": "compiled genealogy",
+      "url": "https://memorialmapper.com/memorial/173854/max-s-mc-bride"
+    },
+    {
+      "id": "keith-obituary-2008",
+      "title": "Obituary of Keith Warren McBride, 2008",
+      "type": "newspaper",
+      "date": "2008",
+      "url": "https://www.allenmortuaries.net/obituaries/keithwarren-mcbride-921"
+    },
+    {
+      "id": "chdb-orville",
+      "title": "Church History Biographical Database, Orville Sutherland Cox (1814)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/orville-sutherland-cox-1814?lang=eng"
+    },
+    {
+      "id": "chdb-levi",
+      "title": "Church History Biographical Database, Levi Bird Hammon (1821)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/levi-bird-hammon-1821?lang=en"
+    },
+    {
+      "id": "compiled-george-household",
+      "title": "Compiled accounts of George McBride's household: FamilyCentral, Church History Biographical Database, and WikiTree McBride-970",
+      "type": "compiled genealogy",
+      "url": "http://www.familycentral.net/index/family.cfm?ref1=5946%3A2585&ref2=5946%3A2586",
+      "note": "Used for dates and places that are not in the family brief. They are probable until a vital record is read."
     }
   ]
 }

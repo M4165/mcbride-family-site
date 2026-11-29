@@ -62,6 +62,265 @@
       "source": "The family brief. No FamilySearch person id for either of them was in the brief.",
       "confidence": "confirmed",
       "changeNote": "The brief says from Velp and from Amsterdam. It does not give years, and it does not call either place a birthplace. Velp is not pinned, because the brief does not say which Velp."
+    },
+    {
+      "id": "gilbert-holograph-carthage",
+      "personIds": [
+        "gilbert-belnap"
+      ],
+      "placeIds": [
+        "carthage-illinois"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "probable",
+      "headline": "Gilbert Belnap's 1856 holograph describes the Carthage knife attack and says the remaining Saints were expelled at the point of the bayonett.",
+      "source": {
+        "text": "Gilbert Belnap, Private Journal, holograph, Fort Limhi, 15 December 1856, Church History Library MS 1633, folder 1, images 78 to 81 and 85 to 86.",
+        "url": "https://belnapfamily.org/MS_1633_f0001.pdf"
+      },
+      "changeNote": "The 18 June 1844 affidavit is a separate contemporary record. The phrases about going home, sleeping on the jail floor, and a scout ride with Porter Rockwell are later family writings, not this journal."
+    },
+    {
+      "id": "henry-mcbride-governor",
+      "personIds": [
+        "george-mcbride-1826"
+      ],
+      "placeIds": [
+        "juanita-washington"
+      ],
+      "found": "2026-11-28",
+      "findType": "person",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "confirmed",
+      "headline": "Henry McBride, a son of George McBride and Ruth Ann Miller, became governor of Washington on 26 December 1901 when Governor John Rogers died.",
+      "source": {
+        "text": "National Governors Association and HistoryLink.",
+        "url": "https://www.nga.org/governor/henry-mcbride/"
+      },
+      "changeNote": "He is not on the tree. Sources disagree whether his birthday was 7 February or 27 February 1856."
+    },
+    {
+      "id": "orville-cox-stories",
+      "personIds": [
+        "orville-sutherland-cox"
+      ],
+      "placeIds": [
+        "nauvoo-illinois",
+        "orderville-utah"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "probable",
+      "headline": "A 1913 sketch says Orville Sutherland Cox was baptized by Joseph Smith three days after his wedding, and later helped settle the Muddy and Orderville.",
+      "source": {
+        "text": "Adelia B. Cox Sidwell, 1913, reprinted by the Sons of Utah Pioneers.",
+        "url": "https://utahpioneers.org/2020/11/life-sketch-of-orville-sutherland-cox/"
+      },
+      "changeNote": "The last-match blizzard is family tradition. No contemporary 1846 record of it was found. The 'first well in Bountiful' claim was not checked against a city record."
+    },
+    {
+      "id": "martha-1869-affidavit",
+      "personIds": [
+        "adaline-knight",
+        "james-mcbride"
+      ],
+      "placeIds": [
+        "nauvoo-illinois"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "confirmed",
+      "headline": "Martha McBride Knight stated in an 8 July 1869 affidavit that she was sealed to Joseph Smith in the summer of 1842.",
+      "source": {
+        "text": "Joseph Smith's Polygamy, overview of Martha McBride, reporting the 1869 affidavit.",
+        "url": "https://josephsmithspolygamy.org/plural-wives-overview/martha-mcbride/"
+      },
+      "changeNote": "The affidavit was made 27 years after 1842. The 'first to consent' story and the lock of hair are family tradition. Martha is not on this tree."
+    },
+    {
+      "id": "two-sides-henrietta",
+      "personIds": [
+        "james-mcbride",
+        "gilbert-belnap",
+        "george-mcbride-1826"
+      ],
+      "placeIds": [
+        "fort-lemhi"
+      ],
+      "found": "2026-11-28",
+      "findType": "connection",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "probable",
+      "headline": "Published Belnap histories say Gilbert Belnap was sealed in 1852 to Henrietta McBride, a sister of George, and that both men served at Fort Lemhi.",
+      "source": {
+        "text": "Betsy Mead McBride DUP biography, 1995, and the 1996 Gilbert Belnap life story.",
+        "url": "https://www.belnapfamily.org/Betsy_Mead_McBride_DUP_Biography_(1995).htm"
+      },
+      "changeNote": "Henrietta is not on the tree. The sibling link of James and Martha stays probable."
+    },
+    {
+      "id": "levi-house-fire",
+      "personIds": [
+        "levi-hammon"
+      ],
+      "placeIds": [
+        "millwood-ohio"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "family tradition",
+      "headline": "A family history says Levi Hammon's house in Millwood, Ohio, burned while the family was at a wedding.",
+      "source": {
+        "text": "Betsy Robena Hammon Greenwell, Early Utah pioneers: Levi Hammon and Polly Chapman Bybee.",
+        "url": "https://archive.org/details/earlyutahpioneer00gree"
+      },
+      "changeNote": "No contemporary Ohio newspaper of the fire was found. The motive is Levi's later belief, as the book records it."
+    },
+    {
+      "id": "betsy-and-harlum",
+      "personIds": [
+        "betsy-mead",
+        "george-mcbride-1826"
+      ],
+      "placeIds": [
+        "hyrum-utah",
+        "council-bluffs-iowa"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "probable",
+      "headline": "A 1995 biography says Betsy Mead McBride lost her wagon in a stampede on the way to Utah, and battalion rosters show her son Harlum's service.",
+      "source": {
+        "text": "Brent J. Belnap, Betsy Mead McBride, 1995, and the BYU Mormon Battalion database.",
+        "url": "https://www.belnapfamily.org/Betsy_Mead_McBride_DUP_Biography_(1995).htm"
+      },
+      "changeNote": "Harlum's enlistment and muster are confirmed by the rosters. He is not on this tree. Betsy's narrative is the 1995 biography."
+    },
+    {
+      "id": "john-belnap-burial",
+      "personIds": [
+        "gilbert-belnap",
+        "adaline-knight"
+      ],
+      "placeIds": [
+        "ashland-nebraska"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "probable",
+      "headline": "The 1996 Belnap biography says infant John McBride Belnap died of cholera in June 1850 and was buried in his father's tool chest near the Saline Ford.",
+      "source": {
+        "text": "Brent J. Belnap, Life Story of Gilbert Belnap, 1996.",
+        "url": "https://belnapfamily.org/Gilbert_Belnap_SUP_Biography_(1996).htm"
+      },
+      "changeNote": "No independent 1850 newspaper of this burial was found. John is not on this tree."
+    },
+    {
+      "id": "robert-brown-cemetery",
+      "personIds": [
+        "susan-brown",
+        "delaun-mills-cox"
+      ],
+      "placeIds": [
+        "orderville-utah"
+      ],
+      "found": "2026-11-28",
+      "findType": "place",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "unverified",
+      "headline": "A family memoir says Robert H. Brown donated the Orderville cemetery from his homestead.",
+      "source": {
+        "text": "A descendant blog quoting a family memoir. The Church History Biographical Database agrees with the 14 March 1877 death date.",
+        "url": "https://photoforyouebaystore.blogspot.com/2010/11/eunice-pectol-brown.html"
+      },
+      "changeNote": "The donation is unverified until a town or cemetery record is checked. Robert is not on this tree."
+    },
+    {
+      "id": "jacob-fuhriman-1860",
+      "personIds": [
+        "norman-wesley-fuhriman",
+        "renae-fuhriman"
+      ],
+      "placeIds": [
+        "providence-utah"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "confirmed",
+      "headline": "Jacob Fuhriman crossed the plains in the James Darling Ross Company in 1860 and settled at Providence, Utah.",
+      "source": {
+        "text": "Church History Biographical Database, citing emigrating-company reports and the Deseret News, 15 August 1860.",
+        "url": "https://history.churchofjesuschrist.org/chd/individual/jacob-fuhriman-1831?lang=eng"
+      },
+      "changeNote": "Jacob is not on this tree. The brief starts the Fuhriman line at Norman Wesley Fuhriman. The Providence sawmill date is a secondary account."
+    },
+    {
+      "id": "marion-cox-obituary",
+      "personIds": [
+        "marion-b-cox",
+        "joyce-shirley-unck"
+      ],
+      "placeIds": [
+        "ogden-utah"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "confirmed",
+      "headline": "Marion Cox's 2011 obituary says he served in the Army from 1942 to 1946 and married Joyce Shirley Unck on 18 June 1947.",
+      "source": {
+        "text": "Deseret News, 23 November 2011.",
+        "url": "https://www.deseret.com/2011/11/23/20717631/obituary-cox-marion-b/"
+      },
+      "changeNote": "The tree keeps the years from the family brief. The obituary's day and month are not copied onto the card. No address of a living child is repeated."
+    },
+    {
+      "id": "unck-1903-passenger",
+      "personIds": [
+        "wander-unck-sr",
+        "berend-unck"
+      ],
+      "placeIds": [
+        "velp-netherlands",
+        "ogden-utah"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "confirmed",
+      "headline": "A Saints by Sea record shows Barend Unck booked through Liverpool in 1903 with Ogden as the booking point.",
+      "source": {
+        "text": "Saints by Sea passenger 3890.",
+        "url": "https://saintsbysea.byu.edu/europe/passenger/3890"
+      },
+      "changeNote": "It is not clear whether this was the original immigration or a later trip. No dramatic incident was found for this line."
+    },
+    {
+      "id": "max-burial-hyrum",
+      "personIds": [
+        "max-s-mcbride"
+      ],
+      "placeIds": [
+        "hyrum-utah"
+      ],
+      "found": "2026-11-28",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "confidence": "probable",
+      "headline": "A compiled memorial gives Max S. McBride's birth as 13 February 1923 at Hyrum and his burial in Hyrum City Cemetery, plot G-16-5.",
+      "source": {
+        "text": "Compiled cemetery memorial. The 2008 obituary of Keith Warren McBride names Max as Clyde's brother.",
+        "url": "https://memorialmapper.com/memorial/173854/max-s-mc-bride"
+      },
+      "changeNote": "The cause of death was not found. The tree still has only the death day and the age from the family brief."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "note": "Places named in the family brief. Living people are not on the map. Velp is not pinned."
+    "note": "Places from the family brief and from the 28 November 2026 story research. Pins are town or site centers. Living people are not on the map."
   },
   "places": [
     {
@@ -35,6 +35,38 @@
           "dateStart": "1930",
           "dateEnd": "1930",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-hyrum-betsy",
+          "type": "died",
+          "personIds": [
+            "betsy-mead"
+          ],
+          "sourceIds": [
+            "betsy-dup-1995"
+          ],
+          "confidence": "probable",
+          "summary": "The 1995 DUP biography says she died in Hyrum on 8 October 1881.",
+          "date": "1881",
+          "dateStart": "1881",
+          "dateEnd": "1881",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-hyrum-max-buried",
+          "type": "buried",
+          "personIds": [
+            "max-s-mcbride"
+          ],
+          "sourceIds": [
+            "max-memorial"
+          ],
+          "confidence": "probable",
+          "summary": "A compiled memorial gives Hyrum City Cemetery, plot G-16-5. The cause of death was not found.",
+          "date": "1941-08-13",
+          "dateStart": "1941-08-13",
+          "dateEnd": "1941-08-13",
+          "datePrecision": "day"
         }
       ]
     },
@@ -139,6 +171,22 @@
           "date": "2017",
           "dateStart": "2017",
           "dateEnd": "2017",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-bountiful-orville",
+          "type": "lived",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "sidwell-orville-1913"
+          ],
+          "confidence": "probable",
+          "summary": "Sidwell says the family farmed at Sessionsville, now Bountiful, in 1848. The 'first well' claim is family tradition.",
+          "date": "1848",
+          "dateStart": "1848",
+          "dateEnd": "1848",
           "datePrecision": "year"
         }
       ]
@@ -297,6 +345,22 @@
           "dateStart": "1858-02-25",
           "dateEnd": "1858-02-25",
           "datePrecision": "day"
+        },
+        {
+          "id": "pe-fort-lemhi-gilbert",
+          "type": "served",
+          "personIds": [
+            "gilbert-belnap"
+          ],
+          "sourceIds": [
+            "betsy-dup-1995"
+          ],
+          "confidence": "probable",
+          "summary": "Betsy Mead McBride's 1995 biography says Gilbert was called to the Salmon River Mission with George.",
+          "date": "1856",
+          "dateStart": "1856",
+          "dateEnd": "1856",
+          "datePrecision": "year"
         }
       ],
       "historicName": "Fort Limhi, Salmon River mission",
@@ -373,6 +437,475 @@
         }
       ],
       "blurb": "Jannetje Schouten is described as from Amsterdam. The brief does not give a street or call this a birthplace."
+    },
+    {
+      "id": "carthage-illinois",
+      "name": "Carthage, Illinois",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.4164,
+      "lng": -91.1362,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-carthage-gilbert",
+          "type": "served",
+          "personIds": [
+            "gilbert-belnap"
+          ],
+          "sourceIds": [
+            "belnap-holograph-1856",
+            "jsp-canfield-belnap-1844"
+          ],
+          "confidence": "probable",
+          "summary": "His 1856 journal and the 18 June 1844 affidavit place him at Carthage in June 1844.",
+          "date": "1844",
+          "dateStart": "1844",
+          "dateEnd": "1844",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Gilbert Belnap's 1856 journal places the 17 June 1844 meeting and the jail expulsion here."
+    },
+    {
+      "id": "nauvoo-illinois",
+      "name": "Nauvoo, Illinois",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.5506,
+      "lng": -91.3846,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-nauvoo-gilbert",
+          "type": "lived",
+          "personIds": [
+            "gilbert-belnap"
+          ],
+          "sourceIds": [
+            "belnap-holograph-1856"
+          ],
+          "confidence": "probable",
+          "summary": "The journal says he was newly arrived in Nauvoo in June 1844.",
+          "date": "1844",
+          "dateStart": "1844",
+          "dateEnd": "1844",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-nauvoo-orville",
+          "type": "lived",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "sidwell-orville-1913"
+          ],
+          "confidence": "probable",
+          "summary": "Sidwell's 1913 sketch says he was baptized in Nauvoo three days after his wedding.",
+          "date": "1839",
+          "dateStart": "1839",
+          "dateEnd": "1839",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Gilbert Belnap's journal and Orville Cox's 1913 sketch both use Nauvoo as the 1840s setting."
+    },
+    {
+      "id": "hooper-utah",
+      "name": "Hooper, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.1644,
+      "lng": -112.1227,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-hooper-gilbert",
+          "type": "died",
+          "personIds": [
+            "gilbert-belnap"
+          ],
+          "sourceIds": [
+            "belnap-1996"
+          ],
+          "confidence": "probable",
+          "summary": "The 1996 biography gives his death here on 26 February 1899. That date is not on the tree card.",
+          "date": "1899",
+          "dateStart": "1899",
+          "dateEnd": "1899",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Published Belnap sketches give Hooper as the place Gilbert Belnap died in 1899. That date is not on his tree card."
+    },
+    {
+      "id": "farmington-utah",
+      "name": "Farmington, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.9805,
+      "lng": -111.888,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-farmington-george-wells-context",
+          "type": "lived",
+          "personIds": [
+            "george-wells-mcbride"
+          ],
+          "sourceIds": [
+            "compiled-george-household"
+          ],
+          "confidence": "probable",
+          "summary": "Compiled accounts, not the family brief, place his birth here on 5 May 1850. The tree has only the year 1850.",
+          "date": "1850",
+          "dateStart": "1850",
+          "dateEnd": "1850",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Compiled accounts place George Wells McBride's birth here in 1850, and Abiah Ann Smith's death here in 1854."
+    },
+    {
+      "id": "fairview-utah",
+      "name": "Fairview, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 39.6263,
+      "lng": -111.4396,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-fairview-orville",
+          "type": "died",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "sidwell-orville-1913"
+          ],
+          "confidence": "probable",
+          "summary": "Sidwell says he died here on 4 July 1888.",
+          "date": "1888",
+          "dateStart": "1888",
+          "dateEnd": "1888",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Sidwell's 1913 sketch says Orville Sutherland Cox died here on 4 July 1888."
+    },
+    {
+      "id": "orderville-utah",
+      "name": "Orderville, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 37.2761,
+      "lng": -112.6377,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-orderville-orville",
+          "type": "lived",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "sidwell-orville-1913"
+          ],
+          "confidence": "probable",
+          "summary": "Sidwell says he worked in the United Order here about twelve years."
+        },
+        {
+          "id": "pe-orderville-delaun",
+          "type": "lived",
+          "personIds": [
+            "delaun-mills-cox"
+          ],
+          "sourceIds": [
+            "sidwell-orville-1913"
+          ],
+          "confidence": "probable",
+          "summary": "The research notes say Delaun later lived the United Order here. His diary was not read."
+        }
+      ],
+      "blurb": "Sidwell says the Coxes helped start the settlement that became Orderville after leaving the Muddy."
+    },
+    {
+      "id": "providence-utah",
+      "name": "Providence, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.7063,
+      "lng": -111.8172,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [],
+      "blurb": "Jacob Fuhriman settled here after the 1860 Ross company. He is not on the tree."
+    },
+    {
+      "id": "council-bluffs-iowa",
+      "name": "Council Bluffs, Iowa",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.2619,
+      "lng": -95.8608,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [],
+      "blurb": "Harlum McBride joined the Mormon Battalion here in 1846, and Ann McBride was born here in 1848, in compiled accounts."
+    },
+    {
+      "id": "manti-utah",
+      "name": "Manti, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 39.2683,
+      "lng": -111.6369,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-manti-orville",
+          "type": "lived",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "sidwell-orville-1913"
+          ],
+          "confidence": "probable",
+          "summary": "Sidwell says he reached the future site of Manti on 19 November 1849.",
+          "date": "1849",
+          "dateStart": "1849",
+          "dateEnd": "1849",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Sidwell says Orville Cox reached the future site of Manti on 19 November 1849."
+    },
+    {
+      "id": "smithfield-utah",
+      "name": "Smithfield, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.838,
+      "lng": -111.8324,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [],
+      "blurb": "Compiled accounts put Ann Jennette McBride's death here in 1891."
+    },
+    {
+      "id": "st-thomas-nevada",
+      "name": "St. Thomas, Nevada",
+      "kind": "historic site",
+      "precision": "town",
+      "lat": 36.465,
+      "lng": -114.37,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [],
+      "blurb": "A town of the Muddy mission. Sidwell says Orville Cox helped build it. The site is now under Lake Mead.",
+      "historicName": "St. Thomas, Muddy mission"
+    },
+    {
+      "id": "millwood-ohio",
+      "name": "Millwood, Knox County, Ohio",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.4547,
+      "lng": -82.2782,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-millwood-levi",
+          "type": "lived",
+          "personIds": [
+            "levi-hammon"
+          ],
+          "sourceIds": [
+            "greenwell-levi"
+          ],
+          "confidence": "family tradition",
+          "summary": "Greenwell says he built a house here after 1840, and that it burned while the family was at a wedding. Family tradition.",
+          "date": "1840",
+          "dateStart": "1840",
+          "dateEnd": "1840",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Greenwell's family history says Levi Hammon built a house here, and that it burned while the family was at a wedding."
+    },
+    {
+      "id": "port-hope-ontario",
+      "name": "Port Hope, Upper Canada",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.9492,
+      "lng": -78.2931,
+      "uncertaintyMetres": 3000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Canada",
+      "events": [],
+      "blurb": "Published sketches give this as Gilbert Belnap's birthplace in 1821. The date is not on his tree card.",
+      "historicName": "Port Hope, Upper Canada"
+    },
+    {
+      "id": "ashland-nebraska",
+      "name": "Saline Ford, near Ashland, Nebraska",
+      "kind": "historic site",
+      "precision": "town",
+      "lat": 41.039,
+      "lng": -96.369,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [],
+      "blurb": "The 1996 Belnap biography places John McBride Belnap's 1850 burial near the Saline Ford. The point is the area, not a marked grave found in this pass."
+    },
+    {
+      "id": "juanita-washington",
+      "name": "Juanita Beach, Washington",
+      "kind": "town",
+      "precision": "town",
+      "lat": 47.704,
+      "lng": -122.21,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [],
+      "blurb": "HistoryLink and the National Governors Association place Henry McBride's death here in 1937."
+    },
+    {
+      "id": "mount-pisgah-iowa",
+      "name": "Mount Pisgah, Iowa",
+      "kind": "historic site",
+      "precision": "town",
+      "lat": 40.958,
+      "lng": -94.048,
+      "uncertaintyMetres": 5000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [],
+      "blurb": "Sidwell's last-match story starts with a chair haul from Mount Pisgah. No 1846 diary of that storm was found."
+    },
+    {
+      "id": "oeschenbach-switzerland",
+      "name": "Oeschenbach, Bern, Switzerland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 47.016,
+      "lng": 7.783,
+      "uncertaintyMetres": 5000,
+      "coordinateMethod": "Town or site center, not a street address. The halo is the uncertainty, not a surveyed lot.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Switzerland",
+      "events": [],
+      "blurb": "Compiled accounts give this as Jacob Fuhriman's birthplace. He is not on the tree."
     }
   ]
 }

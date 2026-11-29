@@ -54,6 +54,16 @@
             "belnap-genealogies"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "two-families.html",
+          "title": "The two sides meet"
+        },
+        {
+          "url": "martha-mcbride-knight.html",
+          "title": "Martha McBride Knight"
+        }
       ]
     },
     {
@@ -82,7 +92,13 @@
       ],
       "disambiguator": "mother of George McBride",
       "region": "earlier-mcbride",
-      "summary": "Mother of George McBride (1826 to 1858). Her own dates and places are not in the family brief."
+      "summary": "Mother of George McBride (1826 to 1858). Her own dates and places are not in the family brief.",
+      "relatedPages": [
+        {
+          "url": "betsy-mead-mcbride.html",
+          "title": "Betsy Mead McBride and Harlum"
+        }
+      ]
     },
     {
       "id": "orville-sutherland-cox",
@@ -100,7 +116,13 @@
       ],
       "spouses": [],
       "disambiguator": "father of Delaun Mills Cox",
-      "summary": "Father of Delaun Mills Cox. No dates or places are in the family brief."
+      "summary": "Father of Delaun Mills Cox. No dates or places are in the family brief.",
+      "relatedPages": [
+        {
+          "url": "orville-cox.html",
+          "title": "Orville Sutherland Cox"
+        }
+      ]
     },
     {
       "id": "gilbert-belnap",
@@ -127,7 +149,13 @@
         }
       ],
       "disambiguator": "father of Reuben Belnap",
-      "summary": "Father of Reuben Belnap. No dates or places are in the family brief."
+      "summary": "Father of Reuben Belnap. No dates or places are in the family brief.",
+      "relatedPages": [
+        {
+          "url": "gilbert-belnap.html",
+          "title": "Gilbert Belnap"
+        }
+      ]
     },
     {
       "id": "adaline-knight",
@@ -154,7 +182,17 @@
         }
       ],
       "disambiguator": "mother of Reuben Belnap",
-      "summary": "Mother of Reuben Belnap. No dates or places are in the family brief."
+      "summary": "Mother of Reuben Belnap. No dates or places are in the family brief.",
+      "relatedPages": [
+        {
+          "url": "gilbert-belnap.html",
+          "title": "Gilbert Belnap and John McBride Belnap"
+        },
+        {
+          "url": "martha-mcbride-knight.html",
+          "title": "Martha McBride Knight"
+        }
+      ]
     },
     {
       "id": "levi-hammon",
@@ -172,7 +210,13 @@
       ],
       "spouses": [],
       "disambiguator": "father of Lucien Vilate Hammon",
-      "summary": "Father of Lucien Vilate Hammon. No dates or places are in the family brief."
+      "summary": "Father of Lucien Vilate Hammon. No dates or places are in the family brief.",
+      "relatedPages": [
+        {
+          "url": "levi-hammon.html",
+          "title": "Levi Hammon"
+        }
+      ]
     },
     {
       "id": "george-mcbride-1826",
@@ -225,6 +269,14 @@
         {
           "url": "george-mcbride-fort-lemhi.html",
           "title": "George McBride, killed at Fort Lemhi, 1858"
+        },
+        {
+          "url": "henry-mcbride.html",
+          "title": "Henry McBride"
+        },
+        {
+          "url": "betsy-mead-mcbride.html",
+          "title": "Betsy and Harlum"
         }
       ],
       "openQuestions": [
@@ -300,6 +352,16 @@
             "family-brief"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "orville-cox.html",
+          "title": "Orville Sutherland Cox"
+        },
+        {
+          "url": "robert-brown.html",
+          "title": "Robert H. Brown"
+        }
       ]
     },
     {
@@ -327,7 +389,13 @@
         }
       ],
       "disambiguator": "mother of Edward Cox",
-      "summary": "Mother of Edward Cox. Her parents are not in the family brief."
+      "summary": "Mother of Edward Cox. Her parents are not in the family brief.",
+      "relatedPages": [
+        {
+          "url": "robert-brown.html",
+          "title": "Robert H. Brown"
+        }
+      ]
     },
     {
       "id": "reuben-belnap",
@@ -408,6 +476,12 @@
             "family-brief"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "levi-hammon.html",
+          "title": "Levi Hammon"
+        }
       ]
     },
     {
@@ -435,7 +509,13 @@
         }
       ],
       "disambiguator": "father of Wander Unck Sr",
-      "summary": "Father of Wander Unck Sr. No dates or places are in the family brief."
+      "summary": "Father of Wander Unck Sr. No dates or places are in the family brief.",
+      "relatedPages": [
+        {
+          "url": "unck-schouten.html",
+          "title": "The Unck and Schouten line"
+        }
+      ]
     },
     {
       "id": "geertruida-bod",
@@ -575,6 +655,12 @@
             "family-brief"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "george-mcbride-fort-lemhi.html",
+          "title": "Fort Lemhi, 1858"
+        }
       ]
     },
     {
@@ -664,7 +750,13 @@
         }
       ],
       "disambiguator": "father of Renae Fuhriman",
-      "summary": "Father of Renae Fuhriman. No dates or places are in the family brief."
+      "summary": "Father of Renae Fuhriman. No dates or places are in the family brief.",
+      "relatedPages": [
+        {
+          "url": "jacob-fuhriman.html",
+          "title": "Jacob Fuhriman"
+        }
+      ]
     },
     {
       "id": "elva-tibbitts",
@@ -826,6 +918,12 @@
             "family-brief"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "unck-schouten.html",
+          "title": "The Unck and Schouten line"
+        }
       ]
     },
     {
@@ -878,6 +976,12 @@
           "sourceIds": [
             "family-brief"
           ]
+        }
+      ],
+      "relatedPages": [
+        {
+          "url": "unck-schouten.html",
+          "title": "The Unck and Schouten line"
         }
       ]
     },
@@ -1038,6 +1142,12 @@
             "family-brief"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "jacob-fuhriman.html",
+          "title": "Jacob Fuhriman"
+        }
       ]
     },
     {
@@ -1087,6 +1197,12 @@
           "sourceIds": [
             "family-brief"
           ]
+        }
+      ],
+      "relatedPages": [
+        {
+          "url": "max-mcbride.html",
+          "title": "Max S. McBride"
         }
       ]
     },
@@ -1167,6 +1283,12 @@
             "family-brief"
           ]
         }
+      ],
+      "relatedPages": [
+        {
+          "url": "marion-cox.html",
+          "title": "Marion Cox"
+        }
       ]
     },
     {
@@ -1244,6 +1366,16 @@
             "fs-joyce-shirley-unck",
             "family-brief"
           ]
+        }
+      ],
+      "relatedPages": [
+        {
+          "url": "marion-cox.html",
+          "title": "Marion Cox"
+        },
+        {
+          "url": "unck-schouten.html",
+          "title": "The Unck and Schouten line"
         }
       ]
     },
