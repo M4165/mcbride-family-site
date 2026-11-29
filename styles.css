@@ -49,6 +49,16 @@ a:focus-visible { outline: 2px solid var(--gold-dark, #6b5022); outline-offset: 
     color: #4a3b28;
 }
 
+blockquote {
+    margin: 0.8rem 0 1rem;
+    padding: 0.2rem 0 0.2rem 1rem;
+    border-left: 3px solid #d4c5a9;
+    font-size: 1.05rem;
+}
+
+.story-list { padding-left: 1.2rem; }
+.story-list li { margin: 0.45rem 0; }
+
 .sources { padding-left: 1.2rem; }
 .sources li { margin: 0.35rem 0; }
 

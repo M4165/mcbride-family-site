@@ -67,6 +67,492 @@
       "repository": "FamilySearch",
       "url": "https://www.familysearch.org/tree/person/details/LJMF-N2K",
       "note": "The id is the one in the family brief. The owner treats this tree as confirmed."
+    },
+    {
+      "id": "belnap-holograph-1856",
+      "title": "Gilbert Belnap, Private Journal, holograph, Fort Limhi, 15 December 1856, Church History Library MS 1633 folder 1",
+      "type": "manuscript",
+      "repository": "Church History Library",
+      "date": "1856-12-15",
+      "url": "https://belnapfamily.org/MS_1633_f0001.pdf",
+      "note": "Color scans of the holograph. Carthage passages are images 78 to 81 and 85 to 86."
+    },
+    {
+      "id": "jsp-canfield-belnap-1844",
+      "title": "Affidavit of Cyrus Canfield and Gilbert Belnap, 18 June 1844",
+      "type": "affidavit",
+      "repository": "Joseph Smith Papers",
+      "date": "1844-06-18",
+      "url": "https://www.josephsmithpapers.org/paper-summary/affidavit-from-cyrus-canfield-and-gilbert-belnap-18-june-1844/1"
+    },
+    {
+      "id": "belnap-1996",
+      "title": "Brent J. Belnap, Life Story of Gilbert Belnap, 1996",
+      "type": "published history",
+      "date": "1996",
+      "url": "https://belnapfamily.org/Gilbert_Belnap_SUP_Biography_(1996).htm"
+    },
+    {
+      "id": "heritage-with-honor",
+      "title": "W. Dean Belnap, Heritage With Honor, 1974",
+      "type": "published history",
+      "date": "1974",
+      "url": "https://www.belnapfamily.org/Heritage_With_Honor.pdf",
+      "note": "The sleeping-on-the-floor claim is an editorial parenthesis on page 157, not Gilbert's holograph."
+    },
+    {
+      "id": "historylink-henry",
+      "title": "HistoryLink, Henry McBride",
+      "type": "published history",
+      "url": "https://www.historylink.org/file/23018"
+    },
+    {
+      "id": "nga-henry",
+      "title": "National Governors Association, Henry McBride",
+      "type": "official biography",
+      "url": "https://www.nga.org/governor/henry-mcbride/"
+    },
+    {
+      "id": "sidwell-orville-1913",
+      "title": "Adelia B. Cox Sidwell, life sketch of Orville Sutherland Cox, 1913, reprinted 2020",
+      "type": "published history",
+      "date": "1913",
+      "url": "https://utahpioneers.org/2020/11/life-sketch-of-orville-sutherland-cox/"
+    },
+    {
+      "id": "nps-cox-house",
+      "title": "National Register nomination, Cox-Shoemaker-Parry house, Manti",
+      "type": "published history",
+      "url": "https://npgallery.nps.gov/GetAsset/c77923d4-f088-42c3-9976-9dc2595e0a34"
+    },
+    {
+      "id": "greenwell-levi",
+      "title": "Betsy Robena Hammon Greenwell, Early Utah pioneers: Levi Hammon and Polly Chapman Bybee",
+      "type": "published history",
+      "repository": "Internet Archive",
+      "url": "https://archive.org/details/earlyutahpioneer00gree"
+    },
+    {
+      "id": "betsy-dup-1995",
+      "title": "Brent J. Belnap, Betsy Mead McBride, DUP biography, 1995",
+      "type": "published history",
+      "date": "1995",
+      "url": "https://www.belnapfamily.org/Betsy_Mead_McBride_DUP_Biography_(1995).htm"
+    },
+    {
+      "id": "battalion-harlum",
+      "title": "BYU Mormon Battalion database, Harlum McBride",
+      "type": "roster",
+      "url": "https://mormonbattalion.byu.edu/person/110533"
+    },
+    {
+      "id": "martha-sealing",
+      "title": "Martha McBride, sealing affidavit discussed at Joseph Smith's Polygamy",
+      "type": "published history",
+      "url": "https://josephsmithspolygamy.org/plural-wives-overview/martha-mcbride/",
+      "note": "The 8 July 1869 affidavit is reported here. The affidavit itself was not re-transcribed for this site."
+    },
+    {
+      "id": "martha-belnap",
+      "title": "Belnap Family Organization, Martha McBride, 1805 to 1901",
+      "type": "published history",
+      "url": "https://wp.belnapfamily.org/histories-and-documents/martha-mcbride-1805-1901/"
+    },
+    {
+      "id": "robert-memoir",
+      "title": "Family memoir of Robert H. Brown and Eunice Pectol, quoted on a descendant blog",
+      "type": "family memoir",
+      "url": "https://photoforyouebaystore.blogspot.com/2010/11/eunice-pectol-brown.html",
+      "note": "The cemetery donation is unverified until a town record is checked."
+    },
+    {
+      "id": "chdb-robert-brown",
+      "title": "Church History Biographical Database, Robert Brown (1832)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/robert-brown-1832?lang=eng"
+    },
+    {
+      "id": "chdb-jacob",
+      "title": "Church History Biographical Database, Jacob Fuhriman (1831)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/jacob-fuhriman-1831?lang=eng"
+    },
+    {
+      "id": "marion-obituary",
+      "title": "Deseret News obituary of Marion B. Cox, 23 November 2011",
+      "type": "newspaper",
+      "date": "2011-11-23",
+      "url": "https://www.deseret.com/2011/11/23/20717631/obituary-cox-marion-b/"
+    },
+    {
+      "id": "saints-by-sea-unck",
+      "title": "Saints by Sea passenger record, Barend Unck, 1903",
+      "type": "passenger list",
+      "date": "1903",
+      "url": "https://saintsbysea.byu.edu/europe/passenger/3890",
+      "note": "May be a later voyage rather than the original immigration."
+    },
+    {
+      "id": "max-memorial",
+      "title": "Compiled memorial, Max S. McBride, Hyrum City Cemetery",
+      "type": "compiled genealogy",
+      "url": "https://memorialmapper.com/memorial/173854/max-s-mc-bride"
+    },
+    {
+      "id": "keith-obituary-2008",
+      "title": "Obituary of Keith Warren McBride, 2008",
+      "type": "newspaper",
+      "date": "2008",
+      "url": "https://www.allenmortuaries.net/obituaries/keithwarren-mcbride-921"
+    },
+    {
+      "id": "chdb-orville",
+      "title": "Church History Biographical Database, Orville Sutherland Cox (1814)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/orville-sutherland-cox-1814?lang=eng"
+    },
+    {
+      "id": "chdb-levi",
+      "title": "Church History Biographical Database, Levi Bird Hammon (1821)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/levi-bird-hammon-1821?lang=en"
+    },
+    {
+      "id": "compiled-george-household",
+      "title": "Compiled accounts of George McBride's household: FamilyCentral, Church History Biographical Database, and WikiTree McBride-970",
+      "type": "compiled genealogy",
+      "url": "http://www.familycentral.net/index/family.cfm?ref1=5946%3A2585&ref2=5946%3A2586",
+      "note": "Used for dates and places that are not in the family brief. They are probable until a vital record is read."
+    },
+    {
+      "id": "fs-warren-mcbride",
+      "title": "FamilySearch person page for Warren McBride (KWC3-1D1)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWC3-1D1",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-beatrice-josephine-smith",
+      "title": "FamilySearch person page for Beatrice Josephine Smith (KWC3-169)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWC3-169",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-george-wells-mcbride",
+      "title": "FamilySearch person page for George Wells McBride (KW8L-SKK)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KW8L-SKK",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-james-mcbride",
+      "title": "FamilySearch person page for James McBride (KWJR-J4V)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJR-J4V",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-betsy-mead",
+      "title": "FamilySearch person page for Elizabeth Betsy Mead (KWJR-J4N)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJR-J4N",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-abiah-ann-smith",
+      "title": "FamilySearch person page for Abiah Ann Smith (KWJH-D2P)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJH-D2P",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-mary-elizabeth-curtis",
+      "title": "FamilySearch person page for Mary Elizabeth Curtis (KW8L-SK2)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KW8L-SK2",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-daniel-mcbride",
+      "title": "FamilySearch person page for Daniel McBride (LBDF-4M4)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LBDF-4M4",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-abigail-mead",
+      "title": "FamilySearch person page for Abigail Mead (KWV9-4Y1)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWV9-4Y1",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-isaac-mead",
+      "title": "FamilySearch person page for Isaac Mead (LZZW-9TT)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZZW-9TT",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-deborah-mead",
+      "title": "FamilySearch person page for Deborah Mead (LZZW-SSS)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZZW-SSS",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-samuel-mcbride",
+      "title": "FamilySearch person page for Samuel McBride (LKKM-N1M)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-N1M",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-margaret-elizabeth-brown",
+      "title": "FamilySearch person page for Margaret Elizabeth Brown (LKKM-NBB)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NBB",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-gideon-mead",
+      "title": "FamilySearch person page for Gideon Mead Sr (LKKM-NYG)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NYG",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-martha-fiske",
+      "title": "FamilySearch person page for Martha Fiske (LKKM-NYL)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NYL",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-michael-mead",
+      "title": "FamilySearch person page for Michael Mead (LZL6-951)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZL6-951",
+      "note": "The FamilySearch tree's own discussion says this man's identity may be uncertain. His facts are marked probable."
+    },
+    {
+      "id": "fs-freelove-barker",
+      "title": "FamilySearch person page for Freelove Barker (LZL4-S8L)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZL4-S8L",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-nehemiah-mead",
+      "title": "FamilySearch person page for Nehemiah Mead (LZJD-NGX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZJD-NGX",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-sarah-newcomb",
+      "title": "FamilySearch person page for Sarah Newcomb (MSG8-93Q)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/MSG8-93Q",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-andrew-mcbride",
+      "title": "FamilySearch person page for Andrew McBride (PXNX-VCC)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/PXNX-VCC",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-janet-sinclair-duncan",
+      "title": "FamilySearch person page for Janet Sinclair Duncan (GSK4-4BX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/GSK4-4BX",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-enos-mead",
+      "title": "FamilySearch person page for Enos Mead (LKKM-NTZ)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NTZ",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-millicent-meleanson",
+      "title": "FamilySearch person page for Millicent Meleanson (LL97-5HB)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LL97-5HB",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-jonathan-fiske",
+      "title": "FamilySearch person page for Jonathan Fiske (LKKM-NRX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NRX",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-abigail-charity-mead",
+      "title": "FamilySearch person page for Abigail Charity Mead (LKKM-N5R)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-N5R",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-william-brown",
+      "title": "FamilySearch person page for William Brown (LZFV-PM4)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZFV-PM4",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-margaret-davison",
+      "title": "FamilySearch person page for Margaret Davison (LZFV-PMB)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZFV-PMB",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-james-duncan",
+      "title": "FamilySearch person page for James Duncan (GZJC-VBZ)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/GZJC-VBZ",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-elizabeth-brown",
+      "title": "FamilySearch person page for Elizabeth Brown (LZVJ-VM4)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZVJ-VM4",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-nehemiah-mead-sr",
+      "title": "FamilySearch person page for Nehemiah Mead (L823-7GX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/L823-7GX",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-sarah-barton",
+      "title": "FamilySearch person page for Sarah Barton (GDNZ-QJC)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/GDNZ-QJC",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "baugh-reuben-2002",
+      "title": "Alexander L. Baugh, Reuben McBride, first proxy baptism in the Nauvoo font, Mormon Historical Studies 3.2 (2002)",
+      "type": "published history",
+      "url": "https://ensignpeakfoundation.org/wp-content/uploads/2013/05/MHS3.2Fall2002McBrideProxyBaptism.pdf",
+      "note": "Prints Reuben's 1 November 1886 letter and William Clayton's 8 November 1841 note."
+    },
+    {
+      "id": "chdb-abigail-mead",
+      "title": "Church History Biographical Database, Abigail Mead (1770)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/abigail-mead-1770?lang=eng"
+    },
+    {
+      "id": "pioneer-incidents-1952",
+      "title": "Flora Belnap, Pioneer Incidents of Rev. Daniel McBride and Abigail Mead-McBride (1952)",
+      "type": "published history",
+      "url": "https://monstro.us/familyhistory/Vol_I/McBride/Pioneer_Incidents.pdf",
+      "date": "1952"
+    },
+    {
+      "id": "christiansen-farm",
+      "title": "Gerald L. Christiansen, McBride's Farm, Saratoga National Historical Park",
+      "type": "research report",
+      "url": "https://npshistory.com/publications/sara/mcbrides-farm.pdf"
+    },
+    {
+      "id": "christiansen-notes",
+      "title": "Gerald L. Christiansen, Trying to find out more about Samuel McBride",
+      "type": "research notes",
+      "url": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7784-123122-1125-70/dist.pdf?ctx=ArtCtxPublic"
+    },
+    {
+      "id": "virginia-mcbride-1971",
+      "title": "Virginia McBride, Charles R. McBride Memorial, part 1 (1971)",
+      "type": "published history",
+      "url": "https://www.belnapfamily.org/Charles_R_McBride_Memorial_part1.pdf",
+      "date": "1971"
+    },
+    {
+      "id": "albany-committee",
+      "title": "Minutes of the Albany Committee of Correspondence, 1775 to 1778, volume 2",
+      "type": "published record",
+      "url": "https://archive.org/details/minutes1775177802albauoft",
+      "note": "Index entry Mackbride, Samuel, member for Saratoga, 622. The page image of page 622 was not obtained."
+    },
+    {
+      "id": "ny-revolution",
+      "title": "New York in the Revolution as Colony and State, volume 1",
+      "type": "published roster",
+      "url": "https://archive.org/details/newyorkrevolution01statrich"
+    },
+    {
+      "id": "nps-boot",
+      "title": "National Park Service, Boot Monument",
+      "type": "historic site",
+      "url": "https://www.nps.gov/places/boot-monument.htm"
+    },
+    {
+      "id": "wikitree-enos",
+      "title": "WikiTree, Enos Mead (Mead-175), will transcription",
+      "type": "compiled genealogy",
+      "url": "https://www.wikitree.com/wiki/Mead-175"
+    },
+    {
+      "id": "gideon-belnap-page",
+      "title": "Belnap Family Organization, Gideon Mead",
+      "type": "published history",
+      "url": "https://wp.belnapfamily.org/histories-and-documents/gideon-mead-abt-1743-1814/"
+    },
+    {
+      "id": "wikitree-bryant",
+      "title": "WikiTree, Esther Bryant (Bryant-266)",
+      "type": "compiled genealogy",
+      "url": "https://www.wikitree.com/wiki/Bryant-266"
+    },
+    {
+      "id": "james-belnap-page",
+      "title": "Belnap Family Organization, James McBride, 1793 to 1839",
+      "type": "published history",
+      "url": "https://wp.belnapfamily.org/histories-and-documents/james-mcbride-1793-1839/"
     }
   ]
 }

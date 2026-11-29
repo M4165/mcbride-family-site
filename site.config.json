@@ -2,7 +2,9 @@
   "$schema": "https://raw.githubusercontent.com/Belfiore/family-site-engine/main/schema/site-config.schema.json",
   "$comment": "McBride Family History. The engine is not copied into this repository. engine.channel says which release builds the site. Ask Stuart, private access, and visitor identity are left off.",
   "schemaVersion": 1,
-  "engine": {"channel": "stable"},
+  "engine": {
+    "channel": "stable"
+  },
   "site": {
     "name": "McBride Family History",
     "familyName": "McBride",
@@ -26,52 +28,164 @@
     "ask": null
   },
   "nav": [
-    {"href": "index.html", "label": "Home"},
-    {"href": "family-tree.html", "label": "Family Tree"},
-    {"href": "map.html", "label": "Family Map"},
-    {"href": "george-mcbride-fort-lemhi.html", "label": "Fort Lemhi"},
-    {"href": "discoveries.html", "label": "Discoveries"}
+    {
+      "href": "index.html",
+      "label": "Home"
+    },
+    {
+      "href": "family-tree.html",
+      "label": "Family Tree"
+    },
+    {
+      "href": "map.html",
+      "label": "Family Map"
+    },
+    {
+      "href": "family-stories.html",
+      "label": "Stories"
+    },
+    {
+      "href": "george-mcbride-fort-lemhi.html",
+      "label": "Fort Lemhi"
+    },
+    {
+      "href": "discoveries.html",
+      "label": "Discoveries"
+    }
   ],
-  "head": {"fonts": null, "stylesheets": ["styles.css"]},
-  "theme": {"--gold": "#8a6a2f", "--gold-dark": "#6b5022"},
-  "data": {"dir": "data"},
+  "head": {
+    "fonts": null,
+    "stylesheets": [
+      "styles.css"
+    ]
+  },
+  "theme": {
+    "--gold": "#8a6a2f",
+    "--gold-dark": "#6b5022"
+  },
+  "data": {
+    "dir": "data"
+  },
   "tree": {
     "familyLabel": "McBride family",
     "rootPersonId": "mike-mcbride",
     "directLineLabel": "Direct line",
     "generations": [
-      {"generation": 0, "label": "I", "title": "Earliest generation on this tree", "range": null},
-      {"generation": 1, "label": "II", "title": "Their children", "range": null},
-      {"generation": 2, "label": "III", "title": "Warren's generation, and George Wells", "range": null},
-      {"generation": 3, "label": "IV", "title": "Clyde, Renae, Marion, and Joyce", "range": null},
-      {"generation": 4, "label": "V", "title": "Their children", "range": null},
-      {"generation": 5, "label": "VI", "title": "The home person", "range": null}
+      {
+        "generation": 0,
+        "label": "I",
+        "title": "Earliest parents on this tree",
+        "range": null
+      },
+      {
+        "generation": 1,
+        "label": "II",
+        "title": "Andrew McBride and his generation",
+        "range": null
+      },
+      {
+        "generation": 2,
+        "label": "III",
+        "title": "Samuel McBride and his generation",
+        "range": null
+      },
+      {
+        "generation": 3,
+        "label": "IV",
+        "title": "Daniel McBride and Abigail Mead",
+        "range": null
+      },
+      {
+        "generation": 4,
+        "label": "V",
+        "title": "James McBride and Betsy Mead",
+        "range": null
+      },
+      {
+        "generation": 5,
+        "label": "VI",
+        "title": "George McBride and Abiah Ann Smith",
+        "range": null
+      },
+      {
+        "generation": 6,
+        "label": "VII",
+        "title": "George Wells McBride",
+        "range": null
+      },
+      {
+        "generation": 7,
+        "label": "VIII",
+        "title": "Warren McBride and Beatrice Smith",
+        "range": null
+      },
+      {
+        "generation": 8,
+        "label": "IX",
+        "title": "Clyde, Renae, Marion, and Joyce",
+        "range": null
+      },
+      {
+        "generation": 9,
+        "label": "X",
+        "title": "Their children",
+        "range": null
+      },
+      {
+        "generation": 10,
+        "label": "XI",
+        "title": "The home person",
+        "range": null
+      }
     ],
-    "rootOrder": ["james-mcbride", "orville-sutherland-cox", "gilbert-belnap", "levi-hammon"],
+    "rootOrder": [
+      "james-duncan",
+      "william-brown",
+      "enos-mead",
+      "jonathan-fiske",
+      "nehemiah-mead-sr",
+      "orville-sutherland-cox",
+      "gilbert-belnap",
+      "levi-hammon"
+    ],
     "sides": {
       "left": "wesley-clyde-mcbride",
       "right": "diane-cox",
       "leftLabel": "Father's family",
       "rightLabel": "Mother's family"
     },
-    "regions": [
-      {
-        "id": "earlier-mcbride",
-        "label": "Earlier McBride line",
-        "sub": "Link to Warren is not on this tree"
-      }
-    ],
-    "initialView": {"ids": ["wesley-clyde-mcbride", "diane-cox", "mike-mcbride"], "fromGen": 3, "toGen": 5},
+    "regions": [],
+    "initialView": {
+      "ids": [
+        "wesley-clyde-mcbride",
+        "diane-cox",
+        "mike-mcbride"
+      ],
+      "fromGen": 8,
+      "toGen": 10
+    },
     "showConfidence": true,
     "cardPhotos": "set",
     "coupleBlocks": "auto",
-    "legendNote": "The framed group is the earlier McBride line. George McBride is the father of George Wells McBride. The link from George Wells to Warren McBride is not drawn: the brief does not say whether he was Warren's father or grandfather. See <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>.",
+    "legendNote": "The paternal line is drawn from the FamilySearch tree through Andrew McBride, born in 1706 in Antrim, Ireland. See <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>.",
     "noscript": "The same people are introduced on the <a href=\"index.html\">home page</a>."
   },
   "map": {
     "maptilerKey": null,
     "googleEmbedKey": null,
-    "home": {"name": "Utah and Idaho", "bounds": [[-117.4, 36.9], [-109.0, 49.1]]},
+    "home": {
+      "name": "Utah and Idaho",
+      "bounds": [
+        [
+          -117.4,
+          36.9
+        ],
+        [
+          -109.0,
+          49.1
+        ]
+      ]
+    },
     "historicMaps": null,
     "branches": [
       {
@@ -90,7 +204,36 @@
           "george-wells-mcbride",
           "george-mcbride-1826",
           "james-mcbride",
-          "betsy-mead"
+          "betsy-mead",
+          "abiah-ann-smith",
+          "mary-elizabeth-curtis",
+          "daniel-mcbride",
+          "abigail-mead",
+          "isaac-mead",
+          "deborah-mead",
+          "samuel-mcbride",
+          "margaret-elizabeth-brown",
+          "gideon-mead",
+          "martha-fiske",
+          "michael-mead",
+          "freelove-barker",
+          "nehemiah-mead",
+          "sarah-newcomb",
+          "andrew-mcbride",
+          "janet-sinclair-duncan",
+          "enos-mead",
+          "millicent-meleanson",
+          "jonathan-fiske",
+          "abigail-charity-mead",
+          "william-brown",
+          "margaret-davison",
+          "james-duncan",
+          "elizabeth-brown",
+          "nehemiah-mead-sr",
+          "sarah-barton",
+          "reuben-mcbride",
+          "levi-mead",
+          "esther-bryant"
         ]
       },
       {
@@ -123,24 +266,47 @@
         "id": "paternal",
         "label": "Father's family",
         "option": "Father's family (McBride)",
-        "roots": ["clyde-russell-mcbride", "renae-fuhriman", "george-wells-mcbride"]
+        "roots": [
+          "clyde-russell-mcbride",
+          "renae-fuhriman",
+          "george-wells-mcbride"
+        ]
       },
       {
         "id": "maternal",
         "label": "Mother's family",
         "option": "Mother's family (Cox)",
-        "roots": ["marion-b-cox", "joyce-shirley-unck"]
+        "roots": [
+          "marion-b-cox",
+          "joyce-shirley-unck"
+        ]
       },
       {
         "id": "both",
         "label": "Both families",
         "option": "Both families",
-        "roots": ["clyde-russell-mcbride", "renae-fuhriman", "george-wells-mcbride", "marion-b-cox", "joyce-shirley-unck"]
+        "roots": [
+          "clyde-russell-mcbride",
+          "renae-fuhriman",
+          "george-wells-mcbride",
+          "marion-b-cox",
+          "joyce-shirley-unck"
+        ]
       }
     ],
     "noscript": "The account of Fort Lemhi is on <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>."
   },
-  "timeline": {"enabled": true, "showConfidence": true},
-  "widget": {"enabled": false, "exclude": []},
-  "publish": {"exclude": ["README.md"]}
+  "timeline": {
+    "enabled": true,
+    "showConfidence": true
+  },
+  "widget": {
+    "enabled": false,
+    "exclude": []
+  },
+  "publish": {
+    "exclude": [
+      "README.md"
+    ]
+  }
 }
