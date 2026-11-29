@@ -786,6 +786,137 @@
       },
       "confidence": "unverified",
       "changeNote": "The tree note names David Mead. The 1915 correction names John Mead Jr and Ruth Hardy, and makes David that John's brother. Neither father is linked."
+    },
+    {
+      "id": "orville-rich-company",
+      "covers": [
+        "birth:orville-sutherland-cox"
+      ],
+      "personIds": [
+        "orville-sutherland-cox",
+        "elvira-pamela-mills"
+      ],
+      "placeIds": [
+        "salt-lake-city",
+        "plymouth-new-york"
+      ],
+      "found": "2026-11-29",
+      "headline": "Orville Sutherland Cox reached Salt Lake on 3 October 1847 with the Charles C. Rich company.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "FamilySearch LZKB-3XB.",
+        "url": "https://www.familysearch.org/tree/person/details/LZKB-3XB"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The tree gives the birth at Plymouth, New York, on 25 November 1814, the marriage at Lima on 3 October 1839, and the 1847 arrival. A printed portrait under his name gives a different day and year. The tree dates stay."
+    },
+    {
+      "id": "reasor-sisters",
+      "covers": [
+        "birth:eunice-reasor",
+        "birth:sarah-reasor"
+      ],
+      "personIds": [
+        "eunice-reasor",
+        "sarah-reasor",
+        "frederick-reasor",
+        "sarah-kester",
+        "susan-brown"
+      ],
+      "found": "2026-11-29",
+      "headline": "Susan Brown's two grandmothers, Eunice Reasor and Sarah Reasor, were sisters.",
+      "findType": "connection",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "FamilySearch for Frederick Reasor (LZG9-LM2) and his daughters Eunice and Sarah.",
+        "url": "https://www.familysearch.org/tree/person/details/LZG9-LM2"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Both are daughters of Frederick Reasor and Sarah Kester on the tree. Eunice married James Polly Brown. Sarah married George Peter Pectol."
+    },
+    {
+      "id": "orville-runaway",
+      "personIds": [
+        "orville-sutherland-cox"
+      ],
+      "found": "2026-11-29",
+      "headline": "A daughter's account says Orville Cox ran away from a blacksmith apprenticeship before he was 15.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "Euphrasia Cox Day, Short Bio of Orville Sutherland Cox, 1 May 1934.",
+        "url": "https://www.familysearch.org/tree/person/details/LZKB-3XB"
+      },
+      "confidence": "family tradition",
+      "changeNote": "Family account. The same memory has him meet Sylvester Hulet near Far West and say he would join no religion to get a wife."
+    },
+    {
+      "id": "ss-canada-1903",
+      "personIds": [
+        "berend-unck",
+        "geertruida-bod"
+      ],
+      "placeIds": [
+        "arnhem-netherlands",
+        "ogden-utah"
+      ],
+      "found": "2026-11-29",
+      "headline": "Berend Unck and his family are on the steamship Canada passenger list of 19 February 1903.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "Passengers by Steamship Canada, sailing 19 February 1903, Holland passengers from Arnhem to Ogden.",
+        "url": "https://www.familysearch.org/tree/person/details/KWCK-FR5"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The tree gives Boston on 2 March 1903. Wander's coming as a stowaway is a separate family account, not this list."
+    },
+    {
+      "id": "wander-stowaway",
+      "personIds": [
+        "wander-unck-sr"
+      ],
+      "placeIds": [
+        "velp-netherlands",
+        "ogden-utah"
+      ],
+      "found": "2026-11-29",
+      "headline": "A family account says Wander Unck came from Holland as a stowaway and then brought his family.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "Journey from Holland, FamilySearch memory by staceylynnunck1.",
+        "url": "https://www.familysearch.org/tree/person/details/KWCZ-M95"
+      },
+      "confidence": "family tradition",
+      "changeNote": "Family account. His parents and siblings are on the 1903 Canada list. He married in Ogden in 1906."
+    },
+    {
+      "id": "climena-cider",
+      "personIds": [
+        "thomas-delaun-mills"
+      ],
+      "found": "2026-11-29",
+      "headline": "The poisoned-cider story about Climena Mills Wilcox is a family tradition.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": "Story Collection by Orville Cox Day.",
+      "confidence": "family tradition",
+      "changeNote": "The collection tells it as a family legend. Climena is not given a card. She is named as Thomas Delaun Mills's sister in that account."
+    },
+    {
+      "id": "sylvanus-revolution",
+      "personIds": [
+        "sylvanus-hulet"
+      ],
+      "found": "2026-11-29",
+      "headline": "Revolutionary service for Sylvanus Hulet stays possible.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": "Story Collection by Orville Cox Day.",
+      "confidence": "unverified",
+      "changeNote": "The story collection says he had been a soldier in the Revolution. No service record was attached in this pass, so it stays possible."
     }
   ]
 }

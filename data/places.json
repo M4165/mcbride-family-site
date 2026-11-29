@@ -337,6 +337,55 @@
           "sourceIds": [
             "fs-abigail-mead"
           ]
+        },
+        {
+          "id": "pe-ogden-wander-died",
+          "type": "died",
+          "personIds": [
+            "wander-unck-sr"
+          ],
+          "sourceIds": [
+            "fs-wander-unck-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 11 August 1972.",
+          "date": "1972-08-11",
+          "dateStart": "1972-08-11",
+          "dateEnd": "1972-08-11",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-ogden-jannetje-died",
+          "type": "died",
+          "personIds": [
+            "jannetje-schouten"
+          ],
+          "sourceIds": [
+            "fs-jannetje-schouten"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 26 May 1973.",
+          "date": "1973-05-26",
+          "dateStart": "1973-05-26",
+          "dateEnd": "1973-05-26",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-ogden-unck-married",
+          "type": "married",
+          "personIds": [
+            "wander-unck-sr",
+            "jannetje-schouten"
+          ],
+          "sourceIds": [
+            "fs-wander-unck-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 19 February 1906.",
+          "date": "1906-02-19",
+          "dateStart": "1906-02-19",
+          "dateEnd": "1906-02-19",
+          "datePrecision": "day"
         }
       ]
     },
@@ -437,13 +486,13 @@
     },
     {
       "id": "velp-netherlands",
-      "name": "Velp, Netherlands",
+      "name": "Velp, Gelderland, Netherlands",
       "kind": "town",
       "precision": "town",
-      "lat": null,
-      "lng": null,
-      "uncertaintyMetres": null,
-      "coordinateMethod": "Not pinned. The brief says Velp, Netherlands, and does not say which town of that name.",
+      "lat": 51.994,
+      "lng": 5.973,
+      "uncertaintyMetres": 2500,
+      "coordinateMethod": "Town center of Velp, Gelderland, not a street.",
       "coordinateSourceIds": [
         "place-coordinates"
       ],
@@ -452,20 +501,72 @@
       "country": "Netherlands",
       "events": [
         {
-          "id": "pe-velp-netherlands-from-wander-unck-sr",
-          "type": "lived",
+          "id": "pe-velp-wander-born",
+          "type": "born",
           "personIds": [
             "wander-unck-sr"
           ],
-          "factRef": "wander-unck-sr.residences[0]",
-          "confidence": "confirmed",
           "sourceIds": [
-            "family-brief"
+            "fs-wander-unck-sr"
           ],
-          "summary": "The family tree says he was from Velp, Netherlands. It does not give a year, and it does not say this was a birthplace. It also does not say which Velp, so the map does not pin a point."
+          "confidence": "confirmed",
+          "summary": "Born 23 November 1882.",
+          "date": "1882-11-23",
+          "dateStart": "1882-11-23",
+          "dateEnd": "1882-11-23",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-velp-berend-born",
+          "type": "born",
+          "personIds": [
+            "berend-unck"
+          ],
+          "sourceIds": [
+            "fs-berend-unck"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 18 December 1853.",
+          "date": "1853-12-18",
+          "dateStart": "1853-12-18",
+          "dateEnd": "1853-12-18",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-velp-geertruida-born",
+          "type": "born",
+          "personIds": [
+            "geertruida-bod"
+          ],
+          "sourceIds": [
+            "fs-geertruida-bod"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 22 August 1858.",
+          "date": "1858-08-22",
+          "dateStart": "1858-08-22",
+          "dateEnd": "1858-08-22",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-velp-unck-married",
+          "type": "married",
+          "personIds": [
+            "jan-hendrik-unck",
+            "margrieta-ten-erven"
+          ],
+          "sourceIds": [
+            "fs-jan-hendrik-unck"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 16 February 1803.",
+          "date": "1803-02-16",
+          "dateStart": "1803-02-16",
+          "dateEnd": "1803-02-16",
+          "datePrecision": "day"
         }
       ],
-      "blurb": "Wander Unck Sr is described as from Velp, Netherlands. The brief does not say which Velp, so there is no pin."
+      "blurb": "Wander Unck was born here in 1882. His father Berend and grandmother Geertruida were born here too."
     },
     {
       "id": "amsterdam",
@@ -495,9 +596,42 @@
             "family-brief"
           ],
           "summary": "The family tree says she was from Amsterdam. It does not give a year or a street, and it does not say this was a birthplace."
+        },
+        {
+          "id": "pe-amsterdam-jannetje-born",
+          "type": "born",
+          "personIds": [
+            "jannetje-schouten"
+          ],
+          "sourceIds": [
+            "fs-jannetje-schouten"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 19 February 1886.",
+          "date": "1886-02-19",
+          "dateStart": "1886-02-19",
+          "dateEnd": "1886-02-19",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-amsterdam-schouten-married",
+          "type": "married",
+          "personIds": [
+            "jan-schouten",
+            "mietje-knuijver"
+          ],
+          "sourceIds": [
+            "fs-jan-schouten"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 8 February 1882.",
+          "date": "1882-02-08",
+          "dateStart": "1882-02-08",
+          "dateEnd": "1882-02-08",
+          "datePrecision": "day"
         }
       ],
-      "blurb": "Jannetje Schouten is described as from Amsterdam. The brief does not give a street or call this a birthplace."
+      "blurb": "Jannetje Schouten was born here in 1886. Her parents married here in 1882."
     },
     {
       "id": "carthage-illinois",
@@ -598,6 +732,18 @@
           "dateStart": "1841-11-08",
           "dateEnd": "1841-11-08",
           "datePrecision": "day"
+        },
+        {
+          "id": "pe-nauvoo-orville",
+          "type": "lived",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "euphrasia-cox-day-1934"
+          ],
+          "confidence": "family tradition",
+          "summary": "Family account: baptized here three days after his wedding, and a Nauvoo Legion bandsman."
         }
       ],
       "blurb": "Gilbert Belnap's journal and Orville Cox's 1913 sketch both use Nauvoo as the 1840s setting."
@@ -633,6 +779,18 @@
           "dateStart": "1899",
           "dateEnd": "1899",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-hooper-marion-buried",
+          "type": "buried",
+          "personIds": [
+            "marion-b-cox"
+          ],
+          "sourceIds": [
+            "fs-marion-b-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Buried at Hooper Cemetery."
         }
       ],
       "blurb": "Published Belnap sketches give Hooper as the place Gilbert Belnap died in 1899. That date is not on his tree card."
@@ -703,6 +861,22 @@
           "dateStart": "1888",
           "dateEnd": "1888",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-fairview-orville-died",
+          "type": "died",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "fs-orville-sutherland-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 4 July 1888.",
+          "date": "1888-07-04",
+          "dateStart": "1888-07-04",
+          "dateEnd": "1888-07-04",
+          "datePrecision": "day"
         }
       ],
       "blurb": "Sidwell's 1913 sketch says Orville Sutherland Cox died here on 4 July 1888."
@@ -817,6 +991,22 @@
           "dateStart": "1849",
           "dateEnd": "1849",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-manti-delaun-born",
+          "type": "born",
+          "personIds": [
+            "delaun-mills-cox"
+          ],
+          "sourceIds": [
+            "fs-delaun-mills-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 24 March 1850.",
+          "date": "1850-03-24",
+          "dateStart": "1850-03-24",
+          "dateEnd": "1850-03-24",
+          "datePrecision": "day"
         }
       ],
       "blurb": "Sidwell says Orville Cox reached the future site of Manti on 19 November 1849."
@@ -2887,6 +3077,1076 @@
         }
       ],
       "blurb": "Andrew McBride and Janet Sinclair Duncan married here in 1725."
+    },
+    {
+      "id": "plymouth-new-york",
+      "name": "Plymouth, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.616,
+      "lng": -75.95,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-plymouth-orville",
+          "type": "born",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "fs-orville-sutherland-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 25 November 1814.",
+          "date": "1814-11-25",
+          "dateStart": "1814-11-25",
+          "dateEnd": "1814-11-25",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Orville Sutherland Cox was born here on 25 November 1814."
+    },
+    {
+      "id": "nelson-ohio",
+      "name": "Nelson, Ohio",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.305,
+      "lng": -81.05,
+      "uncertaintyMetres": 6000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-nelson-elvira",
+          "type": "born",
+          "personIds": [
+            "elvira-pamela-mills"
+          ],
+          "sourceIds": [
+            "fs-elvira-pamela-mills"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 2 March 1820.",
+          "date": "1820-03-02",
+          "dateStart": "1820-03-02",
+          "dateEnd": "1820-03-02",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-nelson-mills-married",
+          "type": "married",
+          "personIds": [
+            "robert-frederick-mills",
+            "rhoda-hulet"
+          ],
+          "sourceIds": [
+            "fs-robert-frederick-mills"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 28 February 1819.",
+          "date": "1819-02-28",
+          "dateStart": "1819-02-28",
+          "dateEnd": "1819-02-28",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Elvira Pamela Mills was born here. Her parents married here in 1819."
+    },
+    {
+      "id": "lima-illinois",
+      "name": "Lima, Illinois",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.155,
+      "lng": -91.375,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-lima-orville-married",
+          "type": "married",
+          "personIds": [
+            "orville-sutherland-cox",
+            "elvira-pamela-mills"
+          ],
+          "sourceIds": [
+            "fs-orville-sutherland-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 3 October 1839.",
+          "date": "1839-10-03",
+          "dateStart": "1839-10-03",
+          "dateEnd": "1839-10-03",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Orville Sutherland Cox and Elvira Pamela Mills married here on 3 October 1839."
+    },
+    {
+      "id": "cambridge-massachusetts",
+      "name": "Cambridge, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.3736,
+      "lng": -71.1097,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-cambridge-cox-1807",
+          "type": "married",
+          "personIds": [
+            "jonathan-upham-cox",
+            "lucinda-blood"
+          ],
+          "sourceIds": [
+            "fs-jonathan-upham-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 31 August 1807.",
+          "date": "1807-08-31",
+          "dateStart": "1807-08-31",
+          "dateEnd": "1807-08-31",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-cambridge-cox-1739",
+          "type": "married",
+          "personIds": [
+            "matthew-cox",
+            "elizabeth-russell"
+          ],
+          "sourceIds": [
+            "fs-matthew-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 30 March 1739.",
+          "date": "1739-03-30",
+          "dateStart": "1739-03-30",
+          "dateEnd": "1739-03-30",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Jonathan Upham Cox and Lucinda Blood married here in 1807. Matthew Cox and Elizabeth Russell married here in 1739."
+    },
+    {
+      "id": "malden-massachusetts",
+      "name": "Malden, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.425,
+      "lng": -71.066,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-malden-deland",
+          "type": "married",
+          "personIds": [
+            "john-deland-iii",
+            "judith-upham"
+          ],
+          "sourceIds": [
+            "fs-john-deland-iii"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 22 November 1739.",
+          "date": "1739-11-22",
+          "dateStart": "1739-11-22",
+          "dateEnd": "1739-11-22",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "John Deland III and Judith Upham married here in 1739."
+    },
+    {
+      "id": "townsend-massachusetts",
+      "name": "Townsend, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.667,
+      "lng": -71.705,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-townsend-blood",
+          "type": "married",
+          "personIds": [
+            "caleb-blood",
+            "hepzibah-jewett"
+          ],
+          "sourceIds": [
+            "fs-caleb-blood"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 22 March 1781.",
+          "date": "1781-03-22",
+          "dateStart": "1781-03-22",
+          "dateEnd": "1781-03-22",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Caleb Blood and Hepzibah Jewett married here in 1781."
+    },
+    {
+      "id": "becket-massachusetts",
+      "name": "Becket, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.332,
+      "lng": -73.085,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-becket-mills",
+          "type": "married",
+          "personIds": [
+            "thomas-delaun-mills",
+            "sophia-latimer"
+          ],
+          "sourceIds": [
+            "fs-thomas-delaun-mills"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 30 June 1791.",
+          "date": "1791-06-30",
+          "dateStart": "1791-06-30",
+          "dateEnd": "1791-06-30",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Thomas Delaun Mills and Sophia Latimer married here in 1791."
+    },
+    {
+      "id": "lee-massachusetts",
+      "name": "Lee, Massachusetts",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.304,
+      "lng": -73.248,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-lee-hulet",
+          "type": "married",
+          "personIds": [
+            "sylvanus-hulet",
+            "mary-lewis"
+          ],
+          "sourceIds": [
+            "fs-sylvanus-hulet"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1786.",
+          "date": "1786",
+          "dateStart": "1786",
+          "dateEnd": "1786",
+          "datePrecision": "year"
+        },
+        {
+          "id": "pe-lee-lewis",
+          "type": "married",
+          "personIds": [
+            "francis-lewis",
+            "jane-squawman"
+          ],
+          "sourceIds": [
+            "fs-francis-lewis"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1761.",
+          "date": "1761",
+          "dateStart": "1761",
+          "dateEnd": "1761",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Sylvanus Hulet and Mary Lewis married here in 1786. Her parents married here in 1761."
+    },
+    {
+      "id": "hartford-connecticut",
+      "name": "Hartford, Connecticut",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.764,
+      "lng": -72.685,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-hartford-mills",
+          "type": "married",
+          "personIds": [
+            "ezekiel-adolphus-mills",
+            "ursula-phelps"
+          ],
+          "sourceIds": [
+            "fs-ezekiel-adolphus-mills"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1762.",
+          "date": "1762",
+          "dateStart": "1762",
+          "dateEnd": "1762",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Ezekiel Adolphus Mills and Ursula Phelps married here in 1762."
+    },
+    {
+      "id": "simsbury-connecticut",
+      "name": "Simsbury, Connecticut",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.876,
+      "lng": -72.8,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-simsbury-latimer",
+          "type": "married",
+          "personIds": [
+            "jonathan-latimer",
+            "rachael-wilcoxson"
+          ],
+          "sourceIds": [
+            "fs-jonathan-latimer"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 4 December 1760.",
+          "date": "1760-12-04",
+          "dateStart": "1760-12-04",
+          "dateEnd": "1760-12-04",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Jonathan P. Latimer Jr and Rachael Wilcoxson married here in 1760."
+    },
+    {
+      "id": "windham-connecticut",
+      "name": "Windham, Connecticut",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.7,
+      "lng": -72.157,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-windham-hulet",
+          "type": "married",
+          "personIds": [
+            "john-hulet",
+            "sarah-searls"
+          ],
+          "sourceIds": [
+            "fs-john-hulet"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 4 December 1746.",
+          "date": "1746-12-04",
+          "dateStart": "1746-12-04",
+          "dateEnd": "1746-12-04",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "John Hulet and Sarah Searls married here in 1746."
+    },
+    {
+      "id": "floyd-indiana",
+      "name": "Floyd County, Indiana",
+      "kind": "town",
+      "precision": "town",
+      "lat": 38.32,
+      "lng": -85.9,
+      "uncertaintyMetres": 12000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-floyd-brown",
+          "type": "married",
+          "personIds": [
+            "james-polly-brown",
+            "eunice-reasor"
+          ],
+          "sourceIds": [
+            "fs-james-polly-brown"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 14 April 1826.",
+          "date": "1826-04-14",
+          "dateStart": "1826-04-14",
+          "dateEnd": "1826-04-14",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-floyd-pectol",
+          "type": "married",
+          "personIds": [
+            "george-peter-pectol",
+            "sarah-reasor"
+          ],
+          "sourceIds": [
+            "fs-george-peter-pectol"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 2 November 1828.",
+          "date": "1828-11-02",
+          "dateStart": "1828-11-02",
+          "dateEnd": "1828-11-02",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "James Polly Brown married Eunice Reasor here in 1826. George Peter Pectol married her sister Sarah here in 1828."
+    },
+    {
+      "id": "shelby-kentucky",
+      "name": "Shelby County, Kentucky",
+      "kind": "town",
+      "precision": "town",
+      "lat": 38.21,
+      "lng": -85.22,
+      "uncertaintyMetres": 12000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-shelby-brown",
+          "type": "married",
+          "personIds": [
+            "robert-brown-1775",
+            "margaret-polly"
+          ],
+          "sourceIds": [
+            "fs-robert-brown-1775"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 5 February 1799.",
+          "date": "1799-02-05",
+          "dateStart": "1799-02-05",
+          "dateEnd": "1799-02-05",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-shelby-reasor",
+          "type": "married",
+          "personIds": [
+            "frederick-reasor",
+            "sarah-kester"
+          ],
+          "sourceIds": [
+            "fs-frederick-reasor"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 7 December 1805.",
+          "date": "1805-12-07",
+          "dateStart": "1805-12-07",
+          "dateEnd": "1805-12-07",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Robert H. Brown married Margaret Polly here in 1799. Frederick Reasor married Sarah Kester here in 1805."
+    },
+    {
+      "id": "sullivan-tennessee",
+      "name": "Sullivan County, Tennessee",
+      "kind": "town",
+      "precision": "town",
+      "lat": 36.5,
+      "lng": -82.3,
+      "uncertaintyMetres": 15000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-sullivan-pectol",
+          "type": "married",
+          "personIds": [
+            "george-pectol-1766",
+            "elizabeth-lidick"
+          ],
+          "sourceIds": [
+            "fs-george-pectol-1766"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married in 1804.",
+          "date": "1804",
+          "dateStart": "1804",
+          "dateEnd": "1804",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "George Peter Pectol and Elizabeth Lidick married here in 1804."
+    },
+    {
+      "id": "st-george-utah",
+      "name": "St. George, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 37.096,
+      "lng": -113.568,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-stgeorge-susan",
+          "type": "born",
+          "personIds": [
+            "susan-brown"
+          ],
+          "sourceIds": [
+            "fs-susan-brown"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born 18 April 1862.",
+          "date": "1862-04-18",
+          "dateStart": "1862-04-18",
+          "dateEnd": "1862-04-18",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-stgeorge-cox-married",
+          "type": "married",
+          "personIds": [
+            "delaun-mills-cox",
+            "susan-brown"
+          ],
+          "sourceIds": [
+            "fs-delaun-mills-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 8 August 1877 in the St. George Temple.",
+          "date": "1877-08-08",
+          "dateStart": "1877-08-08",
+          "dateEnd": "1877-08-08",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Susan Brown was born here in 1862. She married Delaun Mills Cox in the St. George Temple in 1877."
+    },
+    {
+      "id": "kanab-utah",
+      "name": "Kanab, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 37.048,
+      "lng": -112.526,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-kanab-delaun",
+          "type": "died",
+          "personIds": [
+            "delaun-mills-cox"
+          ],
+          "sourceIds": [
+            "fs-delaun-mills-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 24 April 1932.",
+          "date": "1932-04-24",
+          "dateStart": "1932-04-24",
+          "dateEnd": "1932-04-24",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Delaun Mills Cox died here on 24 April 1932."
+    },
+    {
+      "id": "salt-lake-city",
+      "name": "Salt Lake City, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 40.76,
+      "lng": -111.891,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-slc-orville",
+          "type": "lived",
+          "personIds": [
+            "orville-sutherland-cox"
+          ],
+          "sourceIds": [
+            "fs-orville-sutherland-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Reached Salt Lake on 3 October 1847 with the Charles C. Rich company.",
+          "date": "1847-10-03",
+          "dateStart": "1847-10-03",
+          "dateEnd": "1847-10-03",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-slc-edward-married",
+          "type": "married",
+          "personIds": [
+            "edward-cox",
+            "polly-estella-belnap"
+          ],
+          "sourceIds": [
+            "fs-edward-cox"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 8 January 1908.",
+          "date": "1908-01-08",
+          "dateStart": "1908-01-08",
+          "dateEnd": "1908-01-08",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-slc-berend-died",
+          "type": "died",
+          "personIds": [
+            "berend-unck"
+          ],
+          "sourceIds": [
+            "fs-berend-unck"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 11 July 1917.",
+          "date": "1917-07-11",
+          "dateStart": "1917-07-11",
+          "dateEnd": "1917-07-11",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-slc-geertruida-died",
+          "type": "died",
+          "personIds": [
+            "geertruida-bod"
+          ],
+          "sourceIds": [
+            "fs-geertruida-bod"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died 10 September 1939.",
+          "date": "1939-09-10",
+          "dateStart": "1939-09-10",
+          "dateEnd": "1939-09-10",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Orville Sutherland Cox arrived here on 3 October 1847. Later Cox and Belnap marriages were recorded here, and Berend Unck died here."
+    },
+    {
+      "id": "washington-heights-cemetery",
+      "name": "Washington Heights Cemetery, Ogden, Utah",
+      "kind": "cemetery",
+      "precision": "town",
+      "lat": 41.178,
+      "lng": -111.94,
+      "uncertaintyMetres": 2000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-wh-wander",
+          "type": "buried",
+          "personIds": [
+            "wander-unck-sr"
+          ],
+          "sourceIds": [
+            "fs-wander-unck-sr"
+          ],
+          "confidence": "confirmed",
+          "summary": "Buried at Washington Heights Cemetery."
+        }
+      ],
+      "blurb": "Wander Unck is buried here."
+    },
+    {
+      "id": "wasatch-lawn-cemetery",
+      "name": "Wasatch Lawn Cemetery, Salt Lake City, Utah",
+      "kind": "cemetery",
+      "precision": "town",
+      "lat": 40.7,
+      "lng": -111.842,
+      "uncertaintyMetres": 2000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-wl-berend",
+          "type": "buried",
+          "personIds": [
+            "berend-unck"
+          ],
+          "sourceIds": [
+            "fs-berend-unck"
+          ],
+          "confidence": "confirmed",
+          "summary": "Buried at Wasatch Lawn."
+        }
+      ],
+      "blurb": "Berend Unck, the carpenter from Velp, is buried here."
+    },
+    {
+      "id": "rheden-netherlands",
+      "name": "Rheden, Gelderland, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.005,
+      "lng": 6.029,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-rheden-1877",
+          "type": "married",
+          "personIds": [
+            "berend-unck",
+            "geertruida-bod"
+          ],
+          "sourceIds": [
+            "fs-berend-unck"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 21 January 1877.",
+          "date": "1877-01-21",
+          "dateStart": "1877-01-21",
+          "dateEnd": "1877-01-21",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-rheden-1837",
+          "type": "married",
+          "personIds": [
+            "berend-unck-1808",
+            "hendrika-van-hulst"
+          ],
+          "sourceIds": [
+            "fs-berend-unck-1808"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 7 October 1837.",
+          "date": "1837-10-07",
+          "dateStart": "1837-10-07",
+          "dateEnd": "1837-10-07",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Berend Unck and Geertruida Bod married here in 1877. Their parents married here too."
+    },
+    {
+      "id": "putten-netherlands",
+      "name": "Putten, Gelderland, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.259,
+      "lng": 5.606,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-putten-schouten",
+          "type": "married",
+          "personIds": [
+            "rijndert-schouten",
+            "sophia-porsius"
+          ],
+          "sourceIds": [
+            "fs-rijndert-schouten"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 17 July 1847.",
+          "date": "1847-07-17",
+          "dateStart": "1847-07-17",
+          "dateEnd": "1847-07-17",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Rijndert Schouten married Sophia Porsius here in 1847."
+    },
+    {
+      "id": "barneveld-netherlands",
+      "name": "Barneveld, Gelderland, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.139,
+      "lng": 5.585,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-barneveld-knuijver",
+          "type": "married",
+          "personIds": [
+            "johannes-david-knuijver",
+            "jannetje-van-de-pol"
+          ],
+          "sourceIds": [
+            "fs-johannes-david-knuijver"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 20 October 1853.",
+          "date": "1853-10-20",
+          "dateStart": "1853-10-20",
+          "dateEnd": "1853-10-20",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Johannes David Knuijver married Jannetje van de Pol here in 1853."
+    },
+    {
+      "id": "arnhem-netherlands",
+      "name": "Arnhem, Gelderland, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 51.985,
+      "lng": 5.898,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-arnhem-knuijver",
+          "type": "married",
+          "personIds": [
+            "arnoldus-knuijver",
+            "catharina-mulder"
+          ],
+          "sourceIds": [
+            "fs-arnoldus-knuijver"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 17 June 1824.",
+          "date": "1824-06-17",
+          "dateStart": "1824-06-17",
+          "dateEnd": "1824-06-17",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-arnhem-canada",
+          "type": "sailed",
+          "personIds": [
+            "berend-unck",
+            "geertruida-bod"
+          ],
+          "sourceIds": [
+            "fs-berend-unck"
+          ],
+          "confidence": "confirmed",
+          "summary": "The Canada passenger list books the Holland party from Arnhem to Ogden.",
+          "date": "1903",
+          "dateStart": "1903",
+          "dateEnd": "1903",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Arnoldus Knuijver married Catharina Maria Mulder here in 1824. The 1903 Holland passengers were booked from Arnhem toward Ogden."
+    },
+    {
+      "id": "zutphen-netherlands",
+      "name": "Zutphen, Gelderland, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.142,
+      "lng": 6.196,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-zutphen-hulst",
+          "type": "married",
+          "personIds": [
+            "nicolaas-van-hulst",
+            "johanna-maria-stok"
+          ],
+          "sourceIds": [
+            "fs-nicolaas-van-hulst"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 8 June 1814.",
+          "date": "1814-06-08",
+          "dateStart": "1814-06-08",
+          "dateEnd": "1814-06-08",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Nicolaas van Hulst and Johanna Maria Stok married here in 1814."
+    },
+    {
+      "id": "loenen-netherlands",
+      "name": "Loenen, Gelderland, Netherlands",
+      "kind": "town",
+      "precision": "town",
+      "lat": 52.12,
+      "lng": 6.02,
+      "uncertaintyMetres": 12000,
+      "coordinateMethod": "Town or parish center, not a street address. The halo is the uncertainty around that center.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Netherlands",
+      "events": [
+        {
+          "id": "pe-loenen-burgers",
+          "type": "married",
+          "personIds": [
+            "johannes-burgers",
+            "hendrika-beerenschot"
+          ],
+          "sourceIds": [
+            "fs-johannes-burgers"
+          ],
+          "confidence": "confirmed",
+          "summary": "Married 13 May 1815.",
+          "date": "1815-05-13",
+          "dateStart": "1815-05-13",
+          "dateEnd": "1815-05-13",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Johannes Burgers and Hendrika Beerenschot married here in 1815. The halo is wide because more than one Loenen exists."
     }
   ]
 }
