@@ -407,6 +407,211 @@
       },
       "confidence": "probable",
       "changeNote": "Because the tree itself flags the identity, his birth, death, and the parent link are marked probable rather than confirmed."
+    },
+    {
+      "id": "reuben-nauvoo-font",
+      "personIds": [
+        "reuben-mcbride",
+        "daniel-mcbride"
+      ],
+      "placeIds": [
+        "nauvoo-illinois"
+      ],
+      "found": "2026-11-28",
+      "headline": "Reuben McBride was the first person baptized for the dead in the Nauvoo Temple font on 8 November 1841.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "William Clayton's contemporary note, printed by Alexander L. Baugh, with Reuben's 1886 letter.",
+        "url": "https://ensignpeakfoundation.org/wp-content/uploads/2013/05/MHS3.2Fall2002McBrideProxyBaptism.pdf"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Brigham Young baptized him six times. A public service on 21 November is often called the first. Clayton dates Reuben's service two weeks earlier."
+    },
+    {
+      "id": "abigail-1847-company",
+      "personIds": [
+        "abigail-mead"
+      ],
+      "placeIds": [
+        "ogden-utah"
+      ],
+      "found": "2026-11-28",
+      "headline": "Abigail Mead McBride, age 77, joined the Edward Hunter and Jacob Foutz company from 19 June to 1 October 1847.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Church History Biographical Database, Abigail Mead.",
+        "url": "https://history.churchofjesuschrist.org/chd/individual/abigail-mead-1770?lang=eng"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The 1836 patriarchal blessing wording is probable. A story that she bandaged handcart feet in Ogden cannot be hers: she died in 1854, and those companies arrived in 1856."
+    },
+    {
+      "id": "mcbride-saratoga-farm",
+      "personIds": [
+        "samuel-mcbride",
+        "daniel-mcbride"
+      ],
+      "placeIds": [
+        "saratoga-battlefield",
+        "stillwater-new-york"
+      ],
+      "found": "2026-11-28",
+      "headline": "Samuel McBride's leased farm stood on the Saratoga battlefield, next to Freeman's Farm, about 97 acres.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Gerald L. Christiansen, McBride's Farm, for Saratoga National Historical Park.",
+        "url": "https://npshistory.com/publications/sara/mcbrides-farm.pdf"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Benedict Arnold was wounded on 7 October 1777 at the Breymann Redoubt, not on this farm. That claim is rejected."
+    },
+    {
+      "id": "samuel-albany-committee",
+      "personIds": [
+        "samuel-mcbride"
+      ],
+      "placeIds": [
+        "stillwater-new-york"
+      ],
+      "found": "2026-11-28",
+      "headline": "A Samuel Mackbride was elected to the Albany Committee of Correspondence for the Saratoga District on 26 November 1776.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Minutes of the Albany Committee of Correspondence, index entry for page 622.",
+        "url": "https://archive.org/details/minutes1775177802albauoft"
+      },
+      "confidence": "probable",
+      "changeNote": "Confirmed that a man of that name was elected. Probable that he is the Stillwater tenant who married Margaret Brown. The page image of printed page 622 was not obtained."
+    },
+    {
+      "id": "samuel-fort-ann",
+      "personIds": [
+        "samuel-mcbride"
+      ],
+      "placeIds": [
+        "fort-ann-new-york"
+      ],
+      "found": "2026-11-28",
+      "headline": "A Samuel McBride of Col. McCrea's levies was in service at Fort Ann in August 1780, and no McBride is on the 10 October prisoner list.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Christiansen's transcript of the Public Papers of George Clinton, volume 6, pages 38 to 39, and his note on the prisoner list.",
+        "url": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7784-123122-1125-70/dist.pdf?ctx=ArtCtxPublic"
+      },
+      "confidence": "probable",
+      "changeNote": "Probable that the levy man is this family's Samuel. Confirmed that the prisoner list he copied names no McBride."
+    },
+    {
+      "id": "villenova-baptisms-1833",
+      "personIds": [
+        "abigail-mead",
+        "james-mcbride",
+        "betsy-mead",
+        "reuben-mcbride"
+      ],
+      "placeIds": [
+        "villenova-new-york"
+      ],
+      "found": "2026-11-28",
+      "headline": "Abigail, James, Betsy, and other close kin were baptized at Villenova, New York, in June 1833.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Journal History and the Church History Biographical Database, with the 1995 DUP biography for 13 and 16 June.",
+        "url": "https://history.churchofjesuschrist.org/chd/individual/abigail-mead-1770?lang=eng"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The story that Daniel wished he could say Thus saith the Lord is family tradition. He is not in the minister lists the 1971 memorial checked."
+    },
+    {
+      "id": "james-kirtland-missouri",
+      "personIds": [
+        "james-mcbride",
+        "betsy-mead"
+      ],
+      "placeIds": [
+        "kirtland-ohio",
+        "barry-illinois"
+      ],
+      "found": "2026-11-28",
+      "headline": "Published family history says James McBride moved to Kirtland in 1837 and to Missouri in 1838, and died in Pike County on 13 August 1839.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Brent J. Belnap, DUP biography of Betsy Mead McBride, 1995.",
+        "url": "https://www.belnapfamily.org/Betsy_Mead_McBride_DUP_Biography_(1995).htm"
+      },
+      "confidence": "probable",
+      "changeNote": "The death date and place are confirmed and are on his card. The Kirtland and Missouri moves were not re-proved from a contemporary Pike County record."
+    },
+    {
+      "id": "grandsons-antrim",
+      "personIds": [
+        "samuel-mcbride",
+        "andrew-mcbride",
+        "janet-sinclair-duncan"
+      ],
+      "placeIds": [
+        "antrim-ireland",
+        "stillwater-new-york"
+      ],
+      "found": "2026-11-28",
+      "headline": "John and Reuben McBride wrote that their grandfather Samuel was born in County Antrim, Ireland.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "John McBride's Seventies record and Reuben McBride's journal, as quoted by Christiansen.",
+        "url": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7784-123122-1125-70/dist.pdf?ctx=ArtCtxPublic"
+      },
+      "confidence": "confirmed",
+      "changeNote": "That testimony supports the Antrim origin. Andrew McBride and Janet Sinclair Duncan stay confirmed on the tree from FamilySearch. This pass did not find a separate Irish parish entry for them."
+    },
+    {
+      "id": "enos-mead-will",
+      "personIds": [
+        "enos-mead",
+        "gideon-mead",
+        "millicent-meleanson"
+      ],
+      "placeIds": [
+        "great-nine-partners"
+      ],
+      "found": "2026-11-28",
+      "headline": "Enos Mead's will of 19 December 1774 leaves Gideon Mead eighty acres of the Nine Partners homestead, including the house where Gideon lived.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Will transcribed on WikiTree, Enos Mead, from Weaver and Doherty.",
+        "url": "https://www.wikitree.com/wiki/Mead-175"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The will also names a son Levy, added here as Levi Mead, Gideon's brother. A French and Indian War service for Enos was not found on a muster and stays possible."
+    },
+    {
+      "id": "gideon-yellow-meeting",
+      "personIds": [
+        "gideon-mead",
+        "martha-fiske"
+      ],
+      "placeIds": [
+        "stillwater-new-york",
+        "chestertown-new-york"
+      ],
+      "found": "2026-11-28",
+      "headline": "A compiled Mead genealogy says Mary, daughter of Gideon and Martha Mead, married George Davis at the Yellow Quaker Meeting House on 28 January 1795.",
+      "findType": "record",
+      "foundBy": "Family research, 28 November 2026",
+      "source": {
+        "text": "Jim German, Mead Family Ancestry, as extracted in this research, and the Belnap Gideon Mead page for the 1813 will.",
+        "url": "https://wp.belnapfamily.org/histories-and-documents/gideon-mead-abt-1743-1814/"
+      },
+      "confidence": "probable",
+      "changeNote": "Gideon's 1813 will, proved 29 September 1814, is confirmed from the Belnap source list. The meeting-house register was not seen."
     }
   ]
 }

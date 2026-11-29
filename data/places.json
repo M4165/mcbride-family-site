@@ -582,6 +582,22 @@
           "dateStart": "1839",
           "dateEnd": "1839",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-nauvoo-reuben",
+          "type": "baptised",
+          "personIds": [
+            "reuben-mcbride"
+          ],
+          "sourceIds": [
+            "baugh-reuben-2002"
+          ],
+          "confidence": "confirmed",
+          "summary": "First person baptized for the dead in the temple font, 8 November 1841.",
+          "date": "1841-11-08",
+          "dateStart": "1841-11-08",
+          "dateEnd": "1841-11-08",
+          "datePrecision": "day"
         }
       ],
       "blurb": "Gilbert Belnap's journal and Orville Cox's 1913 sketch both use Nauvoo as the 1840s setting."
@@ -999,6 +1015,22 @@
           "sourceIds": [
             "fs-george-mcbride-1826"
           ]
+        },
+        {
+          "id": "pe-villenova-abigail-bap",
+          "type": "baptised",
+          "personIds": [
+            "abigail-mead"
+          ],
+          "sourceIds": [
+            "chdb-abigail-mead"
+          ],
+          "confidence": "confirmed",
+          "summary": "Baptized 25 June 1833 by William Farrington Cahoon.",
+          "date": "1833-06-25",
+          "dateStart": "1833-06-25",
+          "dateEnd": "1833-06-25",
+          "datePrecision": "day"
         }
       ],
       "blurb": "George McBride's FamilySearch page gives his birth here on 21 December 1826."
@@ -1184,6 +1216,34 @@
           "sourceIds": [
             "fs-martha-fiske"
           ]
+        },
+        {
+          "id": "pe-chester-reuben-born",
+          "type": "born",
+          "personIds": [
+            "reuben-mcbride"
+          ],
+          "sourceIds": [
+            "baugh-reuben-2002"
+          ],
+          "confidence": "confirmed",
+          "summary": "Born here 16 June 1803. The story gives Washington County. The pin is Chester, New York.",
+          "date": "1803-06-16",
+          "dateStart": "1803-06-16",
+          "dateEnd": "1803-06-16",
+          "datePrecision": "day"
+        },
+        {
+          "id": "pe-chester-levi",
+          "type": "lived",
+          "personIds": [
+            "levi-mead"
+          ],
+          "sourceIds": [
+            "gideon-belnap-page"
+          ],
+          "confidence": "probable",
+          "summary": "Compiled sketches say he and Esther moved to Chester about 1793."
         }
       ],
       "blurb": "Martha Fiske's death is given at Chester, Warren County. Elizabeth Mead's birth is written Chester, Washington County, and the extract marks that county [sic]. The pin is Chester in New York, not a street."
@@ -1741,6 +1801,172 @@
         }
       ],
       "blurb": "Janet Sinclair Duncan's FamilySearch page gives her birth in April 1708 here."
+    },
+    {
+      "id": "fillmore-utah",
+      "name": "Fillmore, Utah",
+      "kind": "town",
+      "precision": "town",
+      "lat": 38.968,
+      "lng": -112.324,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or battlefield center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": true,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-fillmore-reuben",
+          "type": "died",
+          "personIds": [
+            "reuben-mcbride"
+          ],
+          "sourceIds": [
+            "baugh-reuben-2002"
+          ],
+          "confidence": "confirmed",
+          "summary": "Died here 26 February 1891.",
+          "date": "1891-02-26",
+          "dateStart": "1891-02-26",
+          "dateEnd": "1891-02-26",
+          "datePrecision": "day"
+        }
+      ],
+      "blurb": "Reuben McBride's death is given here on 26 February 1891."
+    },
+    {
+      "id": "kirtland-ohio",
+      "name": "Kirtland, Ohio",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.601,
+      "lng": -81.344,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or battlefield center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-kirtland-reuben",
+          "type": "lived",
+          "personIds": [
+            "reuben-mcbride"
+          ],
+          "sourceIds": [
+            "baugh-reuben-2002"
+          ],
+          "confidence": "confirmed",
+          "summary": "Left in charge of the Kirtland Temple after most of the Saints had gone."
+        },
+        {
+          "id": "pe-kirtland-james",
+          "type": "lived",
+          "personIds": [
+            "james-mcbride"
+          ],
+          "sourceIds": [
+            "betsy-dup-1995"
+          ],
+          "confidence": "probable",
+          "summary": "The 1995 DUP biography says the family moved here in 1837. That sequence is probable.",
+          "date": "1837",
+          "dateStart": "1837",
+          "dateEnd": "1837",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "Reuben McBride had charge of the temple here, and James McBride's family moved here in 1837."
+    },
+    {
+      "id": "fort-ann-new-york",
+      "name": "Fort Ann, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.415,
+      "lng": -73.489,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or battlefield center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-fort-ann-samuel",
+          "type": "served",
+          "personIds": [
+            "samuel-mcbride"
+          ],
+          "sourceIds": [
+            "christiansen-notes"
+          ],
+          "confidence": "probable",
+          "summary": "A Samuel McBride of Col. McCrea's levies was reported in service here in August 1780. He is not on the 10 October prisoner list. The identity is probable.",
+          "date": "1780",
+          "dateStart": "1780",
+          "dateEnd": "1780",
+          "datePrecision": "year"
+        }
+      ],
+      "blurb": "A Samuel McBride of Col. McCrea's levies was reported in service here in August 1780. He is not on the 10 October 1780 prisoner list."
+    },
+    {
+      "id": "fort-edward-new-york",
+      "name": "Fort Edward, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.267,
+      "lng": -73.585,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town or battlefield center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [],
+      "blurb": "The 21 July 1780 levy return that includes Samuel McBride is dated here."
+    },
+    {
+      "id": "saratoga-battlefield",
+      "name": "Saratoga battlefield, near Freeman's Farm, New York",
+      "kind": "historic site",
+      "precision": "town",
+      "lat": 43.008,
+      "lng": -73.637,
+      "uncertaintyMetres": 2000,
+      "coordinateMethod": "Town or battlefield center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "pin",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-saratoga-samuel",
+          "type": "lived",
+          "personIds": [
+            "samuel-mcbride"
+          ],
+          "sourceIds": [
+            "christiansen-farm"
+          ],
+          "confidence": "confirmed",
+          "summary": "His leased farm, about 97 acres, stood on the northern edge of Stillwater, next to Freeman's Farm."
+        }
+      ],
+      "blurb": "County farm maps place the McBride lease, about 97 acres, on the northern edge of Stillwater, next to Freeman's Farm. Benedict Arnold was not wounded on this farm."
     }
   ]
 }

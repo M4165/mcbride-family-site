@@ -471,6 +471,88 @@
       "repository": "FamilySearch",
       "url": "https://www.familysearch.org/tree/person/details/GDNZ-QJC",
       "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "baugh-reuben-2002",
+      "title": "Alexander L. Baugh, Reuben McBride, first proxy baptism in the Nauvoo font, Mormon Historical Studies 3.2 (2002)",
+      "type": "published history",
+      "url": "https://ensignpeakfoundation.org/wp-content/uploads/2013/05/MHS3.2Fall2002McBrideProxyBaptism.pdf",
+      "note": "Prints Reuben's 1 November 1886 letter and William Clayton's 8 November 1841 note."
+    },
+    {
+      "id": "chdb-abigail-mead",
+      "title": "Church History Biographical Database, Abigail Mead (1770)",
+      "type": "compiled genealogy",
+      "url": "https://history.churchofjesuschrist.org/chd/individual/abigail-mead-1770?lang=eng"
+    },
+    {
+      "id": "pioneer-incidents-1952",
+      "title": "Flora Belnap, Pioneer Incidents of Rev. Daniel McBride and Abigail Mead-McBride (1952)",
+      "type": "published history",
+      "url": "https://monstro.us/familyhistory/Vol_I/McBride/Pioneer_Incidents.pdf",
+      "date": "1952"
+    },
+    {
+      "id": "christiansen-farm",
+      "title": "Gerald L. Christiansen, McBride's Farm, Saratoga National Historical Park",
+      "type": "research report",
+      "url": "https://npshistory.com/publications/sara/mcbrides-farm.pdf"
+    },
+    {
+      "id": "christiansen-notes",
+      "title": "Gerald L. Christiansen, Trying to find out more about Samuel McBride",
+      "type": "research notes",
+      "url": "https://sg30p0.familysearch.org/service/records/storage/dascloud/patron/v2/TH-7784-123122-1125-70/dist.pdf?ctx=ArtCtxPublic"
+    },
+    {
+      "id": "virginia-mcbride-1971",
+      "title": "Virginia McBride, Charles R. McBride Memorial, part 1 (1971)",
+      "type": "published history",
+      "url": "https://www.belnapfamily.org/Charles_R_McBride_Memorial_part1.pdf",
+      "date": "1971"
+    },
+    {
+      "id": "albany-committee",
+      "title": "Minutes of the Albany Committee of Correspondence, 1775 to 1778, volume 2",
+      "type": "published record",
+      "url": "https://archive.org/details/minutes1775177802albauoft",
+      "note": "Index entry Mackbride, Samuel, member for Saratoga, 622. The page image of page 622 was not obtained."
+    },
+    {
+      "id": "ny-revolution",
+      "title": "New York in the Revolution as Colony and State, volume 1",
+      "type": "published roster",
+      "url": "https://archive.org/details/newyorkrevolution01statrich"
+    },
+    {
+      "id": "nps-boot",
+      "title": "National Park Service, Boot Monument",
+      "type": "historic site",
+      "url": "https://www.nps.gov/places/boot-monument.htm"
+    },
+    {
+      "id": "wikitree-enos",
+      "title": "WikiTree, Enos Mead (Mead-175), will transcription",
+      "type": "compiled genealogy",
+      "url": "https://www.wikitree.com/wiki/Mead-175"
+    },
+    {
+      "id": "gideon-belnap-page",
+      "title": "Belnap Family Organization, Gideon Mead",
+      "type": "published history",
+      "url": "https://wp.belnapfamily.org/histories-and-documents/gideon-mead-abt-1743-1814/"
+    },
+    {
+      "id": "wikitree-bryant",
+      "title": "WikiTree, Esther Bryant (Bryant-266)",
+      "type": "compiled genealogy",
+      "url": "https://www.wikitree.com/wiki/Bryant-266"
+    },
+    {
+      "id": "james-belnap-page",
+      "title": "Belnap Family Organization, James McBride, 1793 to 1839",
+      "type": "published history",
+      "url": "https://wp.belnapfamily.org/histories-and-documents/james-mcbride-1793-1839/"
     }
   ]
 }

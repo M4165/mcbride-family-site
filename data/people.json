@@ -87,6 +87,10 @@
         {
           "url": "martha-mcbride-knight.html",
           "title": "Martha McBride Knight"
+        },
+        {
+          "url": "james-mcbride-illinois.html",
+          "title": "Kirtland, Missouri, and Illinois"
         }
       ],
       "birth": {
@@ -151,6 +155,10 @@
         {
           "url": "betsy-mead-mcbride.html",
           "title": "Betsy Mead McBride and Harlum"
+        },
+        {
+          "url": "james-mcbride-illinois.html",
+          "title": "Kirtland, Missouri, and Illinois"
         }
       ],
       "birth": {
@@ -1840,7 +1848,8 @@
         "margaret-elizabeth-brown"
       ],
       "children": [
-        "james-mcbride"
+        "james-mcbride",
+        "reuben-mcbride"
       ],
       "spouses": [
         {
@@ -1900,7 +1909,13 @@
       "summary": "Born 13 September 1766 in Stillwater. Died 1 September 1823 in LeRoy, New York.",
       "cardPlace": "Stillwater, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 3
+      "generation": 3,
+      "relatedPages": [
+        {
+          "url": "daniel-mcbride-baptisms.html",
+          "title": "The 1833 baptisms"
+        }
+      ]
     },
     {
       "id": "abigail-mead",
@@ -1916,7 +1931,8 @@
         "martha-fiske"
       ],
       "children": [
-        "james-mcbride"
+        "james-mcbride",
+        "reuben-mcbride"
       ],
       "spouses": [
         {
@@ -1976,7 +1992,13 @@
       "summary": "Born 29 January 1770 at Great Nine Partners, Dutchess County, New York. Died 12 March 1854 in Ogden, Utah.",
       "cardPlace": "Ogden, Utah",
       "parentLinkConfidence": "confirmed",
-      "generation": 3
+      "generation": 3,
+      "relatedPages": [
+        {
+          "url": "abigail-plains.html",
+          "title": "Abigail crosses the plains"
+        }
+      ]
     },
     {
       "id": "isaac-mead",
@@ -2052,7 +2074,13 @@
       "summary": "Born 16 March 1768 in Dutchess County, New York. Died 4 November 1840 in Pittstown, New York.",
       "cardPlace": "Pittstown, New York",
       "parentLinkConfidence": "probable",
-      "generation": 3
+      "generation": 3,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "deborah-mead",
@@ -2128,7 +2156,13 @@
       "summary": "Born 10 October 1770 at Little Nine Partners. Died 9 May 1864 in Easton, New York.",
       "cardPlace": "Easton, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 3
+      "generation": 3,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "samuel-mcbride",
@@ -2180,8 +2214,8 @@
         },
         {
           "label": "Headright",
-          "value": "The tree notes that his wife acquired headright property in 1785.",
-          "confidence": "confirmed",
+          "value": "The tree notes that his wife acquired headright property in 1785. A later search found no such grant. Headrights are a southern colonial land device, not a typical Saratoga form. The note is unverified and may be a database mistake.",
+          "confidence": "unverified",
           "sourceIds": [
             "fs-samuel-mcbride"
           ]
@@ -2209,10 +2243,16 @@
         "place": "Albany, New York",
         "placeId": "albany-new-york"
       },
-      "summary": "Born 4 September 1740 in Stillwater. Died 20 March 1789 in Albany, New York. The tree notes that his wife acquired headright property in 1785.",
+      "summary": "Born 4 September 1740 in Stillwater. Died 20 March 1789 in Albany, New York.",
       "cardPlace": "Stillwater, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "saratoga-mcbrides.html",
+          "title": "The McBrides at Saratoga"
+        }
+      ]
     },
     {
       "id": "margaret-elizabeth-brown",
@@ -2288,7 +2328,13 @@
       "summary": "Born 6 April 1744 in Stillwater. Died 2 February 1794 in Stillwater, New York.",
       "cardPlace": "Stillwater, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "saratoga-mcbrides.html",
+          "title": "The McBrides at Saratoga"
+        }
+      ]
     },
     {
       "id": "gideon-mead",
@@ -2373,7 +2419,13 @@
       "summary": "Born in 1740 in Dutchess County, year only. Died 27 September 1814 in Chestertown, New York. The tree flags a possible missing child.",
       "cardPlace": "Chestertown, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "martha-fiske",
@@ -2449,7 +2501,13 @@
       "summary": "Born in 1745 in Greenwich, Connecticut, year only. Died 13 October 1813 in Chester, Warren County, New York.",
       "cardPlace": "Chester, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "michael-mead",
@@ -2519,7 +2577,13 @@
       },
       "summary": "The tree gives a birth about 1744 in Milan, New York, and a death in 1844 in the town of Washington, Dutchess County. It also says his identity may be uncertain.",
       "cardPlace": "Milan, New York",
-      "generation": 2
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "freelove-barker",
@@ -2633,7 +2697,13 @@
       "summary": "Born 27 May 1747 at Little Nine Partners. Died 17 February 1822 in Easton, New York.",
       "cardPlace": "Easton, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "sarah-newcomb",
@@ -2734,7 +2804,13 @@
       },
       "summary": "Born 15 December 1706 in Antrim, Ireland. Died 21 March 1771 in Dublin. The furthest McBride named on this tree. No parents are on the FamilySearch tree.",
       "cardPlace": "Antrim, Ireland",
-      "generation": 1
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "antrim-origin.html",
+          "title": "What the grandsons said about Ireland"
+        }
+      ]
     },
     {
       "id": "janet-sinclair-duncan",
@@ -2810,7 +2886,13 @@
       "summary": "Born in April 1708 in Anstruther, Fife, Scotland. Died 1 May 1788 in Antrim, Ireland.",
       "cardPlace": "Anstruther, Scotland",
       "parentLinkConfidence": "confirmed",
-      "generation": 1
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "antrim-origin.html",
+          "title": "What the grandsons said about Ireland"
+        }
+      ]
     },
     {
       "id": "enos-mead",
@@ -2823,7 +2905,8 @@
       "confidence": "confirmed",
       "parents": [],
       "children": [
-        "gideon-mead"
+        "gideon-mead",
+        "levi-mead"
       ],
       "spouses": [],
       "facts": [
@@ -2836,7 +2919,13 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ]
     },
     {
       "id": "millicent-meleanson",
@@ -2849,7 +2938,8 @@
       "confidence": "confirmed",
       "parents": [],
       "children": [
-        "gideon-mead"
+        "gideon-mead",
+        "levi-mead"
       ],
       "spouses": [],
       "facts": [
@@ -3073,6 +3163,154 @@
         }
       ],
       "generation": 1
+    },
+    {
+      "id": "reuben-mcbride",
+      "displayName": "Reuben McBride",
+      "givenNames": "Reuben",
+      "surname": "McBride",
+      "sex": "M",
+      "generation": 4,
+      "isLiving": false,
+      "isDirectLine": false,
+      "confidence": "confirmed",
+      "parents": [
+        "daniel-mcbride",
+        "abigail-mead"
+      ],
+      "children": [],
+      "spouses": [],
+      "disambiguator": "brother of James McBride",
+      "summary": "Younger brother of James McBride. Born 16 June 1803. Died 26 February 1891 in Fillmore, Utah. First person baptized for the dead in the Nauvoo font, 8 November 1841.",
+      "cardPlace": "Fillmore, Utah",
+      "birth": {
+        "date": "1803-06-16",
+        "display": "16 June 1803",
+        "dateQualifier": "exact",
+        "place": "Chester, Washington County, New York",
+        "placeId": "chester-warren-new-york",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "baugh-reuben-2002",
+          "virginia-mcbride-1971"
+        ]
+      },
+      "death": {
+        "date": "1891-02-26",
+        "display": "26 February 1891",
+        "dateQualifier": "exact",
+        "place": "Fillmore, Utah",
+        "placeId": "fillmore-utah",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "baugh-reuben-2002"
+        ]
+      },
+      "parentLinkConfidence": "confirmed",
+      "relatedPages": [
+        {
+          "url": "reuben-mcbride.html",
+          "title": "Reuben McBride and the Nauvoo font"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Nauvoo font",
+          "value": "On 8 November 1841 he was the first person baptized for the dead in the Nauvoo Temple font. Brigham Young baptized him. William Clayton recorded it the same day.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "baugh-reuben-2002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "levi-mead",
+      "displayName": "Levi Mead",
+      "givenNames": "Levi",
+      "surname": "Mead",
+      "sex": "M",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": false,
+      "confidence": "probable",
+      "parents": [
+        "enos-mead",
+        "millicent-meleanson"
+      ],
+      "children": [],
+      "spouses": [
+        {
+          "id": "esther-bryant",
+          "order": 1,
+          "confidence": "probable",
+          "sourceIds": [
+            "wikitree-bryant",
+            "wikitree-enos"
+          ]
+        }
+      ],
+      "disambiguator": "brother of Gideon Mead Sr",
+      "summary": "Son of Enos Mead and brother of Gideon Mead Sr. Named in Enos's 1774 will. The militia captaincy is probable, from a compiled sketch, and was not checked against a payroll.",
+      "parentLinkConfidence": "confirmed",
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ],
+      "facts": [
+        {
+          "label": "1774 will",
+          "value": "Enos Mead's will of 19 December 1774 names him, spelled Levy, as a son and an executor.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "wikitree-enos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esther-bryant",
+      "displayName": "Esther Bryant",
+      "givenNames": "Esther",
+      "surname": "Bryant",
+      "sex": "F",
+      "generation": 2,
+      "isLiving": false,
+      "isDirectLine": false,
+      "confidence": "probable",
+      "parents": [],
+      "children": [],
+      "spouses": [
+        {
+          "id": "levi-mead",
+          "order": 1,
+          "confidence": "probable",
+          "sourceIds": [
+            "wikitree-bryant",
+            "wikitree-enos"
+          ]
+        }
+      ],
+      "disambiguator": "wife of Levi Mead",
+      "summary": "Named as Levi Mead's wife in compiled Mead and Bryant genealogies. No birth or death date was copied, because this pass did not give one.",
+      "relatedPages": [
+        {
+          "url": "mead-family.html",
+          "title": "The Mead family"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Compiled claim",
+          "value": "Compiled genealogies say she was an aunt of William Cullen Bryant. That claim is probable until a Bryant family history is checked.",
+          "confidence": "probable",
+          "sourceIds": [
+            "wikitree-bryant"
+          ]
+        }
+      ]
     }
   ]
 }
