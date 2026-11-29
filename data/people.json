@@ -9,7 +9,7 @@
       "family tradition",
       "unverified"
     ],
-    "note": "Facts are from the family brief. The family's FamilySearch tree is treated as confirmed. Living people are name and relationship only. The parent link from George Wells McBride to Warren McBride is left out on purpose."
+    "note": "The paternal line is the family's FamilySearch tree, treated as confirmed except Michael Mead, whose own page says his identity may be uncertain. Living people are name and relationship only."
   },
   "people": [
     {
@@ -18,11 +18,14 @@
       "givenNames": "James",
       "surname": "McBride",
       "sex": "M",
-      "generation": 0,
+      "generation": 4,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "daniel-mcbride",
+        "abigail-mead"
+      ],
       "children": [
         "george-mcbride-1826"
       ],
@@ -32,13 +35,16 @@
           "order": 1,
           "confidence": "confirmed",
           "sourceIds": [
-            "family-brief"
-          ]
+            "fs-james-mcbride",
+            "fs-betsy-mead"
+          ],
+          "marriageDate": "1818",
+          "marriageDisplay": "1818",
+          "place": "Livingston, New York"
         }
       ],
       "disambiguator": "father of George McBride",
-      "region": "earlier-mcbride",
-      "summary": "Father of George McBride (1826 to 1858). His own dates and places are not in the family brief.",
+      "summary": "Born 9 July 1793 in Stillwater, New York. Died 13 August 1839 in Barry Township, Pike County, Illinois.",
       "openQuestions": [
         {
           "question": "TODO: Martha McBride Knight is not on this tree. Belnap genealogies call her a sister of James, which is probable here, not confirmed.",
@@ -47,11 +53,29 @@
       ],
       "facts": [
         {
+          "label": "Parents",
+          "value": "Daniel McBride and Abigail Mead",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-mcbride",
+            "fs-daniel-mcbride",
+            "fs-abigail-mead"
+          ]
+        },
+        {
           "label": "Sibling named in Belnap genealogies",
           "value": "Said to be a brother of Martha McBride Knight. The same genealogies say this would make the home person's parents fourth cousins. Martha's own facts and the linking chain are not in the brief, so she is not on this tree.",
           "confidence": "probable",
           "sourceIds": [
             "belnap-genealogies"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWJR-J4V",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-mcbride"
           ]
         }
       ],
@@ -64,19 +88,46 @@
           "url": "martha-mcbride-knight.html",
           "title": "Martha McBride Knight"
         }
-      ]
+      ],
+      "birth": {
+        "date": "1793-07-09",
+        "display": "9 July 1793",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-james-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Stillwater, Saratoga, New York",
+        "placeId": "stillwater-new-york"
+      },
+      "death": {
+        "date": "1839-08-13",
+        "display": "13 August 1839",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-james-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Barry Township, Pike, Illinois",
+        "placeId": "barry-illinois"
+      },
+      "cardPlace": "Stillwater, New York",
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "betsy-mead",
-      "displayName": "Betsy Mead",
-      "givenNames": "Betsy",
+      "displayName": "Elizabeth \"Betsy\" Mead",
+      "givenNames": "Elizabeth",
       "surname": "Mead",
       "sex": "F",
-      "generation": 0,
+      "generation": 4,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "isaac-mead",
+        "deborah-mead"
+      ],
       "children": [
         "george-mcbride-1826"
       ],
@@ -86,19 +137,78 @@
           "order": 1,
           "confidence": "confirmed",
           "sourceIds": [
-            "family-brief"
-          ]
+            "fs-james-mcbride",
+            "fs-betsy-mead"
+          ],
+          "marriageDate": "1818",
+          "marriageDisplay": "1818",
+          "place": "Livingston, New York"
         }
       ],
       "disambiguator": "mother of George McBride",
-      "region": "earlier-mcbride",
-      "summary": "Mother of George McBride (1826 to 1858). Her own dates and places are not in the family brief.",
+      "summary": "Born 6 February 1802. Died 8 October 1881 in Hyrum, Utah. The tree says she used the name Betsy, except on the 1850 Iowa census.",
       "relatedPages": [
         {
           "url": "betsy-mead-mcbride.html",
           "title": "Betsy Mead McBride and Harlum"
         }
-      ]
+      ],
+      "birth": {
+        "date": "1802-02-06",
+        "display": "6 February 1802",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-betsy-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Chester, New York",
+        "placeId": "chester-warren-new-york",
+        "note": "The tree writes Chester, Washington County, New York, and marks the county [sic]."
+      },
+      "death": {
+        "date": "1881-10-08",
+        "display": "8 October 1881",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-betsy-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Hyrum, Cache, Utah",
+        "placeId": "hyrum-utah"
+      },
+      "knownAs": "Betsy",
+      "cardPlace": "Hyrum, Utah",
+      "nameVariants": [
+        {
+          "name": "Betsy Mead",
+          "note": "The name she used, except on the 1850 Iowa census.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-betsy-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Isaac Mead and Deborah Mead",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-betsy-mead",
+            "fs-isaac-mead",
+            "fs-deborah-mead"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWJR-J4N",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-betsy-mead"
+          ]
+        }
+      ],
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "orville-sutherland-cox",
@@ -106,7 +216,7 @@
       "givenNames": "Orville Sutherland",
       "surname": "Cox",
       "sex": "M",
-      "generation": 0,
+      "generation": 5,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -130,7 +240,7 @@
       "givenNames": "Gilbert",
       "surname": "Belnap",
       "sex": "M",
-      "generation": 0,
+      "generation": 5,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -163,7 +273,7 @@
       "givenNames": "Adaline",
       "surname": "Knight",
       "sex": "F",
-      "generation": 0,
+      "generation": 5,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -200,7 +310,7 @@
       "givenNames": "Levi",
       "surname": "Hammon",
       "sex": "M",
-      "generation": 0,
+      "generation": 5,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -224,7 +334,7 @@
       "givenNames": "George",
       "surname": "McBride",
       "sex": "M",
-      "generation": 1,
+      "generation": 5,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -235,34 +345,45 @@
       "children": [
         "george-wells-mcbride"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "abiah-ann-smith",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826",
+            "fs-abiah-ann-smith"
+          ],
+          "marriageDate": "1847-05-02",
+          "marriageDisplay": "2 May 1847"
+        }
+      ],
       "disambiguator": "killed at Fort Lemhi in 1858",
-      "region": "earlier-mcbride",
       "cardPlace": "Fort Lemhi, Idaho",
       "summary": "Father of George Wells McBride. Killed at Fort Lemhi on 25 February 1858.",
       "parentLinkConfidence": "confirmed",
       "birth": {
-        "date": "1826",
-        "display": "1826",
-        "dateQualifier": "year",
+        "date": "1826-12-21",
+        "display": "21 December 1826",
         "confidence": "confirmed",
         "sourceIds": [
-          "fs-george-mcbride-1826",
-          "family-brief"
-        ]
+          "fs-george-mcbride-1826"
+        ],
+        "dateQualifier": "exact",
+        "place": "Villenova, Chautauqua, New York",
+        "placeId": "villenova-new-york"
       },
       "death": {
         "date": "1858-02-25",
         "display": "25 February 1858",
-        "dateQualifier": "exact",
         "confidence": "confirmed",
         "sourceIds": [
-          "fs-george-mcbride-1826",
-          "family-brief"
+          "fs-george-mcbride-1826"
         ],
-        "place": "Fort Lemhi, Salmon River mission, Idaho",
+        "dateQualifier": "exact",
+        "place": "Fort Lemhi, Washington Territory (now Lemhi, Idaho)",
         "placeId": "fort-lemhi",
-        "note": "Killed in an Indian raid."
+        "note": "Killed at Fort Lemhi. The tree calls the place Washington Territory, now Lemhi, Idaho."
       },
       "story": "George McBride was killed at Fort Lemhi, the Salmon River mission in Idaho, on 25 February 1858, in an Indian raid.[^fs-george-mcbride-1826] The family had remembered a George on the paternal line who was killed by Indians.[^family-tradition-george] The longer account, with each part labelled by how sure it is, is on the Fort Lemhi page.",
       "relatedPages": [
@@ -288,11 +409,12 @@
       "facts": [
         {
           "label": "Parents",
-          "value": "James McBride and Betsy Mead",
+          "value": "James McBride and Elizabeth \"Betsy\" Mead",
           "confidence": "confirmed",
           "sourceIds": [
             "fs-george-mcbride-1826",
-            "family-brief"
+            "fs-james-mcbride",
+            "fs-betsy-mead"
           ]
         },
         {
@@ -320,7 +442,7 @@
       "givenNames": "Delaun Mills",
       "surname": "Cox",
       "sex": "M",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -370,7 +492,7 @@
       "givenNames": "Susan",
       "surname": "Brown",
       "sex": "F",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -403,7 +525,7 @@
       "givenNames": "Reuben",
       "surname": "Belnap",
       "sex": "M",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -444,7 +566,7 @@
       "givenNames": "Lucien Vilate",
       "surname": "Hammon",
       "sex": "F",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -490,7 +612,7 @@
       "givenNames": "Berend",
       "surname": "Unck",
       "sex": "M",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -523,7 +645,7 @@
       "givenNames": "Geertruida",
       "surname": "Bod",
       "sex": "F",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -550,7 +672,7 @@
       "givenNames": "Jan",
       "surname": "Schouten",
       "sex": "M",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -577,7 +699,7 @@
       "givenNames": "Mietje",
       "surname": "Knuijver",
       "sex": "F",
-      "generation": 1,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -604,55 +726,72 @@
       "givenNames": "George Wells",
       "surname": "McBride",
       "sex": "M",
-      "generation": 2,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
       "parents": [
-        "george-mcbride-1826"
+        "george-mcbride-1826",
+        "abiah-ann-smith"
       ],
-      "children": [],
-      "spouses": [],
-      "disambiguator": "son of George McBride",
-      "region": "earlier-mcbride",
-      "summary": "Son of George McBride. Born in 1850 and died in 1913. His link to Warren McBride is not on this tree.",
-      "parentLinkConfidence": "confirmed",
-      "birth": {
-        "date": "1850",
-        "display": "1850",
-        "dateQualifier": "year",
-        "confidence": "confirmed",
-        "sourceIds": [
-          "family-brief"
-        ]
-      },
-      "death": {
-        "date": "1913",
-        "display": "1913",
-        "dateQualifier": "year",
-        "confidence": "confirmed",
-        "sourceIds": [
-          "family-brief"
-        ]
-      },
-      "openQuestions": [
-        {
-          "question": "TODO: how is George Wells McBride connected to Warren McBride? The brief does not say whether he was Warren's father or grandfather, so no parent link is drawn.",
-          "record": "A record that names Warren McBride's parents."
-        },
-        {
-          "question": "The brief names his father, George McBride, and does not name his mother.",
-          "record": "A record that names the mother of George Wells McBride."
-        }
+      "children": [
+        "warren-mcbride"
       ],
-      "facts": [
+      "spouses": [
         {
-          "label": "Father",
-          "value": "George McBride",
+          "id": "mary-elizabeth-curtis",
+          "order": 1,
           "confidence": "confirmed",
           "sourceIds": [
+            "fs-george-wells-mcbride",
+            "fs-mary-elizabeth-curtis"
+          ],
+          "marriageDate": "1871-12-20",
+          "marriageDisplay": "20 December 1871"
+        }
+      ],
+      "disambiguator": "father of Warren McBride",
+      "summary": "Born 5 May 1850 in Farmington, Utah Territory. Died 24 July 1913 in Hyrum, Utah. Son of George McBride and Abiah Ann Smith, and father of Warren McBride.",
+      "parentLinkConfidence": "confirmed",
+      "birth": {
+        "date": "1850-05-05",
+        "display": "5 May 1850",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-george-wells-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Farmington, Davis, Utah Territory",
+        "placeId": "farmington-utah"
+      },
+      "death": {
+        "date": "1913-07-24",
+        "display": "24 July 1913",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-george-wells-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Hyrum, Cache, Utah",
+        "placeId": "hyrum-utah"
+      },
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "George McBride and Abiah Ann Smith",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-wells-mcbride",
             "fs-george-mcbride-1826",
-            "family-brief"
+            "fs-abiah-ann-smith"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KW8L-SKK",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-wells-mcbride"
           ]
         }
       ],
@@ -661,7 +800,8 @@
           "url": "george-mcbride-fort-lemhi.html",
           "title": "Fort Lemhi, 1858"
         }
-      ]
+      ],
+      "cardPlace": "Farmington, Utah"
     },
     {
       "id": "warren-mcbride",
@@ -669,11 +809,14 @@
       "givenNames": "Warren",
       "surname": "McBride",
       "sex": "M",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "george-wells-mcbride",
+        "mary-elizabeth-curtis"
+      ],
       "children": [
         "max-s-mcbride",
         "clyde-russell-mcbride"
@@ -684,18 +827,67 @@
           "order": 1,
           "confidence": "confirmed",
           "sourceIds": [
-            "family-brief"
-          ]
+            "fs-warren-mcbride",
+            "fs-beatrice-josephine-smith"
+          ],
+          "marriageDate": "1915-06-16",
+          "marriageDisplay": "16 June 1915"
         }
       ],
       "disambiguator": "father of Clyde Russell McBride",
-      "summary": "Father of Clyde Russell McBride and Max S McBride. His parents are not in the family brief.",
-      "openQuestions": [
+      "summary": "Born 15 December 1894 in Hyrum, Utah. Died 13 February 1986 in Logan, Utah. Son of George Wells McBride and Mary Elizabeth Curtis.",
+      "birth": {
+        "date": "1894-12-15",
+        "display": "15 December 1894",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-warren-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Hyrum, Cache, Utah",
+        "placeId": "hyrum-utah"
+      },
+      "death": {
+        "date": "1986-02-13",
+        "display": "13 February 1986",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-warren-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Logan, Cache, Utah",
+        "placeId": "logan-utah"
+      },
+      "cardPlace": "Hyrum, Utah",
+      "facts": [
         {
-          "question": "TODO: who were Warren McBride's parents? George Wells McBride is an earlier ancestor in the direct line, but that parent link is not drawn.",
-          "record": "A record that names Warren McBride's parents."
+          "label": "Parents",
+          "value": "George Wells McBride and Mary Elizabeth Curtis",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-warren-mcbride",
+            "fs-george-wells-mcbride",
+            "fs-mary-elizabeth-curtis"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWC3-1D1",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-warren-mcbride"
+          ]
+        },
+        {
+          "label": "Life history",
+          "value": "The FamilySearch page cites a life history of Warren McBride written by himself.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-warren-mcbride"
+          ]
         }
-      ]
+      ],
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "beatrice-josephine-smith",
@@ -703,7 +895,7 @@
       "givenNames": "Beatrice Josephine",
       "surname": "Smith",
       "sex": "F",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -718,12 +910,25 @@
           "order": 1,
           "confidence": "confirmed",
           "sourceIds": [
-            "family-brief"
-          ]
+            "fs-warren-mcbride",
+            "fs-beatrice-josephine-smith"
+          ],
+          "marriageDate": "1915-06-16",
+          "marriageDisplay": "16 June 1915"
         }
       ],
       "disambiguator": "mother of Clyde Russell McBride",
-      "summary": "Mother of Clyde Russell McBride and Max S McBride. Her parents are not in the family brief."
+      "summary": "Mother of Clyde Russell McBride and Max S McBride. Her parents are not in the family brief.",
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "KWC3-169",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-beatrice-josephine-smith"
+          ]
+        }
+      ]
     },
     {
       "id": "norman-wesley-fuhriman",
@@ -731,7 +936,7 @@
       "givenNames": "Norman Wesley",
       "surname": "Fuhriman",
       "sex": "M",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -764,7 +969,7 @@
       "givenNames": "Elva",
       "surname": "Tibbitts",
       "sex": "F",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -791,7 +996,7 @@
       "givenNames": "Edward",
       "surname": "Cox",
       "sex": "M",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -832,7 +1037,7 @@
       "givenNames": "Polly Estella",
       "surname": "Belnap",
       "sex": "F",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -873,7 +1078,7 @@
       "givenNames": "Wander",
       "surname": "Unck",
       "sex": "M",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -932,7 +1137,7 @@
       "givenNames": "Jannetje",
       "surname": "Schouten",
       "sex": "F",
-      "generation": 2,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -991,7 +1196,7 @@
       "givenNames": "Clyde Russell",
       "surname": "McBride",
       "sex": "M",
-      "generation": 3,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1018,30 +1223,28 @@
       "disambiguator": "father of Wesley Clyde McBride",
       "order": 2,
       "cardPlace": "Hyrum, Utah",
-      "summary": "Born in 1930 in Hyrum, Utah. Died in 2004 in Boise, Idaho.",
+      "summary": "Born 10 January 1930 in Hyrum, Utah. Died 10 January 2004 in Boise, Idaho.",
       "parentLinkConfidence": "confirmed",
       "birth": {
-        "date": "1930",
-        "display": "1930",
-        "dateQualifier": "year",
+        "date": "1930-01-10",
+        "display": "10 January 1930",
         "confidence": "confirmed",
         "sourceIds": [
-          "fs-clyde-russell-mcbride",
-          "family-brief"
+          "fs-clyde-russell-mcbride"
         ],
-        "place": "Hyrum, Utah",
+        "dateQualifier": "exact",
+        "place": "Hyrum, Cache, Utah",
         "placeId": "hyrum-utah"
       },
       "death": {
-        "date": "2004",
-        "display": "2004",
-        "dateQualifier": "year",
+        "date": "2004-01-10",
+        "display": "10 January 2004",
         "confidence": "confirmed",
         "sourceIds": [
-          "fs-clyde-russell-mcbride",
-          "family-brief"
+          "fs-clyde-russell-mcbride"
         ],
-        "place": "Boise, Idaho",
+        "dateQualifier": "exact",
+        "place": "Boise, Ada, Idaho",
         "placeId": "boise-idaho"
       },
       "facts": [
@@ -1071,7 +1274,7 @@
       "givenNames": "Renae",
       "surname": "Fuhriman",
       "sex": "F",
-      "generation": 3,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1141,6 +1344,14 @@
             "fs-renae-fuhriman",
             "family-brief"
           ]
+        },
+        {
+          "label": "FamilySearch id also listed",
+          "value": "LJ3M-T23. The extract lists this id and LFT9-1NG for the same wife. This site keeps one person, on LFT9-1NG.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-renae-fuhriman"
+          ]
         }
       ],
       "relatedPages": [
@@ -1156,7 +1367,7 @@
       "givenNames": "Max S",
       "surname": "McBride",
       "sex": "M",
-      "generation": 3,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
@@ -1212,7 +1423,7 @@
       "givenNames": "Marion B",
       "surname": "Cox",
       "sex": "M",
-      "generation": 3,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1297,7 +1508,7 @@
       "givenNames": "Joyce Shirley",
       "surname": "Unck",
       "sex": "F",
-      "generation": 3,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1385,7 +1596,7 @@
       "givenNames": "Wesley Clyde",
       "surname": "McBride",
       "sex": "M",
-      "generation": 4,
+      "generation": 9,
       "isLiving": true,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1425,7 +1636,7 @@
       "givenNames": "Diane",
       "surname": "Cox",
       "sex": "F",
-      "generation": 4,
+      "generation": 9,
       "isLiving": true,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1465,7 +1676,7 @@
       "givenNames": "Mary Ann",
       "surname": "McBride",
       "sex": "F",
-      "generation": 4,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
@@ -1515,7 +1726,7 @@
       "givenNames": "Michael",
       "surname": "McBride",
       "sex": "M",
-      "generation": 5,
+      "generation": 10,
       "isLiving": true,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1538,6 +1749,1330 @@
           ]
         }
       ]
+    },
+    {
+      "id": "abiah-ann-smith",
+      "displayName": "Abiah Ann Smith",
+      "givenNames": "Abiah Ann",
+      "surname": "Smith",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "george-wells-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "george-mcbride-1826",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826",
+            "fs-abiah-ann-smith"
+          ],
+          "marriageDate": "1847-05-02",
+          "marriageDisplay": "2 May 1847"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "KWJH-D2P",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-abiah-ann-smith"
+          ]
+        }
+      ],
+      "generation": 5
+    },
+    {
+      "id": "mary-elizabeth-curtis",
+      "displayName": "Mary Elizabeth Curtis",
+      "givenNames": "Mary Elizabeth",
+      "surname": "Curtis",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "warren-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "george-wells-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-wells-mcbride",
+            "fs-mary-elizabeth-curtis"
+          ],
+          "marriageDate": "1871-12-20",
+          "marriageDisplay": "20 December 1871"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "KW8L-SK2",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-mary-elizabeth-curtis"
+          ]
+        }
+      ],
+      "generation": 6
+    },
+    {
+      "id": "daniel-mcbride",
+      "displayName": "Daniel McBride",
+      "givenNames": "Daniel",
+      "surname": "McBride",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "samuel-mcbride",
+        "margaret-elizabeth-brown"
+      ],
+      "children": [
+        "james-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "abigail-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-daniel-mcbride",
+            "fs-abigail-mead"
+          ],
+          "marriageDate": "1787",
+          "marriageDisplay": "1787"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Samuel McBride and Margaret Elizabeth Brown",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-daniel-mcbride",
+            "fs-samuel-mcbride",
+            "fs-margaret-elizabeth-brown"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LBDF-4M4",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-daniel-mcbride"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1766-09-13",
+        "display": "13 September 1766",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-daniel-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Stillwater, Albany, New York",
+        "placeId": "stillwater-new-york"
+      },
+      "death": {
+        "date": "1823-09-01",
+        "display": "1 September 1823",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-daniel-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "LeRoy, Genesee, New York",
+        "placeId": "leroy-new-york"
+      },
+      "summary": "Born 13 September 1766 in Stillwater. Died 1 September 1823 in LeRoy, New York.",
+      "cardPlace": "Stillwater, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 3
+    },
+    {
+      "id": "abigail-mead",
+      "displayName": "Abigail Mead",
+      "givenNames": "Abigail",
+      "surname": "Mead",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "gideon-mead",
+        "martha-fiske"
+      ],
+      "children": [
+        "james-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "daniel-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-daniel-mcbride",
+            "fs-abigail-mead"
+          ],
+          "marriageDate": "1787",
+          "marriageDisplay": "1787"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Gideon Mead Sr and Martha Fiske",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-abigail-mead",
+            "fs-gideon-mead",
+            "fs-martha-fiske"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "KWV9-4Y1",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-abigail-mead"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1770-01-29",
+        "display": "29 January 1770",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-abigail-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Great Nine Partners, Dutchess, New York",
+        "placeId": "great-nine-partners"
+      },
+      "death": {
+        "date": "1854-03-12",
+        "display": "12 March 1854",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-abigail-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Ogden, Weber, Utah",
+        "placeId": "ogden-utah"
+      },
+      "summary": "Born 29 January 1770 at Great Nine Partners, Dutchess County, New York. Died 12 March 1854 in Ogden, Utah.",
+      "cardPlace": "Ogden, Utah",
+      "parentLinkConfidence": "confirmed",
+      "generation": 3
+    },
+    {
+      "id": "isaac-mead",
+      "displayName": "Isaac Mead",
+      "givenNames": "Isaac",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "michael-mead",
+        "freelove-barker"
+      ],
+      "children": [
+        "betsy-mead"
+      ],
+      "spouses": [
+        {
+          "id": "deborah-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-isaac-mead",
+            "fs-deborah-mead"
+          ],
+          "marriageDate": "1785-04-17",
+          "marriageDisplay": "17 April 1785"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Michael Mead and Freelove Barker",
+          "confidence": "probable",
+          "sourceIds": [
+            "fs-isaac-mead",
+            "fs-michael-mead",
+            "fs-freelove-barker"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LZZW-9TT",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-isaac-mead"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1768-03-16",
+        "display": "16 March 1768",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-isaac-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Dutchess County, New York",
+        "placeId": "dutchess-new-york"
+      },
+      "death": {
+        "date": "1840-11-04",
+        "display": "4 November 1840",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-isaac-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Pittstown, Rensselaer, New York",
+        "placeId": "pittstown-new-york"
+      },
+      "summary": "Born 16 March 1768 in Dutchess County, New York. Died 4 November 1840 in Pittstown, New York.",
+      "cardPlace": "Pittstown, New York",
+      "parentLinkConfidence": "probable",
+      "generation": 3
+    },
+    {
+      "id": "deborah-mead",
+      "displayName": "Deborah Mead",
+      "givenNames": "Deborah",
+      "surname": "Mead",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "nehemiah-mead",
+        "sarah-newcomb"
+      ],
+      "children": [
+        "betsy-mead"
+      ],
+      "spouses": [
+        {
+          "id": "isaac-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-isaac-mead",
+            "fs-deborah-mead"
+          ],
+          "marriageDate": "1785-04-17",
+          "marriageDisplay": "17 April 1785"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Nehemiah Mead and Sarah Newcomb",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-deborah-mead",
+            "fs-nehemiah-mead",
+            "fs-sarah-newcomb"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LZZW-SSS",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-deborah-mead"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1770-10-10",
+        "display": "10 October 1770",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-deborah-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Little Nine Partners, Dutchess, New York",
+        "placeId": "little-nine-partners"
+      },
+      "death": {
+        "date": "1864-05-09",
+        "display": "9 May 1864",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-deborah-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Easton, Washington, New York",
+        "placeId": "easton-new-york"
+      },
+      "summary": "Born 10 October 1770 at Little Nine Partners. Died 9 May 1864 in Easton, New York.",
+      "cardPlace": "Easton, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 3
+    },
+    {
+      "id": "samuel-mcbride",
+      "displayName": "Samuel McBride",
+      "givenNames": "Samuel",
+      "surname": "McBride",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "andrew-mcbride",
+        "janet-sinclair-duncan"
+      ],
+      "children": [
+        "daniel-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "margaret-elizabeth-brown",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride",
+            "fs-margaret-elizabeth-brown"
+          ],
+          "marriageDate": "1759",
+          "marriageDisplay": "about 1759"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Andrew McBride and Janet Sinclair Duncan",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride",
+            "fs-andrew-mcbride",
+            "fs-janet-sinclair-duncan"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-N1M",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride"
+          ]
+        },
+        {
+          "label": "Headright",
+          "value": "The tree notes that his wife acquired headright property in 1785.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1740-09-04",
+        "display": "4 September 1740",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-samuel-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Stillwater, Saratoga, New York",
+        "placeId": "stillwater-new-york"
+      },
+      "death": {
+        "date": "1789-03-20",
+        "display": "20 March 1789",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-samuel-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Albany, New York",
+        "placeId": "albany-new-york"
+      },
+      "summary": "Born 4 September 1740 in Stillwater. Died 20 March 1789 in Albany, New York. The tree notes that his wife acquired headright property in 1785.",
+      "cardPlace": "Stillwater, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 2
+    },
+    {
+      "id": "margaret-elizabeth-brown",
+      "displayName": "Margaret Elizabeth Brown",
+      "givenNames": "Margaret Elizabeth",
+      "surname": "Brown",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "william-brown",
+        "margaret-davison"
+      ],
+      "children": [
+        "daniel-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "samuel-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride",
+            "fs-margaret-elizabeth-brown"
+          ],
+          "marriageDate": "1759",
+          "marriageDisplay": "about 1759"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "William Brown and Margaret Davison",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-margaret-elizabeth-brown",
+            "fs-william-brown",
+            "fs-margaret-davison"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-NBB",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-margaret-elizabeth-brown"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1744-04-06",
+        "display": "6 April 1744",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-margaret-elizabeth-brown"
+        ],
+        "dateQualifier": "exact",
+        "place": "Stillwater, Saratoga, New York",
+        "placeId": "stillwater-new-york"
+      },
+      "death": {
+        "date": "1794-02-02",
+        "display": "2 February 1794",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-margaret-elizabeth-brown"
+        ],
+        "dateQualifier": "exact",
+        "place": "Stillwater, New York",
+        "placeId": "stillwater-new-york"
+      },
+      "summary": "Born 6 April 1744 in Stillwater. Died 2 February 1794 in Stillwater, New York.",
+      "cardPlace": "Stillwater, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 2
+    },
+    {
+      "id": "gideon-mead",
+      "displayName": "Gideon Mead Sr",
+      "givenNames": "Gideon",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "enos-mead",
+        "millicent-meleanson"
+      ],
+      "children": [
+        "abigail-mead"
+      ],
+      "spouses": [
+        {
+          "id": "martha-fiske",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead",
+            "fs-martha-fiske"
+          ],
+          "marriageDate": "1767",
+          "marriageDisplay": "1767"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Enos Mead and Millicent Meleanson",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead",
+            "fs-enos-mead",
+            "fs-millicent-meleanson"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-NYG",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead"
+          ]
+        },
+        {
+          "label": "Tree flag",
+          "value": "The FamilySearch page flags a possible missing child.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead"
+          ]
+        }
+      ],
+      "disambiguator": "father of Abigail Mead",
+      "birth": {
+        "date": "1740",
+        "display": "1740",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-gideon-mead"
+        ],
+        "dateQualifier": "year",
+        "place": "Dutchess County, New York",
+        "placeId": "dutchess-new-york"
+      },
+      "death": {
+        "date": "1814-09-27",
+        "display": "27 September 1814",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-gideon-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Chestertown, Warren, New York",
+        "placeId": "chestertown-new-york"
+      },
+      "summary": "Born in 1740 in Dutchess County, year only. Died 27 September 1814 in Chestertown, New York. The tree flags a possible missing child.",
+      "cardPlace": "Chestertown, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 2
+    },
+    {
+      "id": "martha-fiske",
+      "displayName": "Martha Fiske",
+      "givenNames": "Martha",
+      "surname": "Fiske",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "jonathan-fiske",
+        "abigail-charity-mead"
+      ],
+      "children": [
+        "abigail-mead"
+      ],
+      "spouses": [
+        {
+          "id": "gideon-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead",
+            "fs-martha-fiske"
+          ],
+          "marriageDate": "1767",
+          "marriageDisplay": "1767"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Jonathan Fiske and Abigail Charity Mead",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-martha-fiske",
+            "fs-jonathan-fiske",
+            "fs-abigail-charity-mead"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-NYL",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-martha-fiske"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1745",
+        "display": "1745",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-martha-fiske"
+        ],
+        "dateQualifier": "year",
+        "place": "Greenwich, Fairfield, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "death": {
+        "date": "1813-10-13",
+        "display": "13 October 1813",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-martha-fiske"
+        ],
+        "dateQualifier": "exact",
+        "place": "Chester, Warren, New York",
+        "placeId": "chester-warren-new-york"
+      },
+      "summary": "Born in 1745 in Greenwich, Connecticut, year only. Died 13 October 1813 in Chester, Warren County, New York.",
+      "cardPlace": "Chester, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 2
+    },
+    {
+      "id": "michael-mead",
+      "displayName": "Michael Mead",
+      "givenNames": "Michael",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "probable",
+      "parents": [],
+      "children": [
+        "isaac-mead"
+      ],
+      "spouses": [
+        {
+          "id": "freelove-barker",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-michael-mead",
+            "fs-freelove-barker"
+          ],
+          "marriageDate": "1767",
+          "marriageDisplay": "about 1767"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LZL6-951",
+          "confidence": "probable",
+          "sourceIds": [
+            "fs-michael-mead"
+          ]
+        },
+        {
+          "label": "Identity on the tree",
+          "value": "The FamilySearch tree's own discussion says his identity may be uncertain.",
+          "confidence": "probable",
+          "sourceIds": [
+            "fs-michael-mead"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1744",
+        "display": "about 1744",
+        "confidence": "probable",
+        "sourceIds": [
+          "fs-michael-mead"
+        ],
+        "dateQualifier": "about",
+        "place": "Milan, Dutchess, New York",
+        "placeId": "milan-new-york"
+      },
+      "death": {
+        "date": "1844",
+        "display": "1844",
+        "confidence": "probable",
+        "sourceIds": [
+          "fs-michael-mead"
+        ],
+        "dateQualifier": "year",
+        "place": "Washington, Dutchess, New York",
+        "placeId": "washington-dutchess-new-york"
+      },
+      "summary": "The tree gives a birth about 1744 in Milan, New York, and a death in 1844 in the town of Washington, Dutchess County. It also says his identity may be uncertain.",
+      "cardPlace": "Milan, New York",
+      "generation": 2
+    },
+    {
+      "id": "freelove-barker",
+      "displayName": "Freelove Barker",
+      "givenNames": "Freelove",
+      "surname": "Barker",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "isaac-mead"
+      ],
+      "spouses": [
+        {
+          "id": "michael-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-michael-mead",
+            "fs-freelove-barker"
+          ],
+          "marriageDate": "1767",
+          "marriageDisplay": "about 1767"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LZL4-S8L",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-freelove-barker"
+          ]
+        }
+      ],
+      "generation": 2
+    },
+    {
+      "id": "nehemiah-mead",
+      "displayName": "Nehemiah Mead",
+      "givenNames": "Nehemiah",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "nehemiah-mead-sr",
+        "sarah-barton"
+      ],
+      "children": [
+        "deborah-mead"
+      ],
+      "spouses": [
+        {
+          "id": "sarah-newcomb",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead",
+            "fs-sarah-newcomb"
+          ],
+          "marriageDate": "1769-11-23",
+          "marriageDisplay": "23 November 1769"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "Nehemiah Mead and Sarah Barton",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead",
+            "fs-nehemiah-mead-sr",
+            "fs-sarah-barton"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "LZJD-NGX",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1747-05-27",
+        "display": "27 May 1747",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-nehemiah-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Little Nine Partners, Dutchess, New York",
+        "placeId": "little-nine-partners"
+      },
+      "death": {
+        "date": "1822-02-17",
+        "display": "17 February 1822",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-nehemiah-mead"
+        ],
+        "dateQualifier": "exact",
+        "place": "Easton, Washington, New York",
+        "placeId": "easton-new-york"
+      },
+      "summary": "Born 27 May 1747 at Little Nine Partners. Died 17 February 1822 in Easton, New York.",
+      "cardPlace": "Easton, New York",
+      "parentLinkConfidence": "confirmed",
+      "generation": 2
+    },
+    {
+      "id": "sarah-newcomb",
+      "displayName": "Sarah Newcomb",
+      "givenNames": "Sarah",
+      "surname": "Newcomb",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "deborah-mead"
+      ],
+      "spouses": [
+        {
+          "id": "nehemiah-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead",
+            "fs-sarah-newcomb"
+          ],
+          "marriageDate": "1769-11-23",
+          "marriageDisplay": "23 November 1769"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "MSG8-93Q",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-sarah-newcomb"
+          ]
+        }
+      ],
+      "generation": 2
+    },
+    {
+      "id": "andrew-mcbride",
+      "displayName": "Andrew McBride",
+      "givenNames": "Andrew",
+      "surname": "McBride",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "samuel-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "janet-sinclair-duncan",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-andrew-mcbride",
+            "fs-janet-sinclair-duncan"
+          ],
+          "marriageDate": "1725",
+          "marriageDisplay": "1725",
+          "place": "Kilbride, Buteshire, Scotland"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "PXNX-VCC",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-andrew-mcbride"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1706-12-15",
+        "display": "15 December 1706",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-andrew-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Antrim, County Antrim, Ireland",
+        "placeId": "antrim-ireland"
+      },
+      "death": {
+        "date": "1771-03-21",
+        "display": "21 March 1771",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-andrew-mcbride"
+        ],
+        "dateQualifier": "exact",
+        "place": "Dublin, Ireland",
+        "placeId": "dublin-ireland"
+      },
+      "summary": "Born 15 December 1706 in Antrim, Ireland. Died 21 March 1771 in Dublin. The furthest McBride named on this tree. No parents are on the FamilySearch tree.",
+      "cardPlace": "Antrim, Ireland",
+      "generation": 1
+    },
+    {
+      "id": "janet-sinclair-duncan",
+      "displayName": "Janet Sinclair Duncan",
+      "givenNames": "Janet Sinclair",
+      "surname": "Duncan",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "james-duncan",
+        "elizabeth-brown"
+      ],
+      "children": [
+        "samuel-mcbride"
+      ],
+      "spouses": [
+        {
+          "id": "andrew-mcbride",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-andrew-mcbride",
+            "fs-janet-sinclair-duncan"
+          ],
+          "marriageDate": "1725",
+          "marriageDisplay": "1725",
+          "place": "Kilbride, Buteshire, Scotland"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Parents",
+          "value": "James Duncan and Elizabeth Brown",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-janet-sinclair-duncan",
+            "fs-james-duncan",
+            "fs-elizabeth-brown"
+          ]
+        },
+        {
+          "label": "FamilySearch person",
+          "value": "GSK4-4BX",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-janet-sinclair-duncan"
+          ]
+        }
+      ],
+      "birth": {
+        "date": "1708-04",
+        "display": "April 1708",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-janet-sinclair-duncan"
+        ],
+        "place": "Anstruther, Fife, Scotland",
+        "placeId": "anstruther-scotland"
+      },
+      "death": {
+        "date": "1788-05-01",
+        "display": "1 May 1788",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-janet-sinclair-duncan"
+        ],
+        "dateQualifier": "exact",
+        "place": "Antrim, Ireland",
+        "placeId": "antrim-ireland"
+      },
+      "summary": "Born in April 1708 in Anstruther, Fife, Scotland. Died 1 May 1788 in Antrim, Ireland.",
+      "cardPlace": "Anstruther, Scotland",
+      "parentLinkConfidence": "confirmed",
+      "generation": 1
+    },
+    {
+      "id": "enos-mead",
+      "displayName": "Enos Mead",
+      "givenNames": "Enos",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "gideon-mead"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-NTZ",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-enos-mead"
+          ]
+        }
+      ],
+      "generation": 1
+    },
+    {
+      "id": "millicent-meleanson",
+      "displayName": "Millicent Meleanson",
+      "givenNames": "Millicent",
+      "surname": "Meleanson",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "gideon-mead"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LL97-5HB",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-millicent-meleanson"
+          ]
+        }
+      ],
+      "generation": 1
+    },
+    {
+      "id": "jonathan-fiske",
+      "displayName": "Jonathan Fiske",
+      "givenNames": "Jonathan",
+      "surname": "Fiske",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "martha-fiske"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-NRX",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-fiske"
+          ]
+        }
+      ],
+      "generation": 1
+    },
+    {
+      "id": "abigail-charity-mead",
+      "displayName": "Abigail Charity Mead",
+      "givenNames": "Abigail Charity",
+      "surname": "Mead",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "martha-fiske"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-N5R",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-abigail-charity-mead"
+          ]
+        }
+      ],
+      "generation": 1
+    },
+    {
+      "id": "william-brown",
+      "displayName": "William Brown",
+      "givenNames": "William",
+      "surname": "Brown",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "margaret-elizabeth-brown"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LZFV-PM4",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-brown"
+          ]
+        }
+      ],
+      "generation": 1
+    },
+    {
+      "id": "margaret-davison",
+      "displayName": "Margaret Davison",
+      "givenNames": "Margaret",
+      "surname": "Davison",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "margaret-elizabeth-brown"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LZFV-PMB",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-margaret-davison"
+          ]
+        }
+      ],
+      "generation": 1
+    },
+    {
+      "id": "james-duncan",
+      "displayName": "James Duncan",
+      "givenNames": "James",
+      "surname": "Duncan",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "janet-sinclair-duncan"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "GZJC-VBZ",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-duncan"
+          ]
+        }
+      ],
+      "generation": 0
+    },
+    {
+      "id": "elizabeth-brown",
+      "displayName": "Elizabeth Brown",
+      "givenNames": "Elizabeth",
+      "surname": "Brown",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "janet-sinclair-duncan"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LZVJ-VM4",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-elizabeth-brown"
+          ]
+        }
+      ],
+      "disambiguator": "mother of Janet Sinclair Duncan",
+      "generation": 0
+    },
+    {
+      "id": "nehemiah-mead-sr",
+      "displayName": "Nehemiah Mead",
+      "givenNames": "Nehemiah",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "nehemiah-mead"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "L823-7GX",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead-sr"
+          ]
+        }
+      ],
+      "disambiguator": "father of Nehemiah Mead",
+      "generation": 1
+    },
+    {
+      "id": "sarah-barton",
+      "displayName": "Sarah Barton",
+      "givenNames": "Sarah",
+      "surname": "Barton",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "nehemiah-mead"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "GDNZ-QJC",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-sarah-barton"
+          ]
+        }
+      ],
+      "generation": 1
     }
   ]
 }

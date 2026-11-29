@@ -223,6 +223,254 @@
       "type": "compiled genealogy",
       "url": "http://www.familycentral.net/index/family.cfm?ref1=5946%3A2585&ref2=5946%3A2586",
       "note": "Used for dates and places that are not in the family brief. They are probable until a vital record is read."
+    },
+    {
+      "id": "fs-warren-mcbride",
+      "title": "FamilySearch person page for Warren McBride (KWC3-1D1)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWC3-1D1",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-beatrice-josephine-smith",
+      "title": "FamilySearch person page for Beatrice Josephine Smith (KWC3-169)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWC3-169",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-george-wells-mcbride",
+      "title": "FamilySearch person page for George Wells McBride (KW8L-SKK)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KW8L-SKK",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-james-mcbride",
+      "title": "FamilySearch person page for James McBride (KWJR-J4V)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJR-J4V",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-betsy-mead",
+      "title": "FamilySearch person page for Elizabeth Betsy Mead (KWJR-J4N)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJR-J4N",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-abiah-ann-smith",
+      "title": "FamilySearch person page for Abiah Ann Smith (KWJH-D2P)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWJH-D2P",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-mary-elizabeth-curtis",
+      "title": "FamilySearch person page for Mary Elizabeth Curtis (KW8L-SK2)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KW8L-SK2",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-daniel-mcbride",
+      "title": "FamilySearch person page for Daniel McBride (LBDF-4M4)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LBDF-4M4",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-abigail-mead",
+      "title": "FamilySearch person page for Abigail Mead (KWV9-4Y1)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/KWV9-4Y1",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-isaac-mead",
+      "title": "FamilySearch person page for Isaac Mead (LZZW-9TT)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZZW-9TT",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-deborah-mead",
+      "title": "FamilySearch person page for Deborah Mead (LZZW-SSS)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZZW-SSS",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-samuel-mcbride",
+      "title": "FamilySearch person page for Samuel McBride (LKKM-N1M)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-N1M",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-margaret-elizabeth-brown",
+      "title": "FamilySearch person page for Margaret Elizabeth Brown (LKKM-NBB)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NBB",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-gideon-mead",
+      "title": "FamilySearch person page for Gideon Mead Sr (LKKM-NYG)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NYG",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-martha-fiske",
+      "title": "FamilySearch person page for Martha Fiske (LKKM-NYL)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NYL",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-michael-mead",
+      "title": "FamilySearch person page for Michael Mead (LZL6-951)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZL6-951",
+      "note": "The FamilySearch tree's own discussion says this man's identity may be uncertain. His facts are marked probable."
+    },
+    {
+      "id": "fs-freelove-barker",
+      "title": "FamilySearch person page for Freelove Barker (LZL4-S8L)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZL4-S8L",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-nehemiah-mead",
+      "title": "FamilySearch person page for Nehemiah Mead (LZJD-NGX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZJD-NGX",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-sarah-newcomb",
+      "title": "FamilySearch person page for Sarah Newcomb (MSG8-93Q)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/MSG8-93Q",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-andrew-mcbride",
+      "title": "FamilySearch person page for Andrew McBride (PXNX-VCC)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/PXNX-VCC",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-janet-sinclair-duncan",
+      "title": "FamilySearch person page for Janet Sinclair Duncan (GSK4-4BX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/GSK4-4BX",
+      "note": "Read from the family's FamilySearch tree. Tree facts are treated as confirmed, except where a note on that page says otherwise."
+    },
+    {
+      "id": "fs-enos-mead",
+      "title": "FamilySearch person page for Enos Mead (LKKM-NTZ)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NTZ",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-millicent-meleanson",
+      "title": "FamilySearch person page for Millicent Meleanson (LL97-5HB)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LL97-5HB",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-jonathan-fiske",
+      "title": "FamilySearch person page for Jonathan Fiske (LKKM-NRX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-NRX",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-abigail-charity-mead",
+      "title": "FamilySearch person page for Abigail Charity Mead (LKKM-N5R)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LKKM-N5R",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-william-brown",
+      "title": "FamilySearch person page for William Brown (LZFV-PM4)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZFV-PM4",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-margaret-davison",
+      "title": "FamilySearch person page for Margaret Davison (LZFV-PMB)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZFV-PMB",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-james-duncan",
+      "title": "FamilySearch person page for James Duncan (GZJC-VBZ)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/GZJC-VBZ",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-elizabeth-brown",
+      "title": "FamilySearch person page for Elizabeth Brown (LZVJ-VM4)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/LZVJ-VM4",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-nehemiah-mead-sr",
+      "title": "FamilySearch person page for Nehemiah Mead (L823-7GX)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/L823-7GX",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
+    },
+    {
+      "id": "fs-sarah-barton",
+      "title": "FamilySearch person page for Sarah Barton (GDNZ-QJC)",
+      "type": "compiled genealogy",
+      "repository": "FamilySearch",
+      "url": "https://www.familysearch.org/tree/person/details/GDNZ-QJC",
+      "note": "Named in the tree as a spouse or parent. That person's own page was not opened, so no birth or death date is copied."
     }
   ]
 }

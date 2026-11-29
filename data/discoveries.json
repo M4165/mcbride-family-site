@@ -321,6 +321,92 @@
         "url": "https://memorialmapper.com/memorial/173854/max-s-mc-bride"
       },
       "changeNote": "The cause of death was not found. The tree still has only the death day and the age from the family brief."
+    },
+    {
+      "id": "warren-son-of-george-wells",
+      "personIds": [
+        "warren-mcbride",
+        "george-wells-mcbride",
+        "mary-elizabeth-curtis"
+      ],
+      "placeIds": [
+        "hyrum-utah",
+        "farmington-utah"
+      ],
+      "found": "2026-11-29",
+      "headline": "The FamilySearch tree names George Wells McBride as the father of Warren McBride, and Mary Elizabeth Curtis as the mother.",
+      "findType": "connection",
+      "foundBy": "FamilySearch tree",
+      "source": {
+        "text": "FamilySearch person page for Warren McBride (KWC3-1D1).",
+        "url": "https://www.familysearch.org/tree/person/details/KWC3-1D1"
+      },
+      "confidence": "confirmed",
+      "changeNote": "This is the parent link the first version of the tree left out. The marriage date on the tree is 20 December 1871. No marriage place is in this extract."
+    },
+    {
+      "id": "abiah-mother-of-george-wells",
+      "personIds": [
+        "george-wells-mcbride",
+        "abiah-ann-smith",
+        "george-mcbride-1826"
+      ],
+      "placeIds": [
+        "farmington-utah"
+      ],
+      "found": "2026-11-29",
+      "headline": "The FamilySearch tree names Abiah Ann Smith as the mother of George Wells McBride.",
+      "findType": "connection",
+      "foundBy": "FamilySearch tree",
+      "source": {
+        "text": "FamilySearch person page for George Wells McBride (KW8L-SKK).",
+        "url": "https://www.familysearch.org/tree/person/details/KW8L-SKK"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Her own page was not opened, so no birth or death date is entered. The tree gives her marriage to George McBride as 2 May 1847."
+    },
+    {
+      "id": "andrew-mcbride-antrim",
+      "personIds": [
+        "andrew-mcbride",
+        "janet-sinclair-duncan",
+        "samuel-mcbride"
+      ],
+      "placeIds": [
+        "antrim-ireland",
+        "dublin-ireland"
+      ],
+      "found": "2026-11-29",
+      "headline": "The line now reaches Andrew McBride, born 15 December 1706 in Antrim, Ireland.",
+      "findType": "person",
+      "foundBy": "FamilySearch tree",
+      "source": {
+        "text": "FamilySearch person page for Andrew McBride (PXNX-VCC).",
+        "url": "https://www.familysearch.org/tree/person/details/PXNX-VCC"
+      },
+      "confidence": "confirmed",
+      "changeNote": "He died 21 March 1771 in Dublin. No parents are on the tree. His wife Janet Sinclair Duncan was born in April 1708 in Anstruther, Fife, Scotland."
+    },
+    {
+      "id": "michael-mead-uncertain",
+      "personIds": [
+        "michael-mead",
+        "isaac-mead"
+      ],
+      "placeIds": [
+        "milan-new-york",
+        "washington-dutchess-new-york"
+      ],
+      "found": "2026-11-29",
+      "headline": "The FamilySearch tree lists Michael Mead, born about 1744 in Milan, New York, and says his identity may be uncertain.",
+      "findType": "person",
+      "foundBy": "FamilySearch tree",
+      "source": {
+        "text": "FamilySearch person page for Michael Mead (LZL6-951).",
+        "url": "https://www.familysearch.org/tree/person/details/LZL6-951"
+      },
+      "confidence": "probable",
+      "changeNote": "Because the tree itself flags the identity, his birth, death, and the parent link are marked probable rather than confirmed."
     }
   ]
 }

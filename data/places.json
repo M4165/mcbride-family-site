@@ -20,39 +20,6 @@
       "country": "United States",
       "events": [
         {
-          "id": "pe-hyrum-utah-born-clyde-russell-mcbride",
-          "type": "born",
-          "personIds": [
-            "clyde-russell-mcbride"
-          ],
-          "factRef": "clyde-russell-mcbride.birth",
-          "confidence": "confirmed",
-          "sourceIds": [
-            "fs-clyde-russell-mcbride",
-            "family-brief"
-          ],
-          "date": "1930",
-          "dateStart": "1930",
-          "dateEnd": "1930",
-          "datePrecision": "year"
-        },
-        {
-          "id": "pe-hyrum-betsy",
-          "type": "died",
-          "personIds": [
-            "betsy-mead"
-          ],
-          "sourceIds": [
-            "betsy-dup-1995"
-          ],
-          "confidence": "probable",
-          "summary": "The 1995 DUP biography says she died in Hyrum on 8 October 1881.",
-          "date": "1881",
-          "dateStart": "1881",
-          "dateEnd": "1881",
-          "datePrecision": "year"
-        },
-        {
           "id": "pe-hyrum-max-buried",
           "type": "buried",
           "personIds": [
@@ -67,6 +34,70 @@
           "dateStart": "1941-08-13",
           "dateEnd": "1941-08-13",
           "datePrecision": "day"
+        },
+        {
+          "id": "pe-hyrum-utah-died-betsy-mead",
+          "type": "died",
+          "personIds": [
+            "betsy-mead"
+          ],
+          "factRef": "betsy-mead.death",
+          "date": "1881-10-08",
+          "dateStart": "1881-10-08",
+          "dateEnd": "1881-10-08",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-betsy-mead"
+          ]
+        },
+        {
+          "id": "pe-hyrum-utah-died-george-wells-mcbride",
+          "type": "died",
+          "personIds": [
+            "george-wells-mcbride"
+          ],
+          "factRef": "george-wells-mcbride.death",
+          "date": "1913-07-24",
+          "dateStart": "1913-07-24",
+          "dateEnd": "1913-07-24",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-wells-mcbride"
+          ]
+        },
+        {
+          "id": "pe-hyrum-utah-born-warren-mcbride",
+          "type": "born",
+          "personIds": [
+            "warren-mcbride"
+          ],
+          "factRef": "warren-mcbride.birth",
+          "date": "1894-12-15",
+          "dateStart": "1894-12-15",
+          "dateEnd": "1894-12-15",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-warren-mcbride"
+          ]
+        },
+        {
+          "id": "pe-hyrum-utah-born-clyde-russell-mcbride",
+          "type": "born",
+          "personIds": [
+            "clyde-russell-mcbride"
+          ],
+          "factRef": "clyde-russell-mcbride.birth",
+          "date": "1930-01-10",
+          "dateStart": "1930-01-10",
+          "dateEnd": "1930-01-10",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-clyde-russell-mcbride"
+          ]
         }
       ]
     },
@@ -93,15 +124,14 @@
             "clyde-russell-mcbride"
           ],
           "factRef": "clyde-russell-mcbride.death",
+          "date": "2004-01-10",
+          "dateStart": "2004-01-10",
+          "dateEnd": "2004-01-10",
+          "datePrecision": "day",
           "confidence": "confirmed",
           "sourceIds": [
-            "fs-clyde-russell-mcbride",
-            "family-brief"
-          ],
-          "date": "2004",
-          "dateStart": "2004",
-          "dateEnd": "2004",
-          "datePrecision": "year"
+            "fs-clyde-russell-mcbride"
+          ]
         }
       ]
     },
@@ -122,21 +152,37 @@
       "country": "United States",
       "events": [
         {
+          "id": "pe-logan-utah-died-warren-mcbride",
+          "type": "died",
+          "personIds": [
+            "warren-mcbride"
+          ],
+          "factRef": "warren-mcbride.death",
+          "date": "1986-02-13",
+          "dateStart": "1986-02-13",
+          "dateEnd": "1986-02-13",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-warren-mcbride"
+          ]
+        },
+        {
           "id": "pe-logan-utah-born-renae-fuhriman",
           "type": "born",
           "personIds": [
             "renae-fuhriman"
           ],
           "factRef": "renae-fuhriman.birth",
+          "date": "1930",
+          "dateStart": "1930",
+          "dateEnd": "1930",
+          "datePrecision": "year",
           "confidence": "confirmed",
           "sourceIds": [
             "fs-renae-fuhriman",
             "family-brief"
-          ],
-          "date": "1930",
-          "dateStart": "1930",
-          "dateEnd": "1930",
-          "datePrecision": "year"
+          ]
         }
       ]
     },
@@ -157,23 +203,6 @@
       "country": "United States",
       "events": [
         {
-          "id": "pe-bountiful-utah-died-renae-fuhriman",
-          "type": "died",
-          "personIds": [
-            "renae-fuhriman"
-          ],
-          "factRef": "renae-fuhriman.death",
-          "confidence": "confirmed",
-          "sourceIds": [
-            "fs-renae-fuhriman",
-            "family-brief"
-          ],
-          "date": "2017",
-          "dateStart": "2017",
-          "dateEnd": "2017",
-          "datePrecision": "year"
-        },
-        {
           "id": "pe-bountiful-orville",
           "type": "lived",
           "personIds": [
@@ -188,6 +217,23 @@
           "dateStart": "1848",
           "dateEnd": "1848",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-bountiful-utah-died-renae-fuhriman",
+          "type": "died",
+          "personIds": [
+            "renae-fuhriman"
+          ],
+          "factRef": "renae-fuhriman.death",
+          "date": "2017",
+          "dateStart": "2017",
+          "dateEnd": "2017",
+          "datePrecision": "year",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-renae-fuhriman",
+            "family-brief"
+          ]
         }
       ]
     },
@@ -214,15 +260,15 @@
             "marion-b-cox"
           ],
           "factRef": "marion-b-cox.birth",
+          "date": "1921",
+          "dateStart": "1921",
+          "dateEnd": "1921",
+          "datePrecision": "year",
           "confidence": "confirmed",
           "sourceIds": [
             "fs-marion-b-cox",
             "family-brief"
-          ],
-          "date": "1921",
-          "dateStart": "1921",
-          "dateEnd": "1921",
-          "datePrecision": "year"
+          ]
         }
       ]
     },
@@ -249,15 +295,15 @@
             "marion-b-cox"
           ],
           "factRef": "marion-b-cox.death",
+          "date": "2011",
+          "dateStart": "2011",
+          "dateEnd": "2011",
+          "datePrecision": "year",
           "confidence": "confirmed",
           "sourceIds": [
             "fs-marion-b-cox",
             "family-brief"
-          ],
-          "date": "2011",
-          "dateStart": "2011",
-          "dateEnd": "2011",
-          "datePrecision": "year"
+          ]
         },
         {
           "id": "pe-ogden-utah-born-joyce-shirley-unck",
@@ -266,15 +312,31 @@
             "joyce-shirley-unck"
           ],
           "factRef": "joyce-shirley-unck.birth",
+          "date": "1929",
+          "dateStart": "1929",
+          "dateEnd": "1929",
+          "datePrecision": "year",
           "confidence": "confirmed",
           "sourceIds": [
             "fs-joyce-shirley-unck",
             "family-brief"
+          ]
+        },
+        {
+          "id": "pe-ogden-utah-died-abigail-mead",
+          "type": "died",
+          "personIds": [
+            "abigail-mead"
           ],
-          "date": "1929",
-          "dateStart": "1929",
-          "dateEnd": "1929",
-          "datePrecision": "year"
+          "factRef": "abigail-mead.death",
+          "date": "1854-03-12",
+          "dateStart": "1854-03-12",
+          "dateEnd": "1854-03-12",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-abigail-mead"
+          ]
         }
       ]
     },
@@ -301,15 +363,15 @@
             "joyce-shirley-unck"
           ],
           "factRef": "joyce-shirley-unck.death",
+          "date": "2020",
+          "dateStart": "2020",
+          "dateEnd": "2020",
+          "datePrecision": "year",
           "confidence": "confirmed",
           "sourceIds": [
             "fs-joyce-shirley-unck",
             "family-brief"
-          ],
-          "date": "2020",
-          "dateStart": "2020",
-          "dateEnd": "2020",
-          "datePrecision": "year"
+          ]
         }
       ]
     },
@@ -330,23 +392,6 @@
       "country": "United States",
       "events": [
         {
-          "id": "pe-fort-lemhi-died-george-mcbride-1826",
-          "type": "died",
-          "personIds": [
-            "george-mcbride-1826"
-          ],
-          "factRef": "george-mcbride-1826.death",
-          "confidence": "confirmed",
-          "sourceIds": [
-            "fs-george-mcbride-1826",
-            "family-brief"
-          ],
-          "date": "1858-02-25",
-          "dateStart": "1858-02-25",
-          "dateEnd": "1858-02-25",
-          "datePrecision": "day"
-        },
-        {
           "id": "pe-fort-lemhi-gilbert",
           "type": "served",
           "personIds": [
@@ -361,6 +406,22 @@
           "dateStart": "1856",
           "dateEnd": "1856",
           "datePrecision": "year"
+        },
+        {
+          "id": "pe-fort-lemhi-died-george-mcbride-1826",
+          "type": "died",
+          "personIds": [
+            "george-mcbride-1826"
+          ],
+          "factRef": "george-mcbride-1826.death",
+          "date": "1858-02-25",
+          "dateStart": "1858-02-25",
+          "dateEnd": "1858-02-25",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826"
+          ]
         }
       ],
       "historicName": "Fort Limhi, Salmon River mission",
@@ -577,20 +638,20 @@
       "country": "United States",
       "events": [
         {
-          "id": "pe-farmington-george-wells-context",
-          "type": "lived",
+          "id": "pe-farmington-utah-born-george-wells-mcbride",
+          "type": "born",
           "personIds": [
             "george-wells-mcbride"
           ],
+          "factRef": "george-wells-mcbride.birth",
+          "date": "1850-05-05",
+          "dateStart": "1850-05-05",
+          "dateEnd": "1850-05-05",
+          "datePrecision": "day",
+          "confidence": "confirmed",
           "sourceIds": [
-            "compiled-george-household"
-          ],
-          "confidence": "probable",
-          "summary": "Compiled accounts, not the family brief, place his birth here on 5 May 1850. The tree has only the year 1850.",
-          "date": "1850",
-          "dateStart": "1850",
-          "dateEnd": "1850",
-          "datePrecision": "year"
+            "fs-george-wells-mcbride"
+          ]
         }
       ],
       "blurb": "Compiled accounts place George Wells McBride's birth here in 1850, and Abiah Ann Smith's death here in 1854."
@@ -906,6 +967,780 @@
       "country": "Switzerland",
       "events": [],
       "blurb": "Compiled accounts give this as Jacob Fuhriman's birthplace. He is not on the tree."
+    },
+    {
+      "id": "villenova-new-york",
+      "name": "Villenova, Chautauqua County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.3708,
+      "lng": -79.1167,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-villenova-new-york-born-george-mcbride-1826",
+          "type": "born",
+          "personIds": [
+            "george-mcbride-1826"
+          ],
+          "factRef": "george-mcbride-1826.birth",
+          "date": "1826-12-21",
+          "dateStart": "1826-12-21",
+          "dateEnd": "1826-12-21",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-george-mcbride-1826"
+          ]
+        }
+      ],
+      "blurb": "George McBride's FamilySearch page gives his birth here on 21 December 1826."
+    },
+    {
+      "id": "stillwater-new-york",
+      "name": "Stillwater, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.0062,
+      "lng": -73.6379,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-stillwater-new-york-born-james-mcbride",
+          "type": "born",
+          "personIds": [
+            "james-mcbride"
+          ],
+          "factRef": "james-mcbride.birth",
+          "date": "1793-07-09",
+          "dateStart": "1793-07-09",
+          "dateEnd": "1793-07-09",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-mcbride"
+          ]
+        },
+        {
+          "id": "pe-stillwater-new-york-born-daniel-mcbride",
+          "type": "born",
+          "personIds": [
+            "daniel-mcbride"
+          ],
+          "factRef": "daniel-mcbride.birth",
+          "date": "1766-09-13",
+          "dateStart": "1766-09-13",
+          "dateEnd": "1766-09-13",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-daniel-mcbride"
+          ]
+        },
+        {
+          "id": "pe-stillwater-new-york-born-samuel-mcbride",
+          "type": "born",
+          "personIds": [
+            "samuel-mcbride"
+          ],
+          "factRef": "samuel-mcbride.birth",
+          "date": "1740-09-04",
+          "dateStart": "1740-09-04",
+          "dateEnd": "1740-09-04",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride"
+          ]
+        },
+        {
+          "id": "pe-stillwater-new-york-born-margaret-elizabeth-brown",
+          "type": "born",
+          "personIds": [
+            "margaret-elizabeth-brown"
+          ],
+          "factRef": "margaret-elizabeth-brown.birth",
+          "date": "1744-04-06",
+          "dateStart": "1744-04-06",
+          "dateEnd": "1744-04-06",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-margaret-elizabeth-brown"
+          ]
+        },
+        {
+          "id": "pe-stillwater-new-york-died-margaret-elizabeth-brown",
+          "type": "died",
+          "personIds": [
+            "margaret-elizabeth-brown"
+          ],
+          "factRef": "margaret-elizabeth-brown.death",
+          "date": "1794-02-02",
+          "dateStart": "1794-02-02",
+          "dateEnd": "1794-02-02",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-margaret-elizabeth-brown"
+          ]
+        }
+      ],
+      "blurb": "The tree says Stillwater, Albany County, for Daniel's 1766 birth, and Stillwater, Saratoga County, for later McBrides. One town, two county names as the county lines changed."
+    },
+    {
+      "id": "barry-illinois",
+      "name": "Barry Township, Pike County, Illinois",
+      "kind": "town",
+      "precision": "town",
+      "lat": 39.6942,
+      "lng": -91.0401,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-barry-illinois-died-james-mcbride",
+          "type": "died",
+          "personIds": [
+            "james-mcbride"
+          ],
+          "factRef": "james-mcbride.death",
+          "date": "1839-08-13",
+          "dateStart": "1839-08-13",
+          "dateEnd": "1839-08-13",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-mcbride"
+          ]
+        }
+      ],
+      "blurb": "James McBride's FamilySearch page gives his death here on 13 August 1839."
+    },
+    {
+      "id": "chester-warren-new-york",
+      "name": "Chester, Warren County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.6812,
+      "lng": -73.8423,
+      "uncertaintyMetres": 15000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-chester-warren-new-york-born-betsy-mead",
+          "type": "born",
+          "personIds": [
+            "betsy-mead"
+          ],
+          "factRef": "betsy-mead.birth",
+          "date": "1802-02-06",
+          "dateStart": "1802-02-06",
+          "dateEnd": "1802-02-06",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-betsy-mead"
+          ]
+        },
+        {
+          "id": "pe-chester-warren-new-york-died-martha-fiske",
+          "type": "died",
+          "personIds": [
+            "martha-fiske"
+          ],
+          "factRef": "martha-fiske.death",
+          "date": "1813-10-13",
+          "dateStart": "1813-10-13",
+          "dateEnd": "1813-10-13",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-martha-fiske"
+          ]
+        }
+      ],
+      "blurb": "Martha Fiske's death is given at Chester, Warren County. Elizabeth Mead's birth is written Chester, Washington County, and the extract marks that county [sic]. The pin is Chester in New York, not a street."
+    },
+    {
+      "id": "leroy-new-york",
+      "name": "LeRoy, Genesee County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.9784,
+      "lng": -77.9864,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-leroy-new-york-died-daniel-mcbride",
+          "type": "died",
+          "personIds": [
+            "daniel-mcbride"
+          ],
+          "factRef": "daniel-mcbride.death",
+          "date": "1823-09-01",
+          "dateStart": "1823-09-01",
+          "dateEnd": "1823-09-01",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-daniel-mcbride"
+          ]
+        }
+      ],
+      "blurb": "Daniel McBride's FamilySearch page gives his death here on 1 September 1823."
+    },
+    {
+      "id": "great-nine-partners",
+      "name": "Great Nine Partners, Dutchess County, New York",
+      "kind": "historic district",
+      "precision": "county",
+      "lat": 41.85,
+      "lng": -73.78,
+      "uncertaintyMetres": 20000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-great-nine-partners-born-abigail-mead",
+          "type": "born",
+          "personIds": [
+            "abigail-mead"
+          ],
+          "factRef": "abigail-mead.birth",
+          "date": "1770-01-29",
+          "dateStart": "1770-01-29",
+          "dateEnd": "1770-01-29",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-abigail-mead"
+          ]
+        }
+      ],
+      "blurb": "A colonial patent, not a modern town. Abigail Mead's birth is given here."
+    },
+    {
+      "id": "little-nine-partners",
+      "name": "Little Nine Partners, Dutchess County, New York",
+      "kind": "historic district",
+      "precision": "county",
+      "lat": 41.98,
+      "lng": -73.65,
+      "uncertaintyMetres": 15000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-little-nine-partners-born-deborah-mead",
+          "type": "born",
+          "personIds": [
+            "deborah-mead"
+          ],
+          "factRef": "deborah-mead.birth",
+          "date": "1770-10-10",
+          "dateStart": "1770-10-10",
+          "dateEnd": "1770-10-10",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-deborah-mead"
+          ]
+        },
+        {
+          "id": "pe-little-nine-partners-born-nehemiah-mead",
+          "type": "born",
+          "personIds": [
+            "nehemiah-mead"
+          ],
+          "factRef": "nehemiah-mead.birth",
+          "date": "1747-05-27",
+          "dateStart": "1747-05-27",
+          "dateEnd": "1747-05-27",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead"
+          ]
+        }
+      ],
+      "blurb": "A colonial patent. Deborah Mead's birth and Nehemiah Mead's birth are given here."
+    },
+    {
+      "id": "dutchess-new-york",
+      "name": "Dutchess County, New York",
+      "kind": "county",
+      "precision": "county",
+      "lat": 41.76,
+      "lng": -73.75,
+      "uncertaintyMetres": 25000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "area",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-dutchess-new-york-born-isaac-mead",
+          "type": "born",
+          "personIds": [
+            "isaac-mead"
+          ],
+          "factRef": "isaac-mead.birth",
+          "date": "1768-03-16",
+          "dateStart": "1768-03-16",
+          "dateEnd": "1768-03-16",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-isaac-mead"
+          ]
+        },
+        {
+          "id": "pe-dutchess-new-york-born-gideon-mead",
+          "type": "born",
+          "personIds": [
+            "gideon-mead"
+          ],
+          "factRef": "gideon-mead.birth",
+          "date": "1740",
+          "dateStart": "1740",
+          "dateEnd": "1740",
+          "datePrecision": "year",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead"
+          ]
+        }
+      ],
+      "blurb": "Isaac Mead's birth is given only as Dutchess County, New York."
+    },
+    {
+      "id": "pittstown-new-york",
+      "name": "Pittstown, Rensselaer County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.877,
+      "lng": -73.516,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-pittstown-new-york-died-isaac-mead",
+          "type": "died",
+          "personIds": [
+            "isaac-mead"
+          ],
+          "factRef": "isaac-mead.death",
+          "date": "1840-11-04",
+          "dateStart": "1840-11-04",
+          "dateEnd": "1840-11-04",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-isaac-mead"
+          ]
+        }
+      ],
+      "blurb": "Isaac Mead's FamilySearch page gives his death here on 4 November 1840."
+    },
+    {
+      "id": "easton-new-york",
+      "name": "Easton, Washington County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.024,
+      "lng": -73.537,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-easton-new-york-died-deborah-mead",
+          "type": "died",
+          "personIds": [
+            "deborah-mead"
+          ],
+          "factRef": "deborah-mead.death",
+          "date": "1864-05-09",
+          "dateStart": "1864-05-09",
+          "dateEnd": "1864-05-09",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-deborah-mead"
+          ]
+        },
+        {
+          "id": "pe-easton-new-york-died-nehemiah-mead",
+          "type": "died",
+          "personIds": [
+            "nehemiah-mead"
+          ],
+          "factRef": "nehemiah-mead.death",
+          "date": "1822-02-17",
+          "dateStart": "1822-02-17",
+          "dateEnd": "1822-02-17",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead"
+          ]
+        }
+      ],
+      "blurb": "Deborah Mead died here, and Nehemiah Mead died here, on the FamilySearch tree."
+    },
+    {
+      "id": "albany-new-york",
+      "name": "Albany, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 42.6526,
+      "lng": -73.7562,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-albany-new-york-died-samuel-mcbride",
+          "type": "died",
+          "personIds": [
+            "samuel-mcbride"
+          ],
+          "factRef": "samuel-mcbride.death",
+          "date": "1789-03-20",
+          "dateStart": "1789-03-20",
+          "dateEnd": "1789-03-20",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-mcbride"
+          ]
+        }
+      ],
+      "blurb": "Samuel McBride's FamilySearch page gives his death here on 20 March 1789. The tree does not say city or county."
+    },
+    {
+      "id": "chestertown-new-york",
+      "name": "Chestertown, Warren County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 43.6509,
+      "lng": -73.8254,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-chestertown-new-york-died-gideon-mead",
+          "type": "died",
+          "personIds": [
+            "gideon-mead"
+          ],
+          "factRef": "gideon-mead.death",
+          "date": "1814-09-27",
+          "dateStart": "1814-09-27",
+          "dateEnd": "1814-09-27",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-gideon-mead"
+          ]
+        }
+      ],
+      "blurb": "Gideon Mead's FamilySearch page gives his death here on 27 September 1814."
+    },
+    {
+      "id": "greenwich-connecticut",
+      "name": "Greenwich, Fairfield County, Connecticut",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.0262,
+      "lng": -73.6282,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-greenwich-connecticut-born-martha-fiske",
+          "type": "born",
+          "personIds": [
+            "martha-fiske"
+          ],
+          "factRef": "martha-fiske.birth",
+          "date": "1745",
+          "dateStart": "1745",
+          "dateEnd": "1745",
+          "datePrecision": "year",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-martha-fiske"
+          ]
+        }
+      ],
+      "blurb": "Martha Fiske's FamilySearch page gives her birth here in 1745, year only."
+    },
+    {
+      "id": "milan-new-york",
+      "name": "Milan, Dutchess County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.9551,
+      "lng": -73.7893,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-milan-new-york-born-michael-mead",
+          "type": "born",
+          "personIds": [
+            "michael-mead"
+          ],
+          "factRef": "michael-mead.birth",
+          "date": "1744",
+          "dateStart": "1744",
+          "dateEnd": "1744",
+          "datePrecision": "year",
+          "confidence": "probable",
+          "sourceIds": [
+            "fs-michael-mead"
+          ]
+        }
+      ],
+      "blurb": "Michael Mead's page gives a birth about 1744 here. The same page says his identity may be uncertain."
+    },
+    {
+      "id": "washington-dutchess-new-york",
+      "name": "Washington, Dutchess County, New York",
+      "kind": "town",
+      "precision": "town",
+      "lat": 41.786,
+      "lng": -73.747,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "United States",
+      "events": [
+        {
+          "id": "pe-washington-dutchess-new-york-died-michael-mead",
+          "type": "died",
+          "personIds": [
+            "michael-mead"
+          ],
+          "factRef": "michael-mead.death",
+          "date": "1844",
+          "dateStart": "1844",
+          "dateEnd": "1844",
+          "datePrecision": "year",
+          "confidence": "probable",
+          "sourceIds": [
+            "fs-michael-mead"
+          ]
+        }
+      ],
+      "blurb": "Michael Mead's page gives his death in 1844 in the town of Washington, Dutchess County. His identity may be uncertain."
+    },
+    {
+      "id": "antrim-ireland",
+      "name": "Antrim, County Antrim, Ireland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 54.7195,
+      "lng": -6.2072,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Ireland",
+      "events": [
+        {
+          "id": "pe-antrim-ireland-born-andrew-mcbride",
+          "type": "born",
+          "personIds": [
+            "andrew-mcbride"
+          ],
+          "factRef": "andrew-mcbride.birth",
+          "date": "1706-12-15",
+          "dateStart": "1706-12-15",
+          "dateEnd": "1706-12-15",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-andrew-mcbride"
+          ]
+        },
+        {
+          "id": "pe-antrim-ireland-died-janet-sinclair-duncan",
+          "type": "died",
+          "personIds": [
+            "janet-sinclair-duncan"
+          ],
+          "factRef": "janet-sinclair-duncan.death",
+          "date": "1788-05-01",
+          "dateStart": "1788-05-01",
+          "dateEnd": "1788-05-01",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-janet-sinclair-duncan"
+          ]
+        }
+      ],
+      "blurb": "Andrew McBride's FamilySearch page gives his birth here on 15 December 1706. Janet Sinclair Duncan's page gives her death here on 1 May 1788."
+    },
+    {
+      "id": "dublin-ireland",
+      "name": "Dublin, Ireland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 53.3498,
+      "lng": -6.2603,
+      "uncertaintyMetres": 8000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Ireland",
+      "events": [
+        {
+          "id": "pe-dublin-ireland-died-andrew-mcbride",
+          "type": "died",
+          "personIds": [
+            "andrew-mcbride"
+          ],
+          "factRef": "andrew-mcbride.death",
+          "date": "1771-03-21",
+          "dateStart": "1771-03-21",
+          "dateEnd": "1771-03-21",
+          "datePrecision": "day",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-andrew-mcbride"
+          ]
+        }
+      ],
+      "blurb": "Andrew McBride's FamilySearch page gives his death here on 21 March 1771."
+    },
+    {
+      "id": "anstruther-scotland",
+      "name": "Anstruther, Fife, Scotland",
+      "kind": "town",
+      "precision": "town",
+      "lat": 56.2234,
+      "lng": -2.7028,
+      "uncertaintyMetres": 4000,
+      "coordinateMethod": "Town, county, or historic-district center, not a street address.",
+      "coordinateSourceIds": [
+        "place-coordinates"
+      ],
+      "drawAs": "halo",
+      "inHomeRegion": false,
+      "country": "Scotland",
+      "events": [
+        {
+          "id": "pe-anstruther-scotland-born-janet-sinclair-duncan",
+          "type": "born",
+          "personIds": [
+            "janet-sinclair-duncan"
+          ],
+          "factRef": "janet-sinclair-duncan.birth",
+          "date": "1708-04",
+          "dateStart": "1708-04",
+          "dateEnd": "1708-04",
+          "datePrecision": "month",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-janet-sinclair-duncan"
+          ]
+        }
+      ],
+      "blurb": "Janet Sinclair Duncan's FamilySearch page gives her birth in April 1708 here."
     }
   ]
 }
