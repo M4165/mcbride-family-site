@@ -1,0 +1,146 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Belfiore/family-site-engine/main/schema/site-config.schema.json",
+  "$comment": "McBride Family History. The engine is not copied into this repository. engine.channel says which release builds the site. Ask Stuart, private access, and visitor identity are left off.",
+  "schemaVersion": 1,
+  "engine": {"channel": "stable"},
+  "site": {
+    "name": "McBride Family History",
+    "familyName": "McBride",
+    "lang": "en",
+    "description": "The McBride family: the paternal McBride and Fuhriman lines, the maternal Cox, Belnap, and Unck lines, and the records behind them."
+  },
+  "pages": {
+    "home": "index.html",
+    "tree": {
+      "file": "family-tree.html",
+      "title": "Family Tree | McBride Family History",
+      "description": "The McBride family tree. The father's family is on the left and the mother's family is on the right."
+    },
+    "map": {
+      "file": "map.html",
+      "title": "Family Map | McBride Family History",
+      "description": "Places named for the McBride family: births and deaths in Utah and Idaho, Fort Lemhi, and Amsterdam."
+    },
+    "records": false,
+    "stories": false,
+    "ask": null
+  },
+  "nav": [
+    {"href": "index.html", "label": "Home"},
+    {"href": "family-tree.html", "label": "Family Tree"},
+    {"href": "map.html", "label": "Family Map"},
+    {"href": "george-mcbride-fort-lemhi.html", "label": "Fort Lemhi"},
+    {"href": "discoveries.html", "label": "Discoveries"}
+  ],
+  "head": {"fonts": null, "stylesheets": ["styles.css"]},
+  "theme": {"--gold": "#8a6a2f", "--gold-dark": "#6b5022"},
+  "data": {"dir": "data"},
+  "tree": {
+    "familyLabel": "McBride family",
+    "rootPersonId": "mike-mcbride",
+    "directLineLabel": "Direct line",
+    "generations": [
+      {"generation": 0, "label": "I", "title": "Earliest generation on this tree", "range": null},
+      {"generation": 1, "label": "II", "title": "Their children", "range": null},
+      {"generation": 2, "label": "III", "title": "Warren's generation, and George Wells", "range": null},
+      {"generation": 3, "label": "IV", "title": "Clyde, Renae, Marion, and Joyce", "range": null},
+      {"generation": 4, "label": "V", "title": "Their children", "range": null},
+      {"generation": 5, "label": "VI", "title": "The home person", "range": null}
+    ],
+    "rootOrder": ["james-mcbride", "orville-sutherland-cox", "gilbert-belnap", "levi-hammon"],
+    "sides": {
+      "left": "wesley-clyde-mcbride",
+      "right": "diane-cox",
+      "leftLabel": "Father's family",
+      "rightLabel": "Mother's family"
+    },
+    "regions": [
+      {
+        "id": "earlier-mcbride",
+        "label": "Earlier McBride line",
+        "sub": "Link to Warren is not on this tree"
+      }
+    ],
+    "initialView": {"ids": ["wesley-clyde-mcbride", "diane-cox", "mike-mcbride"], "fromGen": 3, "toGen": 5},
+    "showConfidence": true,
+    "cardPhotos": "set",
+    "coupleBlocks": "auto",
+    "legendNote": "The framed group is the earlier McBride line. George McBride is the father of George Wells McBride. The link from George Wells to Warren McBride is not drawn: the brief does not say whether he was Warren's father or grandfather. See <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>.",
+    "noscript": "The same people are introduced on the <a href=\"index.html\">home page</a>."
+  },
+  "map": {
+    "maptilerKey": null,
+    "googleEmbedKey": null,
+    "home": {"name": "Utah and Idaho", "bounds": [[-117.4, 36.9], [-109.0, 49.1]]},
+    "historicMaps": null,
+    "branches": [
+      {
+        "id": "paternal",
+        "label": "Father's family",
+        "default": true,
+        "people": [
+          "mary-ann-mcbride",
+          "clyde-russell-mcbride",
+          "renae-fuhriman",
+          "warren-mcbride",
+          "beatrice-josephine-smith",
+          "max-s-mcbride",
+          "norman-wesley-fuhriman",
+          "elva-tibbitts",
+          "george-wells-mcbride",
+          "george-mcbride-1826",
+          "james-mcbride",
+          "betsy-mead"
+        ]
+      },
+      {
+        "id": "maternal",
+        "label": "Mother's family",
+        "people": [
+          "marion-b-cox",
+          "joyce-shirley-unck",
+          "edward-cox",
+          "polly-estella-belnap",
+          "delaun-mills-cox",
+          "susan-brown",
+          "orville-sutherland-cox",
+          "reuben-belnap",
+          "lucien-vilate-hammon",
+          "gilbert-belnap",
+          "adaline-knight",
+          "levi-hammon",
+          "wander-unck-sr",
+          "jannetje-schouten",
+          "berend-unck",
+          "geertruida-bod",
+          "jan-schouten",
+          "mietje-knuijver"
+        ]
+      }
+    ],
+    "families": [
+      {
+        "id": "paternal",
+        "label": "Father's family",
+        "option": "Father's family (McBride)",
+        "roots": ["clyde-russell-mcbride", "renae-fuhriman", "george-wells-mcbride"]
+      },
+      {
+        "id": "maternal",
+        "label": "Mother's family",
+        "option": "Mother's family (Cox)",
+        "roots": ["marion-b-cox", "joyce-shirley-unck"]
+      },
+      {
+        "id": "both",
+        "label": "Both families",
+        "option": "Both families",
+        "roots": ["clyde-russell-mcbride", "renae-fuhriman", "george-wells-mcbride", "marion-b-cox", "joyce-shirley-unck"]
+      }
+    ],
+    "noscript": "The account of Fort Lemhi is on <a href=\"george-mcbride-fort-lemhi.html\">George McBride at Fort Lemhi</a>."
+  },
+  "timeline": {"enabled": true, "showConfidence": true},
+  "widget": {"enabled": false, "exclude": []},
+  "publish": {"exclude": ["README.md"]}
+}

@@ -1,0 +1,61 @@
+/* The site's own pages. The navigation bar, the tree, the map and the
+   Discovery Timeline are styled by the engine. Colours and fonts come from
+   the engine's tokens and the theme in site.config.json. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: var(--font-body, Georgia, serif);
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: var(--ink, #1a1a2e);
+    background: var(--cream, #fdf8f0);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-display, Georgia, serif);
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--ink, #1a1a2e);
+}
+
+a { color: var(--gold-dark, #6b5022); }
+a:focus-visible { outline: 2px solid var(--gold-dark, #6b5022); outline-offset: 2px; }
+
+.hero {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 7rem 1.5rem 2rem;
+}
+.hero h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0.2em 0; }
+.hero-lede { font-size: 1.3rem; margin: 0 0 1.2rem; }
+.hero-note { font-style: italic; color: #6a5a48; margin: 0; }
+.hero-actions { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+
+.page {
+    max-width: 46rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+}
+.page > h1 { margin-top: 5rem; }
+.page section { margin: 0 0 2.5rem; }
+.page h2 { font-size: 1.6rem; margin: 0 0 0.5rem; }
+.page h3 { font-size: 1.2rem; margin: 1.2rem 0 0.3rem; }
+
+.confidence {
+    margin: 0.6rem 0 0;
+    font-size: 1rem;
+    color: #4a3b28;
+}
+
+.sources { padding-left: 1.2rem; }
+.sources li { margin: 0.35rem 0; }
+
+.site-footer {
+    border-top: 1px solid #d4c5a9;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1rem;
+    color: #6a5a48;
+}

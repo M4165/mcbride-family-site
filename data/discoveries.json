@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "note": "Notes for the first publication. Living people are not named."
+  },
+  "discoveries": [
+    {
+      "id": "george-fort-lemhi",
+      "covers": [
+        "death:george-mcbride-1826"
+      ],
+      "personIds": [
+        "george-mcbride-1826"
+      ],
+      "placeIds": [
+        "fort-lemhi"
+      ],
+      "found": "2026-11-28",
+      "headline": "George McBride was killed at Fort Lemhi, the Salmon River mission in Idaho, on 25 February 1858.",
+      "findType": "record",
+      "foundBy": "The family",
+      "source": {
+        "text": "FamilySearch person page KWJH-D2R, the id in the family brief.",
+        "url": "https://www.familysearch.org/tree/person/details/KWJH-D2R"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The family had remembered a George on the paternal line who was killed by Indians. The tree names this George. Mission records, a newspaper cited by the Church History Biographical Database, Jenson, and the Salmon River Mission monument also record the death."
+    },
+    {
+      "id": "james-martha-sibling",
+      "covers": [
+        "fact:james-mcbride:sibling-named-in-belnap-genealogies"
+      ],
+      "personIds": [
+        "james-mcbride"
+      ],
+      "found": "2026-11-28",
+      "headline": "Belnap genealogies say James McBride and Martha McBride Knight were siblings.",
+      "findType": "connection",
+      "foundBy": "The family",
+      "source": "Belnap genealogies, as named in the family brief. No volume or URL was given.",
+      "confidence": "probable",
+      "changeNote": "The brief marks this probable. It would make the home person's parents fourth cousins. Martha is not on the tree, because her own facts and the linking chain are not in the brief."
+    },
+    {
+      "id": "unck-schouten-origins",
+      "covers": [
+        "residence:wander-unck-sr:velp-netherlands:",
+        "residence:jannetje-schouten:amsterdam:"
+      ],
+      "personIds": [
+        "wander-unck-sr",
+        "jannetje-schouten"
+      ],
+      "placeIds": [
+        "velp-netherlands",
+        "amsterdam"
+      ],
+      "found": "2026-11-28",
+      "headline": "Wander Unck Sr is recorded as from Velp, Netherlands, and Jannetje Schouten as from Amsterdam.",
+      "findType": "place",
+      "foundBy": "The family",
+      "source": "The family brief. No FamilySearch person id for either of them was in the brief.",
+      "confidence": "confirmed",
+      "changeNote": "The brief says from Velp and from Amsterdam. It does not give years, and it does not call either place a birthplace. Velp is not pinned, because the brief does not say which Velp."
+    }
+  ]
+}

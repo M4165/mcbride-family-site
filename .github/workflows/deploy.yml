@@ -1,0 +1,29 @@
+name: Build and publish the site
+
+on:
+  push:
+    branches: [main]
+  repository_dispatch:
+    types: [engine-release]
+  workflow_dispatch:
+    inputs:
+      engine-version:
+        description: Build with this engine version instead of the channel. Leave empty to follow the channel.
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  actions: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  site:
+    uses: Belfiore/family-site-engine/.github/workflows/build-site.yml@v1.2.0
+    with:
+      engine-version: ${{ inputs.engine-version || '' }}
