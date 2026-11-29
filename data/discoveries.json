@@ -612,6 +612,180 @@
       },
       "confidence": "probable",
       "changeNote": "Gideon's 1813 will, proved 29 September 1814, is confirmed from the Belnap source list. The meeting-house register was not seen."
+    },
+    {
+      "id": "william-mead-stamford",
+      "covers": [
+        "birth:william-mead",
+        "death:william-mead"
+      ],
+      "personIds": [
+        "william-mead",
+        "john-mead-sr"
+      ],
+      "placeIds": [
+        "watford-england",
+        "stamford-connecticut"
+      ],
+      "found": "2026-11-29",
+      "headline": "William Mead of Watford received a Stamford homelot on 7 December 1641.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "Remington, The American Genealogist 73 (1998), and FamilySearch MMR3-5TM.",
+        "url": "https://www.familysearch.org/tree/person/details/MMR3-5TM"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The 1635 Elizabeth sailing from Lydd is rejected. The tree death date of 19 September 1663 matches the day of Philip's recorded death in 1657 and may be mixed. It stays on the card as the tree date."
+    },
+    {
+      "id": "william-fiske-salem",
+      "covers": [
+        "birth:william-fiske-1618",
+        "death:william-fiske-1618"
+      ],
+      "personIds": [
+        "william-fiske-1618"
+      ],
+      "placeIds": [
+        "south-elmham-england",
+        "salem-massachusetts",
+        "wenham-massachusetts"
+      ],
+      "found": "2026-11-29",
+      "headline": "William Fiske of South Elmham was at Salem in 1637. His mother died on the voyage.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "FamilySearch M1NB-27P, and Moriarty, Register 88 (1934).",
+        "url": "https://www.familysearch.org/tree/person/details/M1NB-27P"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The tree says christened in 1618 and died in 1654 at Wenham. Independent accounts give the baptism as 18 March 1618/19 and name the mother Anne Lawter. She is not given a card, because the extract does not name her."
+    },
+    {
+      "id": "mcbride-crossing-open",
+      "covers": [
+        "birth:samuel-mcbride",
+        "birth:andrew-mcbride"
+      ],
+      "personIds": [
+        "samuel-mcbride",
+        "andrew-mcbride",
+        "janet-sinclair-duncan",
+        "james-duncan"
+      ],
+      "placeIds": [
+        "stillwater-new-york",
+        "antrim-ireland",
+        "anstruther-scotland",
+        "lancaster-pennsylvania"
+      ],
+      "found": "2026-11-29",
+      "headline": "The tree gives Samuel McBride a Stillwater birth in 1740. No ship has been found for the crossing.",
+      "findType": "connection",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "FamilySearch for Samuel McBride, Andrew McBride, and Janet Sinclair Duncan, with the grandsons' testimony and the 3 August 1769 Schuyler lease.",
+        "url": "https://www.familysearch.org/tree/person/details/PXNX-VCC"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Andrew, Janet, James Duncan, and the Stillwater birth stay confirmed as tree facts. The grandsons said Samuel was born in County Antrim. A mid-1760s crossing is probable. The ship, the port, and the year are unknown."
+    },
+    {
+      "id": "mead-twins-cooper",
+      "covers": [
+        "birth:enos-mead",
+        "birth:nehemiah-mead-sr"
+      ],
+      "personIds": [
+        "enos-mead",
+        "nehemiah-mead-sr",
+        "jonathan-mead-cooper",
+        "esther-butler",
+        "abigail-mead",
+        "betsy-mead"
+      ],
+      "placeIds": [
+        "greenwich-connecticut"
+      ],
+      "found": "2026-11-29",
+      "headline": "Enos and Nehemiah Mead, twins, are both sons of Jonathan the Cooper on this tree.",
+      "findType": "connection",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "FamilySearch LKKM-N5Z, LKKM-NTZ, and L823-7GX.",
+        "url": "https://www.familysearch.org/tree/person/details/LKKM-N5Z"
+      },
+      "confidence": "confirmed",
+      "changeNote": "Abigail Mead descends through Enos. Betsy Mead descends through the older Nehemiah's son, also named Nehemiah. Flora Belnap's note skipped that generation. The Cooper's own father is not linked."
+    },
+    {
+      "id": "john-mead-proprietors",
+      "covers": [
+        "fact:john-mead-sr:elizabeth-neck"
+      ],
+      "personIds": [
+        "john-mead-sr"
+      ],
+      "placeIds": [
+        "greenwich-connecticut",
+        "stamford-connecticut",
+        "hempstead-new-york"
+      ],
+      "found": "2026-11-29",
+      "headline": "John Mead Sr was one of the 27 proprietors who bought Horseneck, later Greenwich, in 1672.",
+      "findType": "record",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "Spencer P. Mead, History and Genealogy of the Mead Family (1901), and the FamilySearch page 9CWB-P8L.",
+        "url": "https://www.meadmemorialchapel.com/documents/History-and-Genealogy-of-the-Mead-Family.pdf"
+      },
+      "confidence": "confirmed",
+      "changeNote": "The 1660 Elizabeth Neck purchase and the Assembly service are records in the town histories. The Quaker story is family tradition and is not a discovery of a record. The tree's 1635 arrival is the traditional year. The first dated American record of the family is the 1641 Stamford grant."
+    },
+    {
+      "id": "enos-nine-partners",
+      "covers": [
+        "fact:enos-mead:nine-partners"
+      ],
+      "personIds": [
+        "enos-mead"
+      ],
+      "placeIds": [
+        "great-nine-partners",
+        "greenwich-connecticut"
+      ],
+      "found": "2026-11-29",
+      "headline": "The tree places Enos Mead among the early settlers of the Nine Partners Patent.",
+      "findType": "place",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "FamilySearch LKKM-NTZ, and Enos Mead's will of 19 December 1774.",
+        "url": "https://www.familysearch.org/tree/person/details/LKKM-NTZ"
+      },
+      "confidence": "probable",
+      "changeNote": "The will shows him as a landowner in Charlotte Precinct in 1774. Calling him one of the first settlers is probable. French and Indian War service stays possible, because no muster roll was found."
+    },
+    {
+      "id": "cooper-father-undrawn",
+      "covers": [
+        "fact:jonathan-mead-cooper:father-not-linked"
+      ],
+      "personIds": [
+        "jonathan-mead-cooper",
+        "david-mead"
+      ],
+      "found": "2026-11-29",
+      "headline": "Jonathan Mead, called the Cooper, is left without a father on this tree.",
+      "findType": "correction",
+      "foundBy": "Family research, 29 November 2026",
+      "source": {
+        "text": "Weaver, Genealogy of a Branch of the Mead Family (1917), publishing Spencer P. Mead's 1915 correction, set against the FamilySearch note that names David Mead.",
+        "url": "https://archive.org/details/genealogyofbranc1917weav"
+      },
+      "confidence": "unverified",
+      "changeNote": "The tree note names David Mead. The 1915 correction names John Mead Jr and Ruth Hardy, and makes David that John's brother. Neither father is linked."
     }
   ]
 }

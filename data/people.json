@@ -18,7 +18,7 @@
       "givenNames": "James",
       "surname": "McBride",
       "sex": "M",
-      "generation": 4,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -124,7 +124,7 @@
       "givenNames": "Elizabeth",
       "surname": "Mead",
       "sex": "F",
-      "generation": 4,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -224,7 +224,7 @@
       "givenNames": "Orville Sutherland",
       "surname": "Cox",
       "sex": "M",
-      "generation": 5,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -248,7 +248,7 @@
       "givenNames": "Gilbert",
       "surname": "Belnap",
       "sex": "M",
-      "generation": 5,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -281,7 +281,7 @@
       "givenNames": "Adaline",
       "surname": "Knight",
       "sex": "F",
-      "generation": 5,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -318,7 +318,7 @@
       "givenNames": "Levi",
       "surname": "Hammon",
       "sex": "M",
-      "generation": 5,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -342,7 +342,7 @@
       "givenNames": "George",
       "surname": "McBride",
       "sex": "M",
-      "generation": 5,
+      "generation": 7,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -450,7 +450,7 @@
       "givenNames": "Delaun Mills",
       "surname": "Cox",
       "sex": "M",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -500,7 +500,7 @@
       "givenNames": "Susan",
       "surname": "Brown",
       "sex": "F",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -533,7 +533,7 @@
       "givenNames": "Reuben",
       "surname": "Belnap",
       "sex": "M",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -574,7 +574,7 @@
       "givenNames": "Lucien Vilate",
       "surname": "Hammon",
       "sex": "F",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -620,7 +620,7 @@
       "givenNames": "Berend",
       "surname": "Unck",
       "sex": "M",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -653,7 +653,7 @@
       "givenNames": "Geertruida",
       "surname": "Bod",
       "sex": "F",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -680,7 +680,7 @@
       "givenNames": "Jan",
       "surname": "Schouten",
       "sex": "M",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -707,7 +707,7 @@
       "givenNames": "Mietje",
       "surname": "Knuijver",
       "sex": "F",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -734,7 +734,7 @@
       "givenNames": "George Wells",
       "surname": "McBride",
       "sex": "M",
-      "generation": 6,
+      "generation": 8,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -817,7 +817,7 @@
       "givenNames": "Warren",
       "surname": "McBride",
       "sex": "M",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -903,7 +903,7 @@
       "givenNames": "Beatrice Josephine",
       "surname": "Smith",
       "sex": "F",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -944,7 +944,7 @@
       "givenNames": "Norman Wesley",
       "surname": "Fuhriman",
       "sex": "M",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -977,7 +977,7 @@
       "givenNames": "Elva",
       "surname": "Tibbitts",
       "sex": "F",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1004,7 +1004,7 @@
       "givenNames": "Edward",
       "surname": "Cox",
       "sex": "M",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1045,7 +1045,7 @@
       "givenNames": "Polly Estella",
       "surname": "Belnap",
       "sex": "F",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1086,7 +1086,7 @@
       "givenNames": "Wander",
       "surname": "Unck",
       "sex": "M",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1145,7 +1145,7 @@
       "givenNames": "Jannetje",
       "surname": "Schouten",
       "sex": "F",
-      "generation": 7,
+      "generation": 9,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1204,7 +1204,7 @@
       "givenNames": "Clyde Russell",
       "surname": "McBride",
       "sex": "M",
-      "generation": 8,
+      "generation": 10,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1282,7 +1282,7 @@
       "givenNames": "Renae",
       "surname": "Fuhriman",
       "sex": "F",
-      "generation": 8,
+      "generation": 10,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1375,7 +1375,7 @@
       "givenNames": "Max S",
       "surname": "McBride",
       "sex": "M",
-      "generation": 8,
+      "generation": 10,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
@@ -1431,7 +1431,7 @@
       "givenNames": "Marion B",
       "surname": "Cox",
       "sex": "M",
-      "generation": 8,
+      "generation": 10,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1516,7 +1516,7 @@
       "givenNames": "Joyce Shirley",
       "surname": "Unck",
       "sex": "F",
-      "generation": 8,
+      "generation": 10,
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1604,7 +1604,7 @@
       "givenNames": "Wesley Clyde",
       "surname": "McBride",
       "sex": "M",
-      "generation": 9,
+      "generation": 11,
       "isLiving": true,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1644,7 +1644,7 @@
       "givenNames": "Diane",
       "surname": "Cox",
       "sex": "F",
-      "generation": 9,
+      "generation": 11,
       "isLiving": true,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1684,7 +1684,7 @@
       "givenNames": "Mary Ann",
       "surname": "McBride",
       "sex": "F",
-      "generation": 9,
+      "generation": 11,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
@@ -1734,7 +1734,7 @@
       "givenNames": "Michael",
       "surname": "McBride",
       "sex": "M",
-      "generation": 10,
+      "generation": 12,
       "isLiving": true,
       "isDirectLine": true,
       "confidence": "confirmed",
@@ -1794,7 +1794,7 @@
           ]
         }
       ],
-      "generation": 5
+      "generation": 7
     },
     {
       "id": "mary-elizabeth-curtis",
@@ -1832,7 +1832,7 @@
           ]
         }
       ],
-      "generation": 6
+      "generation": 8
     },
     {
       "id": "daniel-mcbride",
@@ -1909,7 +1909,7 @@
       "summary": "Born 13 September 1766 in Stillwater. Died 1 September 1823 in LeRoy, New York.",
       "cardPlace": "Stillwater, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 3,
+      "generation": 5,
       "relatedPages": [
         {
           "url": "daniel-mcbride-baptisms.html",
@@ -1992,7 +1992,7 @@
       "summary": "Born 29 January 1770 at Great Nine Partners, Dutchess County, New York. Died 12 March 1854 in Ogden, Utah.",
       "cardPlace": "Ogden, Utah",
       "parentLinkConfidence": "confirmed",
-      "generation": 3,
+      "generation": 5,
       "relatedPages": [
         {
           "url": "abigail-plains.html",
@@ -2074,7 +2074,7 @@
       "summary": "Born 16 March 1768 in Dutchess County, New York. Died 4 November 1840 in Pittstown, New York.",
       "cardPlace": "Pittstown, New York",
       "parentLinkConfidence": "probable",
-      "generation": 3,
+      "generation": 5,
       "relatedPages": [
         {
           "url": "mead-family.html",
@@ -2156,7 +2156,7 @@
       "summary": "Born 10 October 1770 at Little Nine Partners. Died 9 May 1864 in Easton, New York.",
       "cardPlace": "Easton, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 3,
+      "generation": 5,
       "relatedPages": [
         {
           "url": "mead-family.html",
@@ -2219,6 +2219,14 @@
           "sourceIds": [
             "fs-samuel-mcbride"
           ]
+        },
+        {
+          "label": "Alternate parents, not used",
+          "value": "The tree also shows a non-preferred parent set, John McBride of Lisburn and Mary Hull. Those parents are not linked. The preferred parents remain Andrew McBride and Janet Sinclair Duncan.",
+          "confidence": "unverified",
+          "sourceIds": [
+            "fs-samuel-mcbride"
+          ]
         }
       ],
       "birth": {
@@ -2246,11 +2254,15 @@
       "summary": "Born 4 September 1740 in Stillwater. Died 20 March 1789 in Albany, New York.",
       "cardPlace": "Stillwater, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2,
+      "generation": 4,
       "relatedPages": [
         {
           "url": "saratoga-mcbrides.html",
           "title": "The McBrides at Saratoga"
+        },
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
         }
       ]
     },
@@ -2328,7 +2340,7 @@
       "summary": "Born 6 April 1744 in Stillwater. Died 2 February 1794 in Stillwater, New York.",
       "cardPlace": "Stillwater, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2,
+      "generation": 4,
       "relatedPages": [
         {
           "url": "saratoga-mcbrides.html",
@@ -2419,7 +2431,7 @@
       "summary": "Born in 1740 in Dutchess County, year only. Died 27 September 1814 in Chestertown, New York. The tree flags a possible missing child.",
       "cardPlace": "Chestertown, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2,
+      "generation": 4,
       "relatedPages": [
         {
           "url": "mead-family.html",
@@ -2501,7 +2513,7 @@
       "summary": "Born in 1745 in Greenwich, Connecticut, year only. Died 13 October 1813 in Chester, Warren County, New York.",
       "cardPlace": "Chester, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2,
+      "generation": 4,
       "relatedPages": [
         {
           "url": "mead-family.html",
@@ -2577,7 +2589,7 @@
       },
       "summary": "The tree gives a birth about 1744 in Milan, New York, and a death in 1844 in the town of Washington, Dutchess County. It also says his identity may be uncertain.",
       "cardPlace": "Milan, New York",
-      "generation": 2,
+      "generation": 4,
       "relatedPages": [
         {
           "url": "mead-family.html",
@@ -2621,7 +2633,7 @@
           ]
         }
       ],
-      "generation": 2
+      "generation": 4
     },
     {
       "id": "nehemiah-mead",
@@ -2697,7 +2709,7 @@
       "summary": "Born 27 May 1747 at Little Nine Partners. Died 17 February 1822 in Easton, New York.",
       "cardPlace": "Easton, New York",
       "parentLinkConfidence": "confirmed",
-      "generation": 2,
+      "generation": 4,
       "relatedPages": [
         {
           "url": "mead-family.html",
@@ -2741,7 +2753,7 @@
           ]
         }
       ],
-      "generation": 2
+      "generation": 4
     },
     {
       "id": "andrew-mcbride",
@@ -2778,6 +2790,22 @@
           "sourceIds": [
             "fs-andrew-mcbride"
           ]
+        },
+        {
+          "label": "Name on the tree",
+          "value": "Also recorded as Samuel Andrew Mcbride.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-andrew-mcbride"
+          ]
+        },
+        {
+          "label": "Possible duplicate",
+          "value": "The tree notes a possible duplicate person, GQYW-F2Y. That id is not a second person on this site.",
+          "confidence": "unverified",
+          "sourceIds": [
+            "fs-andrew-mcbride"
+          ]
         }
       ],
       "birth": {
@@ -2802,15 +2830,28 @@
         "place": "Dublin, Ireland",
         "placeId": "dublin-ireland"
       },
-      "summary": "Born 15 December 1706 in Antrim, Ireland. Died 21 March 1771 in Dublin. The furthest McBride named on this tree. No parents are on the FamilySearch tree.",
+      "summary": "Born 15 December 1706 in Antrim, Ireland. Died 21 March 1771 in Dublin. Buried at Doagh Cemetery, Antrim. The furthest McBride named on this tree. No parents are on the FamilySearch tree.",
       "cardPlace": "Antrim, Ireland",
-      "generation": 1,
+      "generation": 3,
       "relatedPages": [
         {
           "url": "antrim-origin.html",
           "title": "What the grandsons said about Ireland"
+        },
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
         }
-      ]
+      ],
+      "burial": {
+        "display": "Doagh Cemetery",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-andrew-mcbride"
+        ],
+        "place": "Doagh Cemetery, County Antrim, Ireland",
+        "placeId": "doagh-antrim"
+      }
     },
     {
       "id": "janet-sinclair-duncan",
@@ -2863,12 +2904,13 @@
         }
       ],
       "birth": {
-        "date": "1708-04",
-        "display": "April 1708",
+        "display": "21 April 1708",
         "confidence": "confirmed",
         "sourceIds": [
           "fs-janet-sinclair-duncan"
         ],
+        "date": "1708-04-21",
+        "dateQualifier": "baptised",
         "place": "Anstruther, Fife, Scotland",
         "placeId": "anstruther-scotland"
       },
@@ -2883,10 +2925,10 @@
         "place": "Antrim, Ireland",
         "placeId": "antrim-ireland"
       },
-      "summary": "Born in April 1708 in Anstruther, Fife, Scotland. Died 1 May 1788 in Antrim, Ireland.",
+      "summary": "Christened 21 April 1708 in Anstruther, Fife, Scotland. Died 1 May 1788 in Antrim, Ireland. Daughter of James Duncan and Elizabeth Brown.",
       "cardPlace": "Anstruther, Scotland",
       "parentLinkConfidence": "confirmed",
-      "generation": 1,
+      "generation": 3,
       "relatedPages": [
         {
           "url": "antrim-origin.html",
@@ -2903,12 +2945,25 @@
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "jonathan-mead-cooper",
+        "esther-butler"
+      ],
       "children": [
         "gideon-mead",
         "levi-mead"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "millicent-meleanson",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-enos-mead",
+            "fs-millicent-meleanson"
+          ]
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -2917,15 +2972,51 @@
           "sourceIds": [
             "fs-enos-mead"
           ]
+        },
+        {
+          "label": "French and Indian War",
+          "value": "The FamilySearch tree credits this service. No muster roll was found in the research pass, so as an independent claim the service stays possible.",
+          "confidence": "unverified",
+          "sourceIds": [
+            "fs-enos-mead",
+            "immigration-research-2026"
+          ]
+        },
+        {
+          "label": "Nine Partners",
+          "value": "The FamilySearch tree says he was among the first settlers of the Nine Partners Patent. Early residence there is probable.",
+          "confidence": "probable",
+          "sourceIds": [
+            "fs-enos-mead",
+            "immigration-research-2026"
+          ]
         }
       ],
-      "generation": 1,
+      "generation": 3,
       "relatedPages": [
         {
           "url": "mead-family.html",
           "title": "The Mead family"
+        },
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
         }
-      ]
+      ],
+      "birth": {
+        "display": "17 November 1721",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-enos-mead"
+        ],
+        "date": "1721-11-17",
+        "dateQualifier": "exact",
+        "place": "Greenwich, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "summary": "Born 17 November 1721 at Greenwich, Connecticut, twin of the older Nehemiah Mead. Son of Jonathan Mead, called the Cooper, and Esther Butler. His 1774 will is on the Mead family page.",
+      "cardPlace": "Greenwich, Connecticut",
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "millicent-meleanson",
@@ -2941,7 +3032,17 @@
         "gideon-mead",
         "levi-mead"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "enos-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-enos-mead",
+            "fs-millicent-meleanson"
+          ]
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -2952,7 +3053,7 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 3
     },
     {
       "id": "jonathan-fiske",
@@ -2963,11 +3064,27 @@
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "samuel-fiske"
+      ],
       "children": [
         "martha-fiske"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "abigail-charity-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-fiske",
+            "fs-abigail-charity-mead"
+          ],
+          "marriageDate": "1738",
+          "marriageDisplay": "1738",
+          "place": "Greenwich, Connecticut",
+          "placeId": "greenwich-connecticut"
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -2978,7 +3095,38 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 3,
+      "birth": {
+        "display": "1706",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-jonathan-fiske"
+        ],
+        "date": "1706",
+        "dateQualifier": "year",
+        "place": "Wenham, Massachusetts",
+        "placeId": "wenham-massachusetts"
+      },
+      "death": {
+        "display": "1756",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-jonathan-fiske"
+        ],
+        "date": "1756",
+        "dateQualifier": "year",
+        "place": "Greenwich, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "summary": "Born in 1706 at Wenham, Massachusetts. Died in 1756 at Greenwich, Connecticut. Married Abigail Charity Mead in 1738. Father of Martha Fiske.",
+      "cardPlace": "Wenham, Massachusetts",
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "abigail-charity-mead",
@@ -2989,11 +3137,27 @@
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "david-mead"
+      ],
       "children": [
         "martha-fiske"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "jonathan-fiske",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-fiske",
+            "fs-abigail-charity-mead"
+          ],
+          "marriageDate": "1738",
+          "marriageDisplay": "1738",
+          "place": "Greenwich, Connecticut",
+          "placeId": "greenwich-connecticut"
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3004,7 +3168,15 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 3,
+      "summary": "Daughter of David Mead. Married Jonathan Fiske in 1738. Mother of Martha Fiske. The extract does not give her a birth date or name her mother.",
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "william-brown",
@@ -3019,7 +3191,17 @@
       "children": [
         "margaret-elizabeth-brown"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "margaret-davison",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-brown",
+            "fs-margaret-davison"
+          ]
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3030,7 +3212,31 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 3,
+      "birth": {
+        "display": "1715",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-brown"
+        ],
+        "date": "1715",
+        "dateQualifier": "year",
+        "place": "Broughshane, County Antrim, Ireland",
+        "placeId": "broughshane-antrim"
+      },
+      "death": {
+        "display": "1778",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-brown"
+        ],
+        "date": "1778",
+        "dateQualifier": "year",
+        "place": "Broughshane, County Antrim, Ireland",
+        "placeId": "broughshane-antrim"
+      },
+      "summary": "Born in 1715 at Broughshane, County Antrim. Died in 1778 at Broughshane. Father of Margaret Elizabeth Brown.",
+      "cardPlace": "Broughshane, Antrim"
     },
     {
       "id": "margaret-davison",
@@ -3045,7 +3251,17 @@
       "children": [
         "margaret-elizabeth-brown"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "william-brown",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-brown",
+            "fs-margaret-davison"
+          ]
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3056,7 +3272,31 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 3,
+      "birth": {
+        "display": "about 1717",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-margaret-davison"
+        ],
+        "date": "1717",
+        "dateQualifier": "about",
+        "place": "Knockboy, County Antrim, Ireland",
+        "placeId": "knockboy-antrim"
+      },
+      "death": {
+        "display": "1805",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-margaret-davison"
+        ],
+        "date": "1805",
+        "dateQualifier": "year",
+        "place": "Broughshane, County Antrim, Ireland",
+        "placeId": "broughshane-antrim"
+      },
+      "summary": "Born about 1717 at Knockboy, County Antrim. Died in 1805 at Broughshane. Mother of Margaret Elizabeth Brown.",
+      "cardPlace": "Knockboy, Antrim"
     },
     {
       "id": "james-duncan",
@@ -3067,11 +3307,28 @@
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "thomas-duncan",
+        "margaret-thomson"
+      ],
       "children": [
         "janet-sinclair-duncan"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "elizabeth-brown",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-duncan",
+            "fs-elizabeth-brown"
+          ],
+          "marriageDate": "1703",
+          "marriageDisplay": "1703",
+          "place": "Elgin, Moray, Scotland",
+          "placeId": "elgin-scotland"
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3082,7 +3339,32 @@
           ]
         }
       ],
-      "generation": 0
+      "generation": 2,
+      "birth": {
+        "display": "22 August 1680",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-james-duncan"
+        ],
+        "date": "1680-08-22",
+        "dateQualifier": "baptised",
+        "place": "St Andrews, Fife, Scotland",
+        "placeId": "st-andrews-scotland"
+      },
+      "death": {
+        "display": "1750",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-james-duncan"
+        ],
+        "date": "1750",
+        "dateQualifier": "year",
+        "place": "Lancaster, Pennsylvania",
+        "placeId": "lancaster-pennsylvania"
+      },
+      "summary": "Christened 22 August 1680 at St Andrews, Fife. Married Elizabeth Brown in 1703 at Elgin. Died in 1750 at Lancaster, Pennsylvania. Son of Thomas Duncan and Margaret Thomson.",
+      "cardPlace": "St Andrews, Scotland",
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "elizabeth-brown",
@@ -3097,7 +3379,21 @@
       "children": [
         "janet-sinclair-duncan"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "james-duncan",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-james-duncan",
+            "fs-elizabeth-brown"
+          ],
+          "marriageDate": "1703",
+          "marriageDisplay": "1703",
+          "place": "Elgin, Moray, Scotland",
+          "placeId": "elgin-scotland"
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3109,7 +3405,29 @@
         }
       ],
       "disambiguator": "mother of Janet Sinclair Duncan",
-      "generation": 0
+      "generation": 2,
+      "birth": {
+        "display": "1680",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-elizabeth-brown"
+        ],
+        "date": "1680",
+        "dateQualifier": "year",
+        "place": "Lasswade, Midlothian, Scotland",
+        "placeId": "lasswade-scotland"
+      },
+      "death": {
+        "display": "1765",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-elizabeth-brown"
+        ],
+        "date": "1765",
+        "dateQualifier": "year"
+      },
+      "summary": "Born in 1680 at Lasswade, Midlothian. Died in 1765. Mother of Janet Sinclair Duncan. The extract gives no place of death.",
+      "cardPlace": "Lasswade, Scotland"
     },
     {
       "id": "nehemiah-mead-sr",
@@ -3120,11 +3438,24 @@
       "isLiving": false,
       "isDirectLine": true,
       "confidence": "confirmed",
-      "parents": [],
+      "parents": [
+        "jonathan-mead-cooper",
+        "esther-butler"
+      ],
       "children": [
         "nehemiah-mead"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "sarah-barton",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead-sr",
+            "fs-sarah-barton"
+          ]
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3136,7 +3467,38 @@
         }
       ],
       "disambiguator": "father of Nehemiah Mead",
-      "generation": 1
+      "generation": 3,
+      "birth": {
+        "display": "17 November 1721",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-nehemiah-mead-sr"
+        ],
+        "date": "1721-11-17",
+        "dateQualifier": "exact",
+        "place": "Greenwich, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "death": {
+        "display": "1764",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-nehemiah-mead-sr"
+        ],
+        "date": "1764",
+        "dateQualifier": "year",
+        "place": "Crum Elbow, Dutchess County, New York",
+        "placeId": "crum-elbow-new-york"
+      },
+      "summary": "Born 17 November 1721 at Greenwich, twin of Enos Mead. Died in 1764 at Crum Elbow, New York. Son of Jonathan Mead, called the Cooper, and Esther Butler. Grandfather of Deborah Mead.",
+      "cardPlace": "Greenwich, Connecticut",
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "parentLinkConfidence": "confirmed"
     },
     {
       "id": "sarah-barton",
@@ -3151,7 +3513,17 @@
       "children": [
         "nehemiah-mead"
       ],
-      "spouses": [],
+      "spouses": [
+        {
+          "id": "nehemiah-mead-sr",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-nehemiah-mead-sr",
+            "fs-sarah-barton"
+          ]
+        }
+      ],
       "facts": [
         {
           "label": "FamilySearch person",
@@ -3162,7 +3534,7 @@
           ]
         }
       ],
-      "generation": 1
+      "generation": 3
     },
     {
       "id": "reuben-mcbride",
@@ -3170,7 +3542,7 @@
       "givenNames": "Reuben",
       "surname": "McBride",
       "sex": "M",
-      "generation": 4,
+      "generation": 6,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "confirmed",
@@ -3230,7 +3602,7 @@
       "givenNames": "Levi",
       "surname": "Mead",
       "sex": "M",
-      "generation": 2,
+      "generation": 4,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "probable",
@@ -3276,7 +3648,7 @@
       "givenNames": "Esther",
       "surname": "Bryant",
       "sex": "F",
-      "generation": 2,
+      "generation": 4,
       "isLiving": false,
       "isDirectLine": false,
       "confidence": "probable",
@@ -3311,6 +3683,842 @@
           ]
         }
       ]
+    },
+    {
+      "id": "thomas-duncan",
+      "displayName": "Thomas Duncan",
+      "givenNames": "Thomas",
+      "surname": "Duncan",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "james-duncan"
+      ],
+      "spouses": [
+        {
+          "id": "margaret-thomson",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-thomas-duncan",
+            "fs-james-duncan"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LV6K-498",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-thomas-duncan"
+          ]
+        }
+      ],
+      "summary": "Born in 1658 at St Andrews, Fife. Died in 1737 at St Andrews. Father of James Duncan.",
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "birth": {
+        "display": "1658",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-thomas-duncan"
+        ],
+        "date": "1658",
+        "dateQualifier": "year",
+        "place": "St Andrews, Fife, Scotland",
+        "placeId": "st-andrews-scotland"
+      },
+      "death": {
+        "display": "1737",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-thomas-duncan"
+        ],
+        "date": "1737",
+        "dateQualifier": "year",
+        "place": "St Andrews, Fife, Scotland",
+        "placeId": "st-andrews-scotland"
+      },
+      "cardPlace": "St Andrews, Scotland"
+    },
+    {
+      "id": "margaret-thomson",
+      "displayName": "Margaret Thomson",
+      "givenNames": "Margaret",
+      "surname": "Thomson",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "james-duncan"
+      ],
+      "spouses": [
+        {
+          "id": "thomas-duncan",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-thomas-duncan",
+            "fs-james-duncan"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Named on the tree",
+          "value": "Named as the wife of Thomas Duncan and the mother of James Duncan. No FamilySearch person id and no dates are in the extract.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-thomas-duncan",
+            "fs-james-duncan"
+          ]
+        }
+      ],
+      "summary": "Wife of Thomas Duncan and mother of James Duncan. The extract gives no person id and no dates.",
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "wife of Thomas Duncan"
+    },
+    {
+      "id": "jonathan-mead-cooper",
+      "displayName": "Jonathan \"The Cooper\" Mead",
+      "givenNames": "Jonathan",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "enos-mead",
+        "nehemiah-mead-sr"
+      ],
+      "spouses": [
+        {
+          "id": "esther-butler",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-mead-cooper",
+            "fs-enos-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-N5Z",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-mead-cooper"
+          ]
+        },
+        {
+          "label": "Father not linked",
+          "value": "A FamilySearch note names David Mead as his father. A 1915 correction by Spencer P. Mead, published by Weaver in 1917, instead makes him the son of John Mead Jr and Ruth Hardy, and makes David that John's brother. The two accounts disagree, so no father is linked on this tree.",
+          "confidence": "unverified",
+          "sourceIds": [
+            "fs-jonathan-mead-cooper",
+            "weaver-mead-1917",
+            "spencer-mead-1901"
+          ]
+        }
+      ],
+      "summary": "Born in 1684 at Greenwich. Died in 1754 at Washington, Dutchess County, New York. Called the Cooper. Husband of Esther Butler and father of the twins Enos and Nehemiah. His own father is not linked.",
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "called the Cooper",
+      "birth": {
+        "display": "1684",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-jonathan-mead-cooper"
+        ],
+        "date": "1684",
+        "dateQualifier": "year",
+        "place": "Greenwich, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "death": {
+        "display": "1754",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-jonathan-mead-cooper"
+        ],
+        "date": "1754",
+        "dateQualifier": "year",
+        "place": "Washington, Dutchess County, New York",
+        "placeId": "washington-dutchess-new-york"
+      },
+      "cardPlace": "Greenwich, Connecticut"
+    },
+    {
+      "id": "esther-butler",
+      "displayName": "Esther Butler",
+      "givenNames": "Esther",
+      "surname": "Butler",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "enos-mead",
+        "nehemiah-mead-sr"
+      ],
+      "spouses": [
+        {
+          "id": "jonathan-mead-cooper",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-mead-cooper",
+            "fs-enos-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Named on the tree",
+          "value": "Named as the wife of Jonathan Mead, called the Cooper, and the mother of Enos and the older Nehemiah. No FamilySearch person id and no dates are in the extract.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-jonathan-mead-cooper",
+            "fs-enos-mead"
+          ]
+        }
+      ],
+      "summary": "Wife of Jonathan Mead, called the Cooper, and mother of the twins Enos and Nehemiah. The extract gives no person id and no dates.",
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "wife of Jonathan the Cooper"
+    },
+    {
+      "id": "david-mead",
+      "displayName": "David Mead",
+      "givenNames": "David",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "john-mead-sr",
+        "hannah-browne"
+      ],
+      "children": [
+        "abigail-charity-mead"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "LKKM-NPC",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-david-mead"
+          ]
+        }
+      ],
+      "summary": "Born in 1670 at Greenwich. Died in 1727 at Bedford, New York. Father of Abigail Charity Mead. Son of John Mead Sr and Hannah Browne. Not linked as the father of Jonathan the Cooper.",
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "birth": {
+        "display": "1670",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-david-mead"
+        ],
+        "date": "1670",
+        "dateQualifier": "year",
+        "place": "Greenwich, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "death": {
+        "display": "1727",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-david-mead"
+        ],
+        "date": "1727",
+        "dateQualifier": "year",
+        "place": "Bedford, New York",
+        "placeId": "bedford-new-york"
+      },
+      "cardPlace": "Greenwich, Connecticut",
+      "parentLinkConfidence": "confirmed"
+    },
+    {
+      "id": "john-mead-sr",
+      "displayName": "John Mead Sr",
+      "givenNames": "John",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "william-mead"
+      ],
+      "children": [
+        "david-mead"
+      ],
+      "spouses": [
+        {
+          "id": "hannah-browne",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr",
+            "fs-david-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "9CWB-P8L",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ]
+        },
+        {
+          "label": "Arrival",
+          "value": "The tree records an arrival in Massachusetts in 1635. The first dated American record found independently is the Stamford grant of 7 December 1641 to William Mayd.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr",
+            "remington-tag-1998"
+          ]
+        },
+        {
+          "label": "Stamford",
+          "value": "The tree records him at Stamford, Connecticut, in 1641.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ]
+        },
+        {
+          "label": "Hempstead",
+          "value": "The tree records him at Hempstead, Long Island, in 1657.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ]
+        },
+        {
+          "label": "Elizabeth Neck",
+          "value": "The tree records him at Elizabeth Neck, later Old Greenwich, in 1660.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ]
+        },
+        {
+          "label": "General Court",
+          "value": "The tree records General Court service in 1679 and 1680.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr"
+          ]
+        }
+      ],
+      "summary": "Christened 9 March 1627/28 at Watford. Died 5 February 1699 at Greenwich. Son of William Mead on this tree. Father of David Mead.",
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "of Greenwich",
+      "birth": {
+        "display": "9 March 1627/28",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-john-mead-sr"
+        ],
+        "date": "1628-03-09",
+        "dateQualifier": "baptised",
+        "place": "Watford, Hertfordshire, England",
+        "placeId": "watford-england",
+        "note": "The tree gives 9 March 1627/28. Remington did not find this baptism in the Watford registers he searched. It stays because it is the tree date."
+      },
+      "death": {
+        "display": "5 February 1699",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-john-mead-sr"
+        ],
+        "date": "1699-02-05",
+        "dateQualifier": "exact",
+        "place": "Greenwich, Connecticut",
+        "placeId": "greenwich-connecticut"
+      },
+      "cardPlace": "Greenwich, Connecticut",
+      "parentLinkConfidence": "confirmed"
+    },
+    {
+      "id": "hannah-browne",
+      "displayName": "Hannah Browne",
+      "givenNames": "Hannah",
+      "surname": "Browne",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "david-mead"
+      ],
+      "spouses": [
+        {
+          "id": "john-mead-sr",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-john-mead-sr",
+            "fs-david-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Named on the tree",
+          "value": "The tree note names her, as Hannah Browne, among the parents of David Mead. No FamilySearch person id and no dates are in the extract.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-david-mead",
+            "fs-john-mead-sr"
+          ]
+        }
+      ],
+      "summary": "Named on the tree as the wife of John Mead Sr and the mother of David Mead. No person id and no dates are in the extract. Published books call John's wife Hannah, daughter of William Potter. That disagreement is not settled here.",
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "mother of David Mead"
+    },
+    {
+      "id": "william-mead",
+      "displayName": "William Mead",
+      "givenNames": "William",
+      "surname": "Mead",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "john-mead-sr"
+      ],
+      "spouses": [
+        {
+          "id": "philippa-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "MMR3-5TM",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-mead"
+          ]
+        },
+        {
+          "label": "Stamford grant",
+          "value": "On 7 December 1641 the town of Stamford granted a homelot and five acres to William Mayd. Remington identifies him as the Watford man, not the Lydd passenger of the 1635 Elizabeth story.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "remington-tag-1998",
+            "fs-william-mead"
+          ]
+        }
+      ],
+      "summary": "Christened 27 December 1592 at Watford, Hertfordshire. Settled at Stamford, Connecticut, in 1641. The tree gives his death as 19 September 1663 at Stamford. Husband of Philippa. Father of John Mead Sr on this tree.",
+      "generation": 0,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "of Watford and Stamford",
+      "birth": {
+        "display": "27 December 1592",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-mead",
+          "remington-tag-1998"
+        ],
+        "date": "1592-12-27",
+        "dateQualifier": "baptised",
+        "place": "Watford, Hertfordshire, England",
+        "placeId": "watford-england"
+      },
+      "death": {
+        "display": "19 September 1663",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-mead"
+        ],
+        "date": "1663-09-19",
+        "dateQualifier": "exact",
+        "place": "Stamford, Connecticut",
+        "placeId": "stamford-connecticut",
+        "note": "The FamilySearch tree gives 19 September 1663. Philip, his wife, is recorded dead on 19 September 1657. Remington and later sketches often stop at after 1657. The 1663 day may mix the two deaths. It stays because it is the tree date."
+      },
+      "cardPlace": "Watford, England"
+    },
+    {
+      "id": "philippa-mead",
+      "displayName": "Philippa",
+      "givenNames": "Philippa",
+      "surname": null,
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [],
+      "spouses": [
+        {
+          "id": "william-mead",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-mead"
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "label": "Named on the tree",
+          "value": "Named as the wife of William Mead. No FamilySearch person id is in the extract. Stamford vital records give her death on 19 September 1657.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-mead",
+            "remington-tag-1998"
+          ]
+        }
+      ],
+      "summary": "Wife of William Mead. The extract gives no person id, no surname, and no dates. Stamford vital records, as used by Remington, record the death of Philip, wife of William, on 19 September 1657. She is not linked as John Mead Sr's mother, because the extract does not say that.",
+      "generation": 0,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "wife of William Mead"
+    },
+    {
+      "id": "samuel-fiske",
+      "displayName": "Samuel Fiske",
+      "givenNames": "Samuel",
+      "surname": "Fiske",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "william-fiske-1642"
+      ],
+      "children": [
+        "jonathan-fiske"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "M7JB-387",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-samuel-fiske"
+          ]
+        }
+      ],
+      "summary": "Born in 1670 at Wenham, Massachusetts. Died in 1716 at Rehoboth, Massachusetts. Son of William Fiske of Wenham and father of Jonathan Fiske.",
+      "generation": 2,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "birth": {
+        "display": "1670",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-samuel-fiske"
+        ],
+        "date": "1670",
+        "dateQualifier": "year",
+        "place": "Wenham, Massachusetts",
+        "placeId": "wenham-massachusetts"
+      },
+      "death": {
+        "display": "1716",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-samuel-fiske"
+        ],
+        "date": "1716",
+        "dateQualifier": "year",
+        "place": "Rehoboth, Massachusetts",
+        "placeId": "rehoboth-massachusetts"
+      },
+      "cardPlace": "Wenham, Massachusetts",
+      "parentLinkConfidence": "confirmed"
+    },
+    {
+      "id": "william-fiske-1642",
+      "displayName": "William Fiske",
+      "givenNames": "William",
+      "surname": "Fiske",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [
+        "william-fiske-1618"
+      ],
+      "children": [
+        "samuel-fiske"
+      ],
+      "spouses": [],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "MM7W-CPT",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1642"
+          ]
+        }
+      ],
+      "summary": "Born in 1642 at Wenham, Massachusetts. Died in 1728 at Wenham. Son of William Fiske the immigrant and father of Samuel Fiske.",
+      "generation": 1,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "of Wenham, born 1642",
+      "birth": {
+        "display": "1642",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-fiske-1642"
+        ],
+        "date": "1642",
+        "dateQualifier": "year",
+        "place": "Wenham, Massachusetts",
+        "placeId": "wenham-massachusetts"
+      },
+      "death": {
+        "display": "1728",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-fiske-1642"
+        ],
+        "date": "1728",
+        "dateQualifier": "year",
+        "place": "Wenham, Massachusetts",
+        "placeId": "wenham-massachusetts"
+      },
+      "cardPlace": "Wenham, Massachusetts",
+      "parentLinkConfidence": "confirmed"
+    },
+    {
+      "id": "william-fiske-1618",
+      "displayName": "William Fiske",
+      "givenNames": "William",
+      "surname": "Fiske",
+      "sex": "M",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [
+        "william-fiske-1642"
+      ],
+      "spouses": [
+        {
+          "id": "bridget-matchet",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ],
+          "marriageDate": "1641",
+          "marriageDisplay": "about 1641"
+        }
+      ],
+      "facts": [
+        {
+          "label": "FamilySearch person",
+          "value": "M1NB-27P",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ]
+        },
+        {
+          "label": "Emigration",
+          "value": "The tree says he emigrated in 1637 with his brother Rev. John Fiske, their mother, and sisters Anne and Martha. The mother died at sea. The extract does not name her. Independent accounts name her Anne Lawter.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618",
+            "moriarty-fiske-1934"
+          ]
+        },
+        {
+          "label": "Salem",
+          "value": "The tree places him at Salem, Massachusetts, in 1637. A Salem grant of 25 December 1637 is to Will. ffisk.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618",
+            "moriarty-fiske-1934"
+          ]
+        },
+        {
+          "label": "Freeman",
+          "value": "The tree says he was a freeman in 1642.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ]
+        },
+        {
+          "label": "Wenham clerk",
+          "value": "The tree says he was Wenham's first town clerk about 1643.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ]
+        }
+      ],
+      "summary": "Christened in 1618 at St James, South Elmham, Suffolk. Emigrated in 1637. At Salem in 1637, a freeman in 1642, and Wenham's first town clerk about 1643. Died in 1654 at Wenham. Husband of Bridget Matchet.",
+      "generation": 0,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "of South Elmham, the immigrant",
+      "birth": {
+        "display": "1618",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-fiske-1618"
+        ],
+        "date": "1618",
+        "dateQualifier": "baptised",
+        "place": "St James, South Elmham, Suffolk, England",
+        "placeId": "south-elmham-england",
+        "note": "The tree says christened in 1618. Independent Fiske literature gives the baptism as 18 March 1618/19."
+      },
+      "death": {
+        "display": "1654",
+        "confidence": "confirmed",
+        "sourceIds": [
+          "fs-william-fiske-1618"
+        ],
+        "date": "1654",
+        "dateQualifier": "year",
+        "place": "Wenham, Massachusetts",
+        "placeId": "wenham-massachusetts"
+      },
+      "cardPlace": "South Elmham, England"
+    },
+    {
+      "id": "bridget-matchet",
+      "displayName": "Bridget Matchet",
+      "givenNames": "Bridget",
+      "surname": "Matchet",
+      "sex": "F",
+      "isLiving": false,
+      "isDirectLine": true,
+      "confidence": "confirmed",
+      "parents": [],
+      "children": [],
+      "spouses": [
+        {
+          "id": "william-fiske-1618",
+          "order": 1,
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ],
+          "marriageDate": "1641",
+          "marriageDisplay": "about 1641"
+        }
+      ],
+      "facts": [
+        {
+          "label": "Named on the tree",
+          "value": "Named as the wife of William Fiske, married about 1641. No FamilySearch person id is in the extract.",
+          "confidence": "confirmed",
+          "sourceIds": [
+            "fs-william-fiske-1618"
+          ]
+        }
+      ],
+      "summary": "Wife of William Fiske the immigrant. The tree says they married about 1641. The extract gives no person id and no dates of birth or death. She is not linked as the mother of William Fiske born in 1642, because the extract does not say that.",
+      "generation": 0,
+      "relatedPages": [
+        {
+          "url": "coming-to-america.html",
+          "title": "Coming to America"
+        }
+      ],
+      "disambiguator": "wife of William Fiske the immigrant"
     }
   ]
 }
